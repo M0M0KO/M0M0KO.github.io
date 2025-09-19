@@ -293,7 +293,7 @@ redirect_from:
       </ul>
       <p><strong>Technologies:</strong> Python, Deep Learning, 3D Segmentation, Multi-modal Fusion, PyDicom, NumPy</p>
       <p><strong>Status:</strong> Ongoing (April 2025)</p>
-      <p><strong>Related Publications:</strong> Manuscript in preparation</p>
+      <p><strong>Related publications:</strong> Multi‑modal medical image segmentation and fusion (manuscript in preparation)</p>
     </div>
   </div>
 
