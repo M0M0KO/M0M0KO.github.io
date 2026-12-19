@@ -22,13 +22,19 @@
 <body class="{{ page.section }}">
 <a class="skip" href="#main">{% if zh %}跳到正文{% else %}Skip to content{% endif %}</a>
 <header class="wrap top">
-<a class="brand" href="{{ base }}"><span class="mark" aria-hidden="true">JY</span>{% if zh %}严佳涛{% else %}Jiatao Yan{% endif %}</a>
+<a class="brand" href="{{ base }}"><span class="mark" aria-hidden="true">JY</span>Jiatao Yan / Personal Website</a>
 <nav aria-label="{% if zh %}主导航{% else %}Main{% endif %}">
 {% for item in nav %}<a href="{{ base }}{{ item.slug }}"{% if item.key == page.section %} aria-current="page"{% endif %}>{{ item.labels[i] }}</a>{% endfor %}
 </nav>
 <a class="lang" href="{{ other }}{{ alt }}{% if page.section == 'article' %}#paper-{{ page.order }}{% endif %}">{% if zh %}English{% else %}中文{% endif %}</a>
 </header>
+{% if page.section == 'home' %}
+<div class="wrap profile-layout">
+{% include academic/sidebar.html %}
+<main id="main">
+{% else %}
 <main class="wrap" id="main">
+{% endif %}
 {% if page.section != 'home' and page.section != 'cv' and page.section != 'article' %}
 <div class="intro"><h1>{{ page.title | escape }}</h1></div>
 {% endif %}
@@ -41,6 +47,16 @@
   <div><h3>{{ item.question[i] }}</h3><p>{{ item.body[i] }}</p></div>
 </section>
 {% endfor %}
+<section class="row portfolio" id="projects">
+<h2>{% if zh %}项目经历{% else %}Selected projects{% endif %}</h2>
+<div>{% for item in profile.projects %}
+<article id="{{ item.id }}"><p class="meta">{{ item.dates[i] }}</p>
+<h3>{{ item.title[i] }}</h3><p>{{ item.summary[i] }}</p><p>{{ item.detail[i] }}</p>
+{% if item.paper %}<p><a href="{{ base }}publications/#paper-{{ item.paper }}">{% if zh %}相关论文{% else %}Related paper{% endif %} →</a></p>{% endif %}
+</article>{% endfor %}</div>
+</section>
+<section class="row"><h2>{% if zh %}其他兴趣{% else %}Other interests{% endif %}</h2>
+<p>{% if zh %}我也关注具身智能与多智能体协作，尤其想了解智能体如何根据动作得到的反馈调整下一步选择，以及多个智能体如何分工完成同一项任务。{% else %}I also follow work on embodied AI and multi-agent systems. I’m interested in how agents use feedback from their actions to decide what to do next and how they divide a task among themselves.{% endif %}</p></section>
 {% when 'papers' %}
 <p class="links"><a href="{{ site.author.orcid }}">ORCID ↗</a><a href="{{ site.author.googlescholar }}">Google Scholar ↗</a></p>
 <h2 class="label">{% if zh %}署名期刊论文{% else %}Peer-reviewed articles{% endif %}</h2>
@@ -57,7 +73,7 @@
 <a href="https://github.com/{{ site.author.github }}/{{ item.repo }}">GitHub / {{ item.repo }} ↗</a></div></section>
 {% endfor %}
 <section class="row"><h2>{% if zh %}软件著作权{% else %}Software registrations{% endif %}</h2>
-<div>{% for row in profile.copyrights %}<p>{% if zh %}{{ row[2] }}{% else %}{{ row[1] }}{% endif %} <span class="meta">{{ row[0] }}</span></p>{% endfor %}</div></section>
+<div>{% for row in profile.copyrights %}<p>{% if zh %}{{ row[2] }}{% else %}{{ row[1] }}{% endif %} <span class="meta">{{ row[0] }} · {% if forloop.first %}{% if zh %}2022 年 4 月{% else %}Apr 2022{% endif %}{% else %}{% if zh %}2022 年 10 月{% else %}Oct 2022{% endif %}{% endif %}</span></p>{% endfor %}</div></section>
 <section class="row"><h2>{% if zh %}专利申请{% else %}Patent application{% endif %}</h2><div><p>{% if zh %}吸烟行为识别摄像头及判定方法{% else %}Camera and method for detecting smoking behavior{% endif %}</p><p class="meta">202310277784.1 · {% if zh %}申请已撤回{% else %}Application withdrawn{% endif %}</p></div></section>
 {% when 'service' %}
 {% include academic/service.html %}
@@ -66,6 +82,7 @@
 {% else %}{{ content }}
 {% endcase %}
 </main>
+{% if page.section == 'home' %}</div>{% endif %}
 <footer class="wrap"><span>© {{ site.time | date: '%Y' }} Jiatao Yan</span>
 <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
 <a href="https://github.com/{{ site.author.github }}">GitHub ↗</a><a href="{{ site.author.orcid }}">ORCID ↗</a>
