@@ -9,9 +9,9 @@
     <p class="lead">When a person cannot speak or move to respond, how can we tell whether they understood an instruction?</p>
     <p>I’m a PhD student in Neurobiology at Hangzhou Normal University. I work with Prof. Haibo Di and Prof. Steven Laureys at the Zhejiang–Belgium Joint Laboratory for Disorders of Consciousness. I use EEG, fMRI and computational models to study consciousness and brain–computer interfaces.</p>
     {% endif %}
-    <div class="links"><a class="button" href="{{ base }}cv/">{% if zh %}查看简历{% else %}View CV{% endif %} →</a><a href="mailto:{{ site.author.email }}">{% if zh %}邮件{% else %}Email{% endif %}</a><a href="{{ site.author.googlescholar }}">{% if zh %}谷歌学术{% else %}Google Scholar{% endif %}</a><a href="{{ site.author.orcid }}">ORCID</a></div>
+    <p>{% if zh %}本科时，我用目标检测和人体姿态估计分析视频中的动作。硕士期间，我转向医学影像，研究模型如何区分同一个人随时间发生的变化和不同人之间的差异。现在，我想知道，当动作无法直接表达意图时，脑信号还能告诉我们什么。{% else %}As an undergraduate, I used object detection and pose estimation to study actions in video. My master’s work on medical images asked how a model can distinguish changes over time in one person from differences between people. I now study what brain signals can tell us when a person cannot act on an instruction.{% endif %}</p>
+    <div class="links"><a class="button" href="{{ base }}cv/">{% if zh %}查看简历{% else %}View CV{% endif %} →</a><a href="{{ base }}projects/#projects">{% if zh %}项目经历{% else %}Selected projects{% endif %}</a><a href="{{ base }}publications/">{% if zh %}论文与贡献{% else %}Publications{% endif %}</a></div>
   </div>
-  <figure><img src="/images/{{ site.author.avatar }}" alt="{% if zh %}严佳涛{% else %}Jiatao Yan{% endif %}" width="4174" height="4174"><figcaption>{% if zh %}神经生物学 · 中国杭州{% else %}Neurobiology · Hangzhou, China{% endif %}</figcaption></figure>
 </section>
 <section class="row"><h2>{% if zh %}近况{% else %}Recent activity{% endif %}</h2>
 <div><p class="meta">{% if zh %}2026 年 9 月{% else %}September 2026{% endif %}</p>
@@ -19,5 +19,12 @@
 <section class="row"><h2>{% if zh %}研究方向{% else %}Research{% endif %}</h2>
 <div class="areas">{% for item in profile.research %}<a href="{{ base }}projects/#area-{{ forloop.index }}"><span class="num">0{{ forloop.index }}</span>{{ item.title[i] }} <span>↗</span></a>{% endfor %}</div></section>
 <section class="row"><h2>{% if zh %}论文{% else %}Publications{% endif %}</h2>
-<div>{% for paper in papers %}<div class="short"><p class="meta">{{ paper.venue }} · {{ paper.year }}</p><h3><a href="{% if zh %}/cn/publications/#paper-{{ paper.order }}{% else %}{{ paper.url }}{% endif %}" lang="en">{{ paper.title | escape }}</a></h3></div>{% endfor %}
+<div>{% for paper in papers %}<div class="short"><p class="meta">{{ paper.venue }} · {{ paper.year }}</p><h3><a href="{% if zh %}/cn/publications/#paper-{{ paper.order }}{% else %}{{ paper.url }}{% endif %}" lang="en">{{ paper.title | escape }}</a></h3><p class="note">{{ paper.contribution[i] }}</p></div>{% endfor %}
 <a href="{{ base }}publications/">{% if zh %}查看署名与个人贡献{% else %}Authors and contributions{% endif %} →</a></div></section>
+
+<section class="row"><h2>{% if zh %}项目经历{% else %}Selected projects{% endif %}</h2>
+<div>{% for item in profile.projects limit:3 %}<div class="short"><p class="meta">{{ item.dates[i] }}</p><h3><a href="{{ base }}projects/#{{ item.id }}">{{ item.title[i] }}</a></h3><p>{{ item.summary[i] }}</p></div>{% endfor %}
+<a href="{{ base }}projects/#projects">{% if zh %}查看全部项目{% else %}Explore all projects{% endif %} →</a></div></section>
+<section class="row"><h2>{% if zh %}竞赛与荣誉{% else %}Competitions and awards{% endif %}</h2>
+<div>{% for item in profile.awards %}<div class="short"><p class="meta">{{ item.dates[i] }}</p><h3>{{ item.title[i] }}</h3>{% if item.note %}<p>{{ item.note[i] }}</p>{% endif %}</div>{% endfor %}
+<a href="{{ base }}service/">{% if zh %}学术服务与完整竞赛记录{% else %}Academic service and competition results{% endif %} →</a></div></section>

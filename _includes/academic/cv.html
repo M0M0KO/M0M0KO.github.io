@@ -8,6 +8,7 @@
 {% include academic/entries.html rows=profile.education %}
 <h2 class="label">{% if zh %}科研与实习经历{% else %}Research and professional experience{% endif %}</h2>
 {% include academic/entries.html rows=profile.experience %}
+<p class="links screen-detail"><a href="{{ base }}projects/#projects">{% if zh %}查看项目经历与技术方法{% else %}Projects and methods{% endif %} →</a><a href="{{ base }}software/">{% if zh %}代码、软件著作权与专利申请{% else %}Code, software registrations and patent application{% endif %} →</a></p>
 <section class="second">
 <h2 class="label">{% if zh %}署名期刊论文{% else %}Peer-reviewed articles{% endif %}</h2>
 {% for paper in papers %}<article class="reference">
@@ -18,6 +19,8 @@
 <h2 class="label">{% if zh %}技术支持 · 未署名{% else %}Technical contributions · Non-author role{% endif %}</h2>
 {% for paper in support %}<article class="reference"><h3 lang="en"><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3><p class="meta">{{ paper.venue }} · {{ paper.year }} · {{ paper.doi }}</p><p class="note">{{ paper.contribution[i] }}</p></article>{% endfor %}
 {% include academic/service.html %}
+<p class="screen-detail"><a href="{{ base }}service/#kaggle">{% if zh %}查看全部竞赛排名{% else %}All competition results{% endif %} →</a></p>
 <h2 class="label">{% if zh %}方法与工具{% else %}Methods and tools{% endif %}</h2>
 <p>{% if zh %}多模态影像分析、脑信号解码、机器学习与交叉验证。常用 Python、PyTorch、scikit-learn 和 Git。{% else %}Multimodal image analysis, neural decoding, machine learning and cross-validation. Python, PyTorch, scikit-learn and Git.{% endif %}</p>
+<p class="screen-detail">{% if zh %}我使用 NumPy、pandas 和 SciPy 分析数据，用 Matplotlib 和 Seaborn 绘图。开发环境包括 Linux、Jupyter 和 Docker，技术文档主要使用 LaTeX 和 Markdown。{% else %}I use NumPy, pandas and SciPy for analysis and Matplotlib and Seaborn for figures. I work with Linux, Jupyter and Docker and write technical documentation in LaTeX and Markdown.{% endif %}</p>
 </section>

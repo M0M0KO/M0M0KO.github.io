@@ -3,6 +3,7 @@
 {% if page.section == 'article' %}<h1>{{ paper.title | escape }}</h1>{% else %}<h3><a lang="en" href="{% if zh %}https://doi.org/{{ paper.doi }}{% else %}{{ paper.url }}{% endif %}">{{ paper.title | escape }}</a></h3>{% endif %}
 <p class="authors" lang="en">{{ paper.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
 <p>{{ paper.contribution[i] }}</p>
+{% if paper.methods %}<p>{{ paper.methods[i] }}</p>{% endif %}
 <div class="links"><a href="https://doi.org/{{ paper.doi }}">DOI · {{ paper.doi }} ↗</a>
 <details><summary>{% if zh %}引用格式{% else %}Cite{% endif %}</summary><p lang="en">{{ paper.authors }} ({{ paper.year }}). {{ paper.title | escape }}. <em>{{ paper.venue }}</em>, {{ paper.volume }}. https://doi.org/{{ paper.doi }}</p></details></div>
 </article>
