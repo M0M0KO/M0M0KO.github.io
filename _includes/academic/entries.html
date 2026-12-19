@@ -1,0 +1,5 @@
+{% for item in include.rows %}
+<div class="entry"><span class="meta">{{ item.dates[i] }}</span>
+<div><h3>{{ item.title[i] }}</h3>{% if item.place %}<p>{{ item.place[i] }}</p>{% endif %}
+{% if item.note %}<p class="note">{{ item.note[i] }}</p>{% endif %}</div></div>
+{% endfor %}
