@@ -2,4 +2,13 @@
 {% include academic/entries.html rows=profile.service %}
 <h2 class="label" id="awards">{% if zh %}竞赛与荣誉{% else %}Awards and competitions{% endif %}</h2>
 {% include academic/entries.html rows=profile.awards %}
-{% if page.section != 'cv' %}<p class="links"><a href="https://www.kaggle.com/{{ site.author.kaggle }}">Kaggle ↗</a></p>{% endif %}
+{% if page.section != 'cv' %}
+<div class="entry"><span class="meta">2021</span><div><h3>{% if zh %}第 4 届全国“传智杯”IT 技能竞赛{% else %}4th Chuanzhi Cup IT Skills Competition{% endif %}</h3>
+<p>{% if zh %}浙江省优秀奖{% else %}Zhejiang provincial merit award{% endif %}</p></div></div>
+<h2 class="label" id="kaggle">{% if zh %}Kaggle 竞赛记录{% else %}Kaggle competition results{% endif %}</h2>
+<table class="rankings" aria-labelledby="kaggle"><thead><tr>
+<th scope="col">{% if zh %}年份{% else %}Year{% endif %}</th><th scope="col">{% if zh %}赛事{% else %}Competition{% endif %}</th>
+<th scope="col">{% if zh %}排名 / 参赛队伍{% else %}Rank / teams{% endif %}</th></tr></thead>
+<tbody>{% for c in profile.competitions %}<tr><td>{{ c[0] }}</td>
+<td>{% if zh %}{{ c[2] }}{% else %}{{ c[1] }}{% endif %}{% if c[4] %} · <strong>{% if zh %}{{ c[5] }}{% else %}{{ c[4] }}{% endif %}</strong>{% endif %}</td><td>{{ c[3] }}</td></tr>{% endfor %}</tbody></table>
+<p class="links"><a href="https://www.kaggle.com/{{ site.author.kaggle }}">Kaggle ↗</a></p>{% endif %}
