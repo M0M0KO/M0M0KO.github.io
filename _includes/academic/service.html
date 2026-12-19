@@ -1,0 +1,5 @@
+<h2 class="label" id="service">{% if zh %}学术服务{% else %}Academic service{% endif %}</h2>
+{% include academic/entries.html rows=profile.service %}
+<h2 class="label" id="awards">{% if zh %}竞赛与荣誉{% else %}Awards and competitions{% endif %}</h2>
+{% include academic/entries.html rows=profile.awards %}
+{% if page.section != 'cv' %}<p class="links"><a href="https://www.kaggle.com/{{ site.author.kaggle }}">Kaggle ↗</a></p>{% endif %}

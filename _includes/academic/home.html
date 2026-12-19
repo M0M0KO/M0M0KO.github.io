@@ -1,0 +1,23 @@
+<section class="hero">
+  <div>
+    <div class="eyebrow">{% if zh %}杭州师范大学 · 基础医学院{% else %}Hangzhou Normal University{% endif %}</div>
+    <h1>{% if zh %}严佳涛 <small>Jiatao Yan</small>{% else %}Jiatao Yan <small lang="zh-CN">严佳涛</small>{% endif %}</h1>
+    {% if zh %}
+    <p class="lead">我研究意识障碍患者的脑活动，关注一个问题：当一个人无法用动作或语言回答时，我们怎样判断他是否理解了指令？</p>
+    <p>我是杭州师范大学神经生物学博士研究生，在浙江－比利时意识障碍联合实验室跟随狄海波教授和 Steven Laureys 教授开展研究。我结合脑电、功能磁共振和计算模型，研究意识评估与脑机接口。</p>
+    {% else %}
+    <p class="lead">When a person cannot speak or move to respond, how can we tell whether they understood an instruction?</p>
+    <p>I’m a PhD student in Neurobiology at Hangzhou Normal University. I work with Prof. Haibo Di and Prof. Steven Laureys at the Zhejiang–Belgium Joint Laboratory for Disorders of Consciousness. I use EEG, fMRI and computational models to study consciousness and brain–computer interfaces.</p>
+    {% endif %}
+    <div class="links"><a class="button" href="{{ base }}cv/">{% if zh %}查看简历{% else %}View CV{% endif %} →</a><a href="mailto:{{ site.author.email }}">{% if zh %}邮件{% else %}Email{% endif %}</a><a href="{{ site.author.googlescholar }}">{% if zh %}谷歌学术{% else %}Google Scholar{% endif %}</a><a href="{{ site.author.orcid }}">ORCID</a></div>
+  </div>
+  <figure><img src="/images/{{ site.author.avatar }}" alt="{% if zh %}严佳涛{% else %}Jiatao Yan{% endif %}" width="4174" height="4174"><figcaption>{% if zh %}神经生物学 · 中国杭州{% else %}Neurobiology · Hangzhou, China{% endif %}</figcaption></figure>
+</section>
+<section class="row"><h2>{% if zh %}近况{% else %}Recent activity{% endif %}</h2>
+<div><p class="meta">{% if zh %}2026 年 9 月{% else %}September 2026{% endif %}</p>
+<p>{% if zh %}进入杭州师范大学基础医学院攻读神经生物学博士学位。{% else %}I began my doctoral studies in the School of Basic Medical Sciences at Hangzhou Normal University.{% endif %}</p></div></section>
+<section class="row"><h2>{% if zh %}研究方向{% else %}Research{% endif %}</h2>
+<div class="areas">{% for item in profile.research %}<a href="{{ base }}projects/#area-{{ forloop.index }}"><span class="num">0{{ forloop.index }}</span>{{ item.title[i] }} <span>↗</span></a>{% endfor %}</div></section>
+<section class="row"><h2>{% if zh %}论文{% else %}Publications{% endif %}</h2>
+<div>{% for paper in papers %}<div class="short"><p class="meta">{{ paper.venue }} · {{ paper.year }}</p><h3><a href="{% if zh %}/cn/publications/#paper-{{ paper.order }}{% else %}{{ paper.url }}{% endif %}" lang="en">{{ paper.title | escape }}</a></h3></div>{% endfor %}
+<a href="{{ base }}publications/">{% if zh %}查看署名与个人贡献{% else %}Authors and contributions{% endif %} →</a></div></section>
