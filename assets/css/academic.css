@@ -28,14 +28,47 @@ h1 small{font-size:.45em;font-weight:400;color:var(--muted);margin-left:.45em;wh
 h2{font-size:clamp(1.6rem,2.5vw,2.05rem);letter-spacing:-.025em}
 h3{font-size:clamp(1.35rem,2vw,1.65rem);line-height:1.3}
 h3+p{margin-top:.65rem}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) 29%;align-items:center;gap:8%;padding:clamp(3.5rem,6vw,5.75rem) 0}
+.hero{padding:0 0 3rem}
+@font-face{font-family:ProfileSolid;src:url("../webfonts/fa-solid-900.woff2") format("woff2");font-display:swap}
+@font-face{font-family:ProfileBrands;src:url("../webfonts/fa-brands-400.woff2") format("woff2");font-display:swap}
+@font-face{font-family:ProfileScholar;src:url("../fonts/academicons.woff") format("woff");font-display:swap}
+.home .wrap{width:min(1250px,89%)}
+.profile-layout{display:grid;grid-template-columns:22% minmax(0,1fr);gap:6%;padding-top:3.5rem}
+.profile{align-self:start;font-size:.94rem;line-height:1.55;max-width:260px}
+.profile img{display:block;width:80%;max-width:210px;height:auto;aspect-ratio:1;border-radius:50%;background:white;object-fit:cover;padding:5px;border:1px solid var(--line)}
+.identity strong{display:block;margin:.75rem 0 .32rem;color:var(--ink);font-size:1.25rem}
+.identity span{color:var(--muted)}
+.identity p{margin:.55rem 0 1.15rem}
+.profile ul{list-style:none;margin:0;padding:0}
+.profile li,.profile li a{display:flex;align-items:baseline;gap:.7rem}
+.profile li{padding:.35rem 0}
+.profile li a{text-decoration:none;color:inherit}
+.profile li a:hover{color:var(--teal);text-decoration:underline}
+.profile i{font:1rem ProfileSolid;width:1.15rem;text-align:center;flex-shrink:0}
+.profile .network{font-family:ProfileBrands}
+.profile .scholar{font-family:ProfileScholar}
+.orcid{color:#8bad1e}
+.kaggle{color:#0097c7}
+.short .note{margin-top:.55rem}
+.portfolio h3{font-size:1.35rem}
+.portfolio article{margin-bottom:2rem;scroll-margin-top:2rem}
+.rankings{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.94em}
+.rankings td,.rankings th{text-align:left;border-bottom:1px solid var(--line);padding:.72rem .4rem}
+.rankings td:last-child,.rankings th:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media screen and (min-width:961px) and (min-height:840px){.profile{position:sticky;top:2rem}}
+@media screen and (max-width:960px){
+.profile-layout{display:block;padding-top:2rem}
+.profile{display:grid;grid-template-columns:118px auto;gap:0 1.4rem;max-width:none;border-bottom:1px solid var(--line);padding-bottom:1.2rem;margin-bottom:2rem}
+.profile img{width:100%;grid-row:1/3}
+.identity strong{display:inline;margin-right:.5rem}
+.identity p{margin:.2rem 0}
+.profile ul{display:flex;flex-wrap:wrap;gap:0 1rem}
+.profile .networks{grid-column:1/-1;justify-content:space-between;margin-top:.8rem}
+.profile li,.profile li a{gap:.4rem}
+}
 .hero h1{font-size:clamp(3.3rem,6.6vw,5.7rem);margin:.6rem 0 1.2rem}
 .hero .lead{font:clamp(1.4rem,2.2vw,1.86rem)/1.38 var(--serif);color:var(--ink);margin-bottom:1rem}
 :lang(zh-CN) .lead{line-height:1.55}
-figure{position:relative;padding:0 10px 0 0}
-figure:before{position:absolute;content:"";top:12px;left:12px;right:0;bottom:35px;border:1px solid #90b0a9;border-radius:52% 52% 0 0;z-index:-1}
-figure img{display:block;width:100%;height:auto;aspect-ratio: .86;object-fit:cover;border-radius:50% 50% 2px 2px}
-figcaption{color:var(--muted);font-size:14px;margin-top:1.35rem;text-align:center}
 .eyebrow,.label,.num{color:var(--rust);font:650 .79rem/1.5 "Segoe UI",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.125em}
 .eyebrow:before{content:"";display:inline-block;vertical-align:middle;border-top:2px solid currentColor;width:2rem;margin-right:12px}
 .links{flex-wrap:wrap;gap:10px 1.4rem;font-size:.97rem;margin:1.4rem 0}
@@ -50,7 +83,7 @@ figcaption{color:var(--muted);font-size:14px;margin-top:1.35rem;text-align:cente
 .areas span:last-child{margin-left:auto;color:var(--teal)}
 .areas .num{margin:0}
 .short{margin-bottom:1.75rem}
-.meta,figcaption,.note,.authors{color:var(--muted)}
+.meta,.note,.authors{color:var(--muted)}
 .meta{font-size:.95rem;font-variant-numeric:tabular-nums}
 .meta+h3{margin-top:.35rem}
 .intro,.cv-head{padding:3.6rem 0 2.25rem}
@@ -78,10 +111,9 @@ details p{margin-top:.8rem}
 .cv .meta{font-size:.91rem}
 footer.wrap{flex-wrap:wrap;gap:.8rem 2rem;margin-top:4rem;padding:2rem 0 3rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
 footer a:last-child{margin-left:auto}
-@media screen and (max-width:1030px){
+@media screen and (max-width:1160px){
 .top{flex-wrap:wrap;gap:8px;padding:18px 0 8px}
 nav{order:3;flex-basis:100%;flex-wrap:wrap;gap:2px 20px}
-.hero{gap:5%;grid-template-columns:minmax(0,1fr) 31%}
 }
 @media screen and (max-width:720px){
 body{font-size:16px}
@@ -92,18 +124,25 @@ nav a{white-space:normal;align-self:stretch;display:grid;align-items:center}
 .hero .links{gap:12px;font-size:.86rem}
 .hero .button{padding:.6rem .8rem;font-size:.86rem}
 .lang{padding-left:.8rem}
-.brand{font-size:20px}
-.mark{width:34px;height:34px;font-size:17px}
+.brand{font-size:clamp(14px,4.3vw,20px)}
+.mark{display:none}
+.lang{padding-left:.5rem;font-size:13px}
 .hero,.row,.entry{display:block;position:relative}
-.hero{padding:2.5rem 0 2rem}
+.hero{padding:0 0 2rem}
+.profile{grid-template-columns:80px auto;gap:.4rem 1rem;font-size:14px;margin-bottom:1.7rem}
+.profile img{grid-row:auto}
+.profile .affiliation,.profile .networks{grid-column:1/-1;margin:0;font-size:13px}
+.profile .networks{display:grid;grid-template-columns:auto auto auto;gap:0 6px}
+.profile i{font-size:.87rem;width:.9rem}
+.profile li,.profile li a{gap:.3rem}
+.rankings{font-size:.8rem}
+@media(max-width:385px){.profile .networks{grid-template-columns:1fr 1fr}.top{gap:4px}.lang{border:none;padding:0}}
 .hero h1,.cv-head h1{font-size:clamp(2.1rem,8vw,3.5rem)}
 .hero h1{margin:.65rem 0 1.6rem}
 .hero h1 small{display:block;font-size:1.15rem;margin:.35rem 0 0}
-.hero .eyebrow{font-size:.68rem;padding-right:6.1rem}
-.eyebrow:before,figcaption,figure:before{display:none}
+.hero .eyebrow{font-size:.68rem;padding-right:0}
+.eyebrow:before{display:none}
 .hero .lead{font-size:1.35rem}
-figure{position:absolute;right:0;top:2.4rem;width:23%;max-width:92px;padding:0}
-figure img{aspect-ratio:1;border-radius:50%}
 .links{gap:.65rem 1rem;font-size:.9rem}
 .row{padding:1.8rem 0}
 .row h2{margin-bottom:1rem}
@@ -120,6 +159,8 @@ footer a:last-child{margin:0}
 }
 @page{size:A4;margin:15mm 17mm}
 @media print{
+.screen-detail,.profile{display:none}
+.profile-layout{display:block}
 body.cv{background:#fff;color:#172b30;font:10pt/1.38 Arial,"Microsoft YaHei",sans-serif;print-color-adjust:exact;-webkit-print-color-adjust:exact}
 .cv header,.cv footer,.cv .button,.skip{display:none}
 .cv .wrap{width:100%;min-height:0}
