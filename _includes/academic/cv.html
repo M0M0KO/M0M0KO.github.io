@@ -1,0 +1,23 @@
+<div class="cv-head">
+<div><h1>{% if zh %}严佳涛 <small>Jiatao Yan</small>{% else %}Jiatao Yan <small lang="zh-CN">严佳涛</small>{% endif %}</h1>
+<p>{% if zh %}神经生物学博士研究生 · 杭州师范大学基础医学院{% else %}PhD Student in Neurobiology · Hangzhou Normal University{% endif %}</p></div>
+<a class="button" href="/files/CV{% if zh %}-cn{% endif %}.pdf">{% if zh %}下载简历{% else %}Download CV{% endif %} ↓ PDF</a></div>
+<div class="links contact"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><a href="{{ site.url }}">momokoyjt.top</a><a href="{{ site.author.orcid }}">ORCID 0000-0002-2302-8407</a></div>
+<p class="summary">{% if zh %}研究方向包括意识障碍评估、计算神经科学、脑机接口和医学人工智能。结合 EEG、fMRI 与 fNIRS 研究脑活动和行为之间的关系。{% else %}I study the relationship between brain activity and behavior using EEG, fMRI and fNIRS. My interests include disorders of consciousness, computational neuroscience, brain–computer interfaces and medical AI.{% endif %}</p>
+<h2 class="label">{% if zh %}教育背景{% else %}Education{% endif %}</h2>
+{% include academic/entries.html rows=profile.education %}
+<h2 class="label">{% if zh %}科研与实习经历{% else %}Research and professional experience{% endif %}</h2>
+{% include academic/entries.html rows=profile.experience %}
+<section class="second">
+<h2 class="label">{% if zh %}署名期刊论文{% else %}Peer-reviewed articles{% endif %}</h2>
+{% for paper in papers %}<article class="reference">
+<h3 lang="en"><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3>
+<p class="authors">{{ paper.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
+<p class="meta">{{ paper.venue }} · {{ paper.year }} · {{ paper.volume }} · <a href="https://doi.org/{{ paper.doi }}">{{ paper.doi }}</a></p>
+<p class="note">{{ paper.contribution[i] }}</p></article>{% endfor %}
+<h2 class="label">{% if zh %}技术支持 · 未署名{% else %}Technical contributions · Non-author role{% endif %}</h2>
+{% for paper in support %}<article class="reference"><h3 lang="en"><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3><p class="meta">{{ paper.venue }} · {{ paper.year }} · {{ paper.doi }}</p><p class="note">{{ paper.contribution[i] }}</p></article>{% endfor %}
+{% include academic/service.html %}
+<h2 class="label">{% if zh %}方法与工具{% else %}Methods and tools{% endif %}</h2>
+<p>{% if zh %}多模态影像分析、脑信号解码、机器学习与交叉验证。常用 Python、PyTorch、scikit-learn 和 Git。{% else %}Multimodal image analysis, neural decoding, machine learning and cross-validation. Python, PyTorch, scikit-learn and Git.{% endif %}</p>
+</section>
