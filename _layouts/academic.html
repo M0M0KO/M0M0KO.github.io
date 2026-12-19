@@ -1,0 +1,73 @@
+{% assign zh = false %}{% assign i = 0 %}{% assign base = '/' %}{% assign other = '/cn/' %}
+{% if page.lang == 'zh-CN' %}{% assign zh = true %}{% assign i = 1 %}{% assign base = '/cn/' %}{% assign other = '/' %}{% endif %}
+{% assign profile = site.data.profile %}
+{% assign nav = site.data.navigation.academic %}
+{% assign current = nav | where: 'key', page.section | first %}
+{% assign alt = current.slug %}{% if page.section == 'article' %}{% assign alt = 'publications/' %}{% endif %}
+{% assign papers = site.publications | where: 'kind', 'authored' | sort: 'order' %}
+{% assign support = site.publications | where: 'kind', 'support' %}
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.section != 'home' %}{{ page.title | escape }} · {% endif %}{% if zh %}严佳涛{% else %}Jiatao Yan{% endif %} · {% if zh %}杭州师范大学{% else %}Hangzhou Normal University{% endif %}</title>
+<meta name="description" content="{% if zh %}严佳涛，杭州师范大学神经生物学博士研究生，研究意识障碍、计算神经科学与脑机接口。{% else %}Jiatao Yan studies consciousness, computational neuroscience and brain–computer interfaces at Hangzhou Normal University.{% endif %}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if current %}<link rel="alternate" hreflang="en" href="{{ current.slug | prepend: '/' | absolute_url }}">
+<link rel="alternate" hreflang="zh-CN" href="{{ current.slug | prepend: '/cn/' | absolute_url }}">{% endif %}
+<link rel="icon" href="/images/favicon.ico">
+<link rel="stylesheet" href="/assets/css/academic.css">
+</head>
+<body class="{{ page.section }}">
+<a class="skip" href="#main">{% if zh %}跳到正文{% else %}Skip to content{% endif %}</a>
+<header class="wrap top">
+<a class="brand" href="{{ base }}"><span class="mark" aria-hidden="true">JY</span>{% if zh %}严佳涛{% else %}Jiatao Yan{% endif %}</a>
+<nav aria-label="{% if zh %}主导航{% else %}Main{% endif %}">
+{% for item in nav %}<a href="{{ base }}{{ item.slug }}"{% if item.key == page.section %} aria-current="page"{% endif %}>{{ item.labels[i] }}</a>{% endfor %}
+</nav>
+<a class="lang" href="{{ other }}{{ alt }}{% if page.section == 'article' %}#paper-{{ page.order }}{% endif %}">{% if zh %}English{% else %}中文{% endif %}</a>
+</header>
+<main class="wrap" id="main">
+{% if page.section != 'home' and page.section != 'cv' and page.section != 'article' %}
+<div class="intro"><h1>{{ page.title | escape }}</h1></div>
+{% endif %}
+{% case page.section %}
+{% when 'home' %}{% include academic/home.html %}
+{% when 'research' %}
+{% for item in profile.research %}
+<section class="row" id="area-{{ forloop.index }}">
+  <h2><span class="num">0{{ forloop.index }}</span>{{ item.title[i] }}</h2>
+  <div><h3>{{ item.question[i] }}</h3><p>{{ item.body[i] }}</p></div>
+</section>
+{% endfor %}
+{% when 'papers' %}
+<p class="links"><a href="{{ site.author.orcid }}">ORCID ↗</a><a href="{{ site.author.googlescholar }}">Google Scholar ↗</a></p>
+<h2 class="label">{% if zh %}署名期刊论文{% else %}Peer-reviewed articles{% endif %}</h2>
+{% for paper in papers %}{% include academic/paper.html %}{% endfor %}
+<h2 class="label">{% if zh %}科研技术支持 · 未署名{% else %}Technical contributions · Non-author role{% endif %}</h2>
+{% for paper in support %}{% include academic/paper.html %}{% endfor %}
+{% when 'article' %}
+{% assign paper = page %}<p class="links"><a href="/publications/">← Publications</a></p>
+{% include academic/paper.html %}
+{% when 'software' %}
+<h2 class="label">{% if zh %}公开代码{% else %}Public code{% endif %}</h2>
+{% for item in profile.software %}
+<section class="row"><h2>{{ item.title[i] }}</h2><div><p>{{ item.note[i] }}</p>
+<a href="https://github.com/{{ site.author.github }}/{{ item.repo }}">GitHub / {{ item.repo }} ↗</a></div></section>
+{% endfor %}
+<section class="row"><h2>{% if zh %}软件著作权{% else %}Software registrations{% endif %}</h2>
+<div>{% for row in profile.copyrights %}<p>{% if zh %}{{ row[2] }}{% else %}{{ row[1] }}{% endif %} <span class="meta">{{ row[0] }}</span></p>{% endfor %}</div></section>
+<section class="row"><h2>{% if zh %}专利申请{% else %}Patent application{% endif %}</h2><div><p>{% if zh %}吸烟行为识别摄像头及判定方法{% else %}Camera and method for detecting smoking behavior{% endif %}</p><p class="meta">202310277784.1 · {% if zh %}申请已撤回{% else %}Application withdrawn{% endif %}</p></div></section>
+{% when 'service' %}
+{% include academic/service.html %}
+{% when 'cv' %}{% include academic/cv.html %}
+{% when 'missing' %}<p><a href="/">Home</a> · <a href="/cn/">返回首页</a></p>
+{% else %}{{ content }}
+{% endcase %}
+</main>
+<footer class="wrap"><span>© {{ site.time | date: '%Y' }} Jiatao Yan</span>
+<a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+<a href="https://github.com/{{ site.author.github }}">GitHub ↗</a><a href="{{ site.author.orcid }}">ORCID ↗</a>
+<a href="#main">{% if zh %}回到顶部{% else %}Back to top{% endif %} ↑</a></footer>
+</body></html>
