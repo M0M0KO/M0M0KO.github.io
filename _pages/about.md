@@ -27,7 +27,7 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
   </div>
   <div class="highlight-item">
     <i class="fas fa-trophy" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>Experience:</strong> Kaggle Competitions Expert with bronze medals in PhysioNet ECG Digitization and Recod.ai/LUC Image Forgery Detection, Top 4% in Podcast Listening Time and Top 5% in Calorie Expenditure, Challenge Cup competition, National-level Undergraduate Innovation Training Program, contributions to four registered software programs and two withdrawn patent applications</p>
+    <p><strong>Experience:</strong> Kaggle Competitions Expert with bronze medals in PhysioNet ECG Digitization and Recod.ai/LUC Image Forgery Detection, Top 4% in Podcast Listening Time and Top 5% in Calorie Expenditure, Challenge Cup competition, National-level Undergraduate Innovation Training Program, contributions to four registered software programs and two patent applications</p>
   </div>
 </div>
 
@@ -127,18 +127,10 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
 
 <div class="achievements-preview">
   <div class="achievement-card">
-    <i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
+    <i class="fas fa-medal" style="font-size: 1.2em; color: #CD7F32; margin-right: 0.5em;"></i>
     <div>
-      <h4>Predict Podcast Listening Time Competition</h4>
-      <p>Ranked {{ site.data.profile.competitions.podcast.rank }} (Top 4%) | Kaggle Global Competition</p>
-    </div>
-  </div>
-
-  <div class="achievement-card">
-    <i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
-    <div>
-      <h4>Predict Calorie Expenditure Competition</h4>
-      <p>Ranked {{ site.data.profile.competitions.calorie.rank }} (Top 5%) | Kaggle Global Competition</p>
+      <h4>Recod.ai/LUC · Scientific image forgery detection</h4>
+      <p>Bronze Medal | Ranked {{ site.data.profile.competitions.recod.rank }} | Kaggle Global Competition</p>
     </div>
   </div>
 
@@ -151,10 +143,18 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
   </div>
 
   <div class="achievement-card">
-    <i class="fas fa-medal" style="font-size: 1.2em; color: #CD7F32; margin-right: 0.5em;"></i>
+    <i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
     <div>
-      <h4>Recod.ai/LUC · Scientific image forgery detection</h4>
-      <p>Bronze Medal | Ranked {{ site.data.profile.competitions.recod.rank }} | Kaggle Global Competition</p>
+      <h4>Predict Calorie Expenditure Competition</h4>
+      <p>Ranked {{ site.data.profile.competitions.calorie.rank }} (Top 5%) | Kaggle Global Competition</p>
+    </div>
+  </div>
+
+  <div class="achievement-card">
+    <i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
+    <div>
+      <h4>Predict Podcast Listening Time Competition</h4>
+      <p>Ranked {{ site.data.profile.competitions.podcast.rank }} (Top 4%) | Kaggle Global Competition</p>
     </div>
   </div>
 

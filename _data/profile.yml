@@ -45,7 +45,7 @@ research:
   - projects: [bci-care]
     title: ["Brain–computer interfaces", "脑机接口"]
     question: ["Will a decoder still work on another day or for a new person?", "换一天、换一个人，解码器还能工作吗？"]
-    body: ["I study motor imagery using EEG and functional near-infrared spectroscopy (fNIRS). A key question is how much a decoder depends on the individual or the recording session.", "我用脑电和功能近红外光谱（fNIRS）研究运动想象，关注解码器对个体特征和单次采集条件的依赖程度。"]
+    body: ["I study how well EEG decoders for motor imagery generalize across people and recording sessions.", "我研究如何从脑电信号中识别运动想象，关注同一个解码器在不同人、不同采集时间下的表现。"]
   - projects: [medical-images, ct-fusion]
     title: ["Medical AI and multimodal imaging", "医学人工智能与多模态影像"]
     question: ["What does an image add to a clinical prediction?", "加入影像后，临床预测能多获得哪些信息？"]
@@ -175,77 +175,78 @@ projects:
     title: ["Research interest in embodied intelligence and sensorimotor learning", "研究兴趣 · 具身智能与感觉运动学习"]
     summary: ["I am interested in how an agent learns a relationship between its actions and the sensory feedback that follows.", "我关注智能体如何从自己的动作和随后的感觉反馈中学习。"]
     detail: ["One question I follow is how a robot adjusts its next movement when an object moves differently than it expected. I am also interested in reinforcement learning for control and coordination between agents.", "例如，机器人推动物体时，如果物体移动的距离与预期不同，它会怎样调整下一次动作？我也关注强化学习在运动控制与多智能体协作中的应用。"]
+# Kaggle Close dates (UTC), newest first.
 competitions:
+  rogii:
+    title: ["ROGII · Wellbore Geology Prediction", "ROGII 井筒地质预测"]
+    date: "2026.08.05"
+    rank: "1,238/6,125"
+    slug: rogii-wellbore-geology-prediction
+    icon: mountain
+  orbit:
+    title: ["Orbit Wars", "Orbit Wars 轨道策略竞赛"]
+    date: "2026.07.07"
+    rank: "540/4,729"
+    slug: orbit-wars
+    icon: satellite
+  bird:
+    title: ["BirdCLEF+ 2026", "BirdCLEF+ 2026 生物声学物种识别"]
+    date: "2026.06.03"
+    rank: "948/4,094"
+    slug: birdclef-2026
+    icon: dove
   recod:
     title: ["Recod.ai/LUC · Scientific image forgery detection", "Recod.ai/LUC 科研图像篡改检测"]
-    date: "2026"
+    date: "2026.04.22"
     rank: "137/1,564"
     slug: recodai-luc-scientific-image-forgery-detection
     icon: chart-line
     medal: ["Bronze", "铜牌"]
   ecg:
     title: ["PhysioNet · ECG image digitization", "PhysioNet 心电图数字化"]
-    date: "2026.01.23"
+    date: "2026.01.22"
     rank: "97/1,424"
     slug: physionet-ecg-image-digitization
     icon: chart-line
     medal: ["Bronze", "铜牌"]
     top: 7
-  rogii:
-    title: ["ROGII · Wellbore Geology Prediction", "ROGII 井筒地质预测"]
-    date: "2026"
-    rank: "1,238/6,125"
-    slug: rogii-wellbore-geology-prediction
-    icon: mountain
-  orbit:
-    title: ["Orbit Wars", "Orbit Wars 轨道策略竞赛"]
-    date: "2026"
-    rank: "540/4,729"
-    slug: orbit-wars
-    icon: satellite
-  bird:
-    title: ["BirdCLEF+ 2026", "BirdCLEF+ 2026 生物声学物种识别"]
-    date: "2026"
-    rank: "948/4,094"
-    slug: birdclef-2026
-    icon: dove
   rna:
     title: ["Stanford RNA 3D Folding", "斯坦福 RNA 三维折叠"]
-    date: "2025.09.25"
+    date: "2025.09.24"
     rank: "338/1,516"
     slug: stanford-rna-3d-folding
     icon: dna
   wave:
     title: ["Yale/UNC · Geophysical waveform inversion", "耶鲁大学与北卡罗来纳大学地球物理波形反演"]
-    date: "2025.07.01"
+    date: "2025.06.30"
     rank: "255/1,365"
     slug: waveform-inversion
     icon: wave-square
     top: 19
   byu:
     title: ["BYU · Locating bacterial flagellar motors", "BYU 细菌鞭毛马达定位"]
-    date: "2025.06.05"
+    date: "2025.06.04"
     rank: "315/1,136"
     slug: byu-locating-bacterial-flagellar-motors-2025
     icon: microscope
     top: 28
   calorie:
     title: ["Calorie expenditure", "卡路里消耗预测"]
-    date: "2025.06.01"
+    date: "2025.05.31"
     rank: "178/4,316"
     slug: playground-series-s5e5
     icon: chart-line
     top: 5
   podcast:
     title: ["Podcast listening time", "播客收听时长预测"]
-    date: "2025.05.01"
+    date: "2025.04.30"
     rank: "116/3,310"
     slug: playground-series-s5e4
     icon: chart-line
     top: 4
   hubmap:
     title: ["HuBMAP + HPA", "HuBMAP + HPA"]
-    date: "2022.09.23"
+    date: "2022.09.22"
     rank: "441/1,174"
     slug: hubmap-organ-segmentation
     icon: chart-line

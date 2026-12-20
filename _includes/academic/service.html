@@ -14,7 +14,7 @@
 <tbody>
 {% for pair in profile.competitions %}
   {% assign c = pair[1] %}
-  <tr><td>{{ c.date | slice: 0, 4 }}</td>
+  <tr><td><time datetime="{{ c.date | replace: '.', '-' }}" title="{{ c.date }}">{{ c.date | slice: 0, 4 }}</time></td>
     <td><a href="https://www.kaggle.com/competitions/{{ c.slug }}">{{ c.title[i] }}</a>
       {% if c.medal %} · <strong><i aria-hidden="true" class="fas fa-medal"></i> {{ c.medal[i] }}</strong>
       {% elsif pair[0] == 'calorie' or pair[0] == 'podcast' %} · <strong>{% if zh %}前{% else %}Top{% endif %} {{ c.top }}%</strong>{% endif %}
