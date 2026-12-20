@@ -104,15 +104,15 @@ section: home
     </div>
   </div>
 
-  {% assign featured = site.projects | where: 'project_key', 'image-review' | where: 'lang', page.lang | first %}
+  {% assign featured = site.projects | where: 'project_key', 'ct-fusion' | where: 'lang', page.lang | first %}
   <div class="project-card">
     <div class="project-icon">
-      <i class="fas fa-images" style="font-size: 1.5em; color: #4285F4;"></i>
+      <i class="fas fa-clinic-medical" style="font-size: 1.5em; color: #4285F4;"></i>
     </div>
     <div class="project-details">
-      <h4><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a>（NDA）</h4>
+      <h4><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a></h4>
       <p>{{ featured.excerpt | strip_html }}</p>
-      <p class="tech-used">Python | 计算机视觉 | 图像分析</p>
+      <p class="tech-used">多期 CT | 特征融合 | 预后预测</p>
     </div>
   </div>
 </div>

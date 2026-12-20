@@ -30,34 +30,40 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 
 <div class="education">
   <div class="education-entry">
-    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>生物学博士研究生（研究方向：神经生物学）</h3>
-    <p><em>杭州师范大学基础医学院</em><br>
-2026.09 至今</p>
-    <ul><li>浙江－比利时意识障碍联合实验室。导师为狄海波教授和 Steven Laureys 教授。</li></ul>
+    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>生物学博士研究生</h3>
+    <p><em>{{ site.data.profile.education[0].place[1] }}</em><br>
+    中国杭州 | 2026年9月 – 至今</p>
+    <ul>
+      <li><strong>研究方向：</strong> 神经生物学，主要研究意识障碍、计算神经科学与脑机接口。</li>
+      <li><strong>实验室：</strong> 浙江－比利时意识障碍联合实验室</li>
+      <li><strong>导师：</strong> 狄海波教授、Steven Laureys 教授</li>
+    </ul>
   </div>
+
   <div class="education-entry">
     <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>人工智能与自适应系统硕士（Distinction）</h3>
-    <p><em>萨塞克斯人工智能学院，浙江工商大学</em><br>
-    中国杭州 | 2024年9月 - 2026年1月</p>
+    <p><em>{{ site.data.profile.education[1].place[1] }}</em><br>
+    中国杭州 | 2024年9月 – 2026年1月</p>
     <ul>
-      <li><strong>核心课程：</strong>动物与机器中的智能，智能系统技术，图像处理，自然语言处理，机器学习</li>
-      <li><strong>导师：</strong>Temitayo Olugbade助理教授（萨塞克斯大学）、Peter Wijeratne助理教授（萨塞克斯大学）和谢满德教授（浙江工商大学）</li>
-      <li><strong>研究方向：</strong>将物理模型整合到VAE框架中，提高潜在空间的可解释性。</li>
-      <li><strong>综合平均分：</strong>79</li>
-      <li><strong>毕业论文题目：</strong>Disentangling physics, anatomical, time, and identity information in latent variables of medical images（阿尔茨海默病相关的医学影像可解释表征学习）</li>
+      <li><strong>研究方向：</strong> 医学影像表征学习。我尝试把物理模型引入变分自编码器（VAE），分析潜变量如何反映解剖结构、个体差异和时间变化。</li>
+      <li><strong>导师：</strong> Temitayo Olugbade 助理教授、Peter Wijeratne 助理教授（萨塞克斯大学），谢满德教授（浙江工商大学）</li>
+      <li><strong>毕业论文：</strong> <em lang="en">Disentangling physics, anatomical, time, and identity information in latent variables of medical images</em>（阿尔茨海默病相关医学影像的可解释表征学习）</li>
+      <li><strong>综合平均分：</strong> 79</li>
+      <li><strong>核心课程：</strong> 动物与机器中的智能、智能系统技术、图像处理、自然语言处理、机器学习</li>
+      <li><strong>校内经历：</strong> 班委</li>
     </ul>
   </div>
 
   <div class="education-entry">
     <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>计算机科学与技术（工学学士）</h3>
-    <p><em>温州商学院</em><br>
-    中国温州 | 2019年9月 - 2023年6月</p>
+    <p><em>{{ site.data.profile.education[2].place[1] }}</em><br>
+    中国温州 | 2019年9月 – 2023年6月</p>
     <ul>
-      <li><strong>GPA：</strong> 3.41/5.0 (84.7/100)</li>
-      <li><strong>毕业论文：</strong> "基于深度学习和骨架框架的吸烟行为检测"</li>
-      <li><strong>相关课程：</strong> 数据结构与算法，Python编程，数据分析，机器学习</li>
-      <li><strong>论文指导教师：</strong> 匡芳君教授</li>
-      <li><strong>校内经历：</strong> 本科期间担任学生会干事、校级社团社长；硕士期间担任班委</li>
+      <li><strong>论文导师：</strong> 匡芳君教授</li>
+      <li><strong>毕业论文：</strong> 《基于深度学习和骨架框架的吸烟行为检测》</li>
+      <li><strong>GPA：</strong> 3.41/5.0（84.7/100）</li>
+      <li><strong>相关课程：</strong> 数据结构与算法、Python 编程、数据分析、机器学习</li>
+      <li><strong>校内经历：</strong> 学生会干事、校级社团社长</li>
     </ul>
   </div>
 </div>
@@ -205,9 +211,13 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 
 ## 学术成果与奖项
 
-2025 年 IEEE 系统、人类与控制论国际会议（SMC）审稿人。[学术服务与荣誉](/cn/service/)
-
 <div class="achievements">
+  <div class="achievement-item">
+    <div class="achievement-content">
+      <h4><i class="fas fa-user-check" aria-hidden="true" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i><a href="/cn/service/#service">{{ site.data.profile.service[0].note[1] }} (SMC)</a></h4>
+      <p><strong>审稿人</strong> | {{ site.data.profile.service[0].dates[1] }}</p>
+    </div>
+  </div>
 
   {% include academic/cv-competitions.html lang_index=1 %}
 
@@ -238,13 +248,13 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 ## 项目经历
 
 <div class="projects">
+  {% assign project = site.data.profile.projects | where: "id", "documents" | first %}
   <div class="project-entry">
-    <h3><i class="fas fa-user-astronaut" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>科研文档与图像审阅</h3>
-    <div class="project-details"><p>我参与开发科研文档审阅工具，从 PDF 中提取图片并保留所在页码，方便审阅人回到原文核对疑似重复的区域。</p><p>我参与图像提取、相似检索与可视化，把疑似匹配区域标在图上，供审阅人逐一比较。</p></div>
-  </div>
-  <div class="project-entry">
-    <h3><i class="fas fa-user-astronaut" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>文档审查与多智能体协作</h3>
-    <div class="project-details"><p>实习期间，我参与开发文档预览、OCR 文字识别、信息提取与人工审阅流程。</p><p>我参与将提取的条款与原文段落、页码关联，让审阅人可以回查出处，也可以中断任务后继续处理。</p></div>
+    <h3><i class="fas fa-{{ site.data.project_icons["documents"] }}" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>文档审查与多智能体协作</h3>
+    <div class="project-details">
+      <p>实习期间，我参与开发文档预览、OCR 识别和条款提取功能。审阅人可以从提取结果跳回原文，也可以暂停任务，稍后继续审阅。</p>
+      <p><strong>时间：</strong> {{ project.dates[1] }}</p>
+    </div>
   </div>
   <div class="project-entry">
     <h3><i class="fas fa-microscope" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>多模态3D医学图像分割</h3>
