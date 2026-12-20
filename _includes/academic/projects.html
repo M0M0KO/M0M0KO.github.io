@@ -1,0 +1,22 @@
+{% for item in profile.research %}
+<section class="row" id="area-{{ forloop.index }}">
+  <h2><span class="num">0{{ forloop.index }}</span>{{ item.title[i] }}</h2>
+  <div><h3>{{ item.question[i] }}</h3><p>{{ item.body[i] }}</p></div>
+</section>
+{% endfor %}
+<p class="links"><a href="https://github.com/{{ site.author.github }}">GitHub ↗</a><a href="{{ base }}software/">{% if zh %}公开代码与软件登记{% else %}Public code and software registrations{% endif %} →</a></p>
+<h2 class="label" id="projects">{% if zh %}项目经历与学习方向{% else %}Projects and interests{% endif %}</h2>
+{% include academic/filters.html groups=site.project_category %}
+{% for category in site.project_category %}
+{% assign members = profile.projects | where: 'category', category[0] %}
+<section class="project-category" id="category-{{ category[0] }}">
+<div class="row portfolio"><h2 class="category-title">{% if zh %}{{ category[1].zh }}{% else %}{{ category[1].title }}{% endif %}</h2>
+<div>{% for item in members %}
+<article id="{{ item.id }}"><p class="meta">{{ item.dates[i] }}</p>
+<h3><a href="/projects/{{ item.slug }}{% if zh %}-cn{% endif %}/">{{ item.title[i] }} ↗</a></h3>
+<p>{{ item.summary[i] }}</p><p>{{ item.detail[i] }}</p>
+{% if item.paper %}<p><a href="{{ base }}publications/#paper-{{ item.paper }}">{% if zh %}相关论文{% else %}Related paper{% endif %} →</a></p>{% endif %}
+</article>{% endfor %}</div></div>
+</section>{% endfor %}
+<section class="row"><h2>{% if zh %}其他兴趣{% else %}Other interests{% endif %}</h2>
+<p>{% if zh %}我也关注具身智能与多智能体协作，尤其想了解智能体如何根据动作得到的反馈调整下一步选择，以及多个智能体如何分工完成同一项任务。{% else %}I also follow work on embodied AI and multi-agent systems. I’m interested in how agents use feedback from their actions to decide what to do next and how they divide a task among themselves.{% endif %}</p></section>

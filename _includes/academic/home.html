@@ -16,6 +16,9 @@
 <section class="row"><h2>{% if zh %}近况{% else %}Recent activity{% endif %}</h2>
 <div><p class="meta">{% if zh %}2026 年 9 月{% else %}September 2026{% endif %}</p>
 <p>{% if zh %}进入杭州师范大学基础医学院攻读神经生物学博士学位。{% else %}I began my doctoral studies in the School of Basic Medical Sciences at Hangzhou Normal University.{% endif %}</p></div></section>
+<section class="row"><h2>{% if zh %}教育背景{% else %}Education{% endif %}</h2>
+<div>{% for degree in profile.education %}<div class="short"><p class="meta">{{ degree.dates[i] }}</p><h3>{{ degree.title[i] }}</h3><p>{{ degree.place[i] }}</p></div>{% endfor %}
+<a href="{{ base }}cv/">{% if zh %}课程、毕业设计与实习经历{% else %}Coursework, theses and internships{% endif %} →</a></div></section>
 <section class="row"><h2>{% if zh %}研究方向{% else %}Research{% endif %}</h2>
 <div class="areas">{% for item in profile.research %}<a href="{{ base }}projects/#area-{{ forloop.index }}"><span class="num">0{{ forloop.index }}</span>{{ item.title[i] }} <span>↗</span></a>{% endfor %}</div></section>
 <section class="row"><h2>{% if zh %}论文{% else %}Publications{% endif %}</h2>

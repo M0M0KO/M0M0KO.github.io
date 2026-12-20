@@ -1,36 +1,15 @@
 ---
-title: "测试"
-excerpt: "测试"
-header:
-  teaser: 
+layout: single
+section: project
 collection: projects
 category: vision
-date: 2024-05-01
+title: "从目标检测到动作识别"
+lang: zh-CN
+project_key: pose
 permalink: /projects/yolov11-lcdfs-cn/
-repository: "https://github.com/M0M0KO/test"
+translation: /projects/yolov11-lcdfs/
 ---
 
-## 项目概述
-
-测试
-
-### 项目目标：
-
-测试
-
-## 数据分析流程
-
-测试
-
-### 1. 测试
-测试
-
-### 2. 测试
-测试
-
-### 3. 测试
-测试
-
-### 4. 测试
-
-测试
+{% include academic/context.html %}
+{% assign item = profile.projects | where: "id", page.project_key | first %}
+{% include academic/project.html %}

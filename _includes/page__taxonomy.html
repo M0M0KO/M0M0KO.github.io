@@ -4,6 +4,12 @@
   {% include tag-list.html %}
 {% endif %}
 
-{% if site.category_archive.type and page.categories[0] and page.collection != 'publications' %}
+{% if page.collection == 'projects' %}
+  {% assign key = page.category | default: page.categories.first %}{% assign category = site.project_category[key] %}
+  <p class="page__taxonomy"><i class="fa fa-folder-open" aria-hidden="true"></i>
+    {% if page.lang == 'zh-CN' %}<a href="/cn/projects/#category-{{ key }}">{{ category.zh }}</a>
+    {% else %}<a href="/projects/#category-{{ key }}">{{ category.title }}</a>{% endif %}
+  </p>
+{% elsif site.category_archive.type and page.categories[0] and page.collection != 'publications' %}
   {% include category-list.html %}
 {% endif %}

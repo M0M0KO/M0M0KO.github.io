@@ -5,5 +5,29 @@
 <p>{{ paper.contribution[i] }}</p>
 {% if paper.methods %}<p>{{ paper.methods[i] }}</p>{% endif %}
 <div class="links"><a href="https://doi.org/{{ paper.doi }}">DOI · {{ paper.doi }} ↗</a>
-<details><summary>{% if zh %}引用格式{% else %}Cite{% endif %}</summary><p lang="en">{{ paper.authors }} ({{ paper.year }}). {{ paper.title | escape }}. <em>{{ paper.venue }}</em>, {{ paper.volume }}. https://doi.org/{{ paper.doi }}</p></details></div>
+<details><summary>{% if zh %}引用格式{% else %}Cite{% endif %}</summary>
+{% assign names = paper.authors | split: ', ' %}
+{% assign vol = paper.volume | split: ', ' %}
+{% assign issue = vol[0] | split: '(' %}
+{% assign key = paper.order | prepend: 'ref-' %}
+<div class="citation-tabs">
+{% for style in site.data.citation_styles %}<button class="tab{% if forloop.first %} active{% endif %}" data-tab="{{ key }}-{{ style }}">{{ style }}</button>{% endfor %}
+</div>
+<div lang="en" class="tab-content" id="{{ key }}-AMA-content">
+{% for name in names limit:3 %}{% assign parts = name | split: ' ' %}{{ parts.last }} {{ parts.first | slice: 0 }}{% unless forloop.last %}, {% endunless %}{% endfor %}, et al. {{ paper.title }}. <em>{{ paper.venue }}</em>. {{ paper.year }};{{ vol[0] }}:{{ vol[1] }}. doi:{{ paper.doi }}
+</div>
+<div lang="en" class="tab-content" id="{{ key }}-APA-content" style="display:none">
+{% for name in names %}{% assign parts = name | split: ' ' %}{% if forloop.last %}&amp; {% endif %}{{ parts.last }}, {{ parts.first | slice: 0 }}.{% unless forloop.last %}, {% endunless %}{% endfor %} ({{ paper.year }}). {{ paper.title }}. <em>{{ paper.venue }}, {{ issue.first }}</em>{% if issue.size > 1 %}({{ issue.last }}{% endif %}, {% unless vol[1] contains '–' %}Article {% endunless %}{{ vol[1] }}. https://doi.org/{{ paper.doi }}
+</div>
+<div class="tab-content" id="{{ key }}-BibTeX-content" style="display:none"><pre class="bibtex-content">@article{Yan{{ paper.year }}_{{ paper.order }},
+  author = { {{- names | join: " and " -}} },
+  title = { { {{- paper.title -}} } },
+  journal = { {{- paper.venue -}} },
+  year = { {{- paper.year -}} },
+  volume = { {{- issue.first -}} },{% if issue.size > 1 %}
+  number = { {{- issue.last | remove: ')' -}} },{% endif %}
+  pages = { {{- vol.last | replace: '–', '--' -}} },
+  doi = { {{- paper.doi -}} }
+}</pre></div>
+</details></div>
 </article>

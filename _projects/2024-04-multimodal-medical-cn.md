@@ -1,36 +1,15 @@
 ---
-title: "测试"
-excerpt: "测试"
-header:
-  teaser: 
+layout: single
+section: project
 collection: projects
 category: medical
-date: 2024-04-01
+title: "从多次影像检查中识别变化"
+lang: zh-CN
+project_key: medical-images
 permalink: /projects/multimodal-medical-cn/
-repository: "https://github.com/M0M0KO/test"
+translation: /projects/multimodal-medical/
 ---
 
-## 项目概述
-
-测试
-
-### 项目目标：
-
-测试
-
-## 数据分析流程
-
-测试
-
-### 1. 测试
-测试
-
-### 2. 测试
-测试
-
-### 3. 测试
-测试
-
-### 4. 测试
-
-测试
+{% include academic/context.html %}
+{% assign item = profile.projects | where: "id", page.project_key | first %}
+{% include academic/project.html %}

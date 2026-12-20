@@ -1,35 +1,15 @@
 ---
-title: "test"
-excerpt: "test"
-header:
-  teaser: 
+layout: single
+section: project
 collection: projects
 category: vision
-date: 2024-05-01
+title: "From object detection to gesture recognition"
+lang: en
+project_key: pose
 permalink: /projects/yolov11-lcdfs/
-repository: "https://github.com/M0M0KO/test"
+translation: /projects/yolov11-lcdfs-cn/
 ---
 
-## Project Overview
-
-test
-
-### Project Objectives:
-
-test
-
-## Data Analysis Process
-
-test
-
-### 1. test
-test
-
-### 2. test
-test
-
-### 3. test
-test
-
-### 4. test
-test
+{% include academic/context.html %}
+{% assign item = profile.projects | where: "id", page.project_key | first %}
+{% include academic/project.html %}
