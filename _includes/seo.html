@@ -113,14 +113,22 @@
   </script>
 {% endif %}
 
-{% if site.social %}
+{% if page.section == 'home' %}
   <script type="application/ld+json">
     {
-      "@context" : "http://schema.org",
-      "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
-      "name" : "{{ site.social.name | default: site.name }}",
-      "url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": {{ site.url | append: '/#person' | jsonify }},
+      "name": {{ site.name | jsonify }},
+      "alternateName": "严佳涛",
+      "url": {{ site.url | append: '/' | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "jobTitle": "PhD student in Biology",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Hangzhou Normal University"
+      },
+      "sameAs": [{{ site.author.orcid | jsonify }}, {{ site.author.github | prepend: 'https://github.com/' | jsonify }}]
     }
   </script>
 {% endif %}

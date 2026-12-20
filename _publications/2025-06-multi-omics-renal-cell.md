@@ -2,12 +2,12 @@
 title: 'Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis'
 collection: publications
 permalink: /publications/2025-06-multi-omics-renal-cell/
-excerpt: I applied machine learning to select features from multi-omics data in clear cell renal cell carcinoma.
+excerpt: I reviewed and analyzed the literature for our multi-omics study of prognosis in clear cell renal cell carcinoma. The study combined machine learning with single-cell and spatial transcriptomic analyses.
 date: 2025-06-05
 venue: ACS Omega
 paperurl: https://pmc.ncbi.nlm.nih.gov/articles/PMC12199073/
 citation: 'Sun M, Yang Z, Luo Y, et al. Using multiomics and machine learning: Insights into improving the outcomes of clear cell renal cell carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis. ACS Omega. 2025;10(24):25633–25647. doi:10.1021/acsomega.5c01337'
-citation_apa: 'Sun, M., Yang, Z., Luo, Y., Qin, L., Peng, L., Pan, C., Yan, J., Qiu, T., & Zhang, Y. (2025). Using multiomics and machine learning: Insights into improving the outcomes of clear cell renal cell carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis. ACS Omega, 10(24), 25633–25647. https://doi.org/10.1021/acsomega.5c01337'
+citation_apa: 'Sun, M., Yang, Z., Luo, Y., Qin, L., Peng, L., Pan, C., Yan, J., Qiu, T., & Zhang, Y. (2025). Using multiomics and machine learning: Insights into improving the outcomes of clear cell renal cell carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis. <em>ACS Omega, 10</em>(24), 25633–25647. https://doi.org/10.1021/acsomega.5c01337'
 category: journals
 header:
   teaser: publications/multiomics_rcc_teaser.jpg
@@ -22,13 +22,14 @@ lang: en
 kind: authored
 authors: Mouyuan Sun, Zhan Yang, Yaxian Luo, Luying Qin, Lianjie Peng, Chaoran Pan, Jiatao Yan, Tao Qiu, Yan Zhang
 year: 2025
+issue_date: 2025-06-24
 volume: 10(24), 25633–25647
 methods:
-- I examined the prognostic value of the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis and contributed to the single-cell and spatial transcriptomic analyses.
-- 我分析了 SRD5A3-AS1/hsa-let-7e-5p/RRM2 轴与患者预后的关系，并参与单细胞和空间转录组分析。
+- The study examined the prognostic value of the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis.
+- 研究评估了 SRD5A3-AS1/hsa-let-7e-5p/RRM2 轴的预后价值。
 contribution:
-- I applied machine learning to select features from multi-omics data in clear cell renal cell carcinoma.
-- 我参与肾透明细胞癌多组学数据分析，使用机器学习方法筛选特征。
+- I reviewed and analyzed the literature for our multi-omics study of prognosis in clear cell renal cell carcinoma. The study combined machine learning with single-cell and spatial transcriptomic analyses.
+- 我参与收集和分析肾透明细胞癌预后研究的相关文献，为多组学分析提供背景资料。研究结合了机器学习、单细胞和空间转录组分析。
 ---
 
 ## Abstract
@@ -37,6 +38,6 @@ Background: the paucity of early diagnostic markers for clear cell renal cell ca
 
 ## My contribution
 
-I applied machine learning to select features from multi-omics data in clear cell renal cell carcinoma. I examined the prognostic value of the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis and contributed to the single-cell and spatial transcriptomic analyses.
+I reviewed and analyzed the literature for our multi-omics study of prognosis in clear cell renal cell carcinoma. The study combined machine learning with single-cell and spatial transcriptomic analyses. We examined the prognostic value of the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis.
 
 [Read the paper](https://doi.org/10.1021/acsomega.5c01337)

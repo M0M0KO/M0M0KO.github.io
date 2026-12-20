@@ -1,3 +1,22 @@
+# Jiatao Yan · Academic website
+
+[English](https://momokoyjt.top/) · [中文](https://momokoyjt.top/cn/)
+
+This bilingual site uses Academic Pages and Jekyll. GitHub Actions builds the site on pushes to main.
+
+## Updating the site
+
+- Edit the paired pages in `_pages`. Preserve permalinks, section IDs and redirects.
+- Maintain publication metadata and contribution summaries in `_publications`. Preserve the order field used by existing links. Only include published work. Keep non-author contributions separate.
+- Update projects in `_data/profile.yml`, the corresponding English and Chinese entries in `_projects`, and the icon map in `_data/project_icons.yml`. The two languages share a project key.
+- Edit competition results and software registrations in `_data/profile.yml`. Keep competition keys stable. The CV and service table use the same results, and the homepage selects highlights by key.
+- Build the printable CV with `JEKYLL_ENV=print bundle exec jekyll build`. Run `python3 .github/scripts/print_cv.py /path/to/chrome /path/to/empty/scratch`, inspect both two-page PDFs and update the public copies in `files/`.
+- For the release check, run `JEKYLL_ENV=production bundle exec jekyll build`, then `python3 .github/scripts/legacy_pages.py` and `python3 .github/scripts/check_site.py`.
+- Check both languages, mobile menus, theme switching, project filters, citation controls and CV downloads before merging. Keep private source material out of this public repository.
+
+<details>
+<summary>Upstream Academic Pages documentation and credits</summary>
+
 # Academic Pages
 **Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
 
@@ -94,3 +113,6 @@ Unfortunately, one logistical issue with a template theme like Academic Pages th
 [![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
 [![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
 </div>
+
+
+</details>

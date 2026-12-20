@@ -1,0 +1,12 @@
+{% for pair in site.data.profile.competitions %}
+  {% assign event = pair[1] %}
+  <div class="achievement-item">
+    <div class="achievement-content">
+      <h4><i class="fas fa-{{ event.icon }}" aria-hidden="true" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>{{ event.title[include.lang_index] }}</h4>
+      <p>{% if event.medal %}<strong>{{ event.medal[include.lang_index] }}</strong> | {% endif %}
+        <strong>{% if include.lang_index == 1 %}排名{% else %}Ranked{% endif %} {{ event.rank }}</strong>
+        {% if event.top %} | {% if include.lang_index == 1 %}前{% else %}Top{% endif %} {{ event.top }}%{% endif %}
+        | Kaggle | {{ event.date }}</p>
+    </div>
+  </div>
+{% endfor %}

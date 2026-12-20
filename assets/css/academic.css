@@ -115,6 +115,10 @@ body.cv{background:#fff;color:#172b30;font:10pt/1.38 Arial,"Microsoft YaHei",san
 .cv .note{font-size:9.5pt}
 .cv .second{break-before:page}
 .cv .second .reference{padding:6pt 0}
+:lang(zh-CN).cv .second .reference{padding:4pt 0}
+body.cv:lang(zh-CN) .second .label{margin-top:7pt}
+body.cv:lang(zh-CN) .second .entry{padding:3pt 0}
+body.cv:lang(zh-CN) .second{line-height:1.28}
 .cv .second .label:first-child{margin-top:0}
 .cv .second .entry{grid-template-columns:12% 86%;padding:5pt 0}
 .cv .second .entry h3{font-size:10pt}

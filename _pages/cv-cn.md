@@ -49,7 +49,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   </div>
 
   <div class="education-entry">
-    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>计算机科学与技术学士</h3>
+    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>计算机科学与技术（工学学士）</h3>
     <p><em>温州商学院</em><br>
     中国温州 | 2019年9月 - 2023年6月</p>
     <ul>
@@ -91,7 +91,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <ul>
       <li>我负责“烟视感”人工智能吸烟识别项目，与另外 4 名同学合作，探索使用注意力机制增强YOLO模型</li>
       <li>尝试实现并测试自注意力模块修改方案，探索提高检测准确性的方法</li>
-      <li>在团队合作下获得了3项软件著作权和递交1项发明专利申请</li>
+      <li>与团队共同登记 3 项软件著作权，并提交 1 项发明专利申请（已撤回）</li>
       <li><strong>技术：</strong> PyTorch, YOLO, 计算机视觉, OpenCV</li>
       <li><strong>指导教师：</strong> 张思扬教授</li>
     </ul>
@@ -113,9 +113,9 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <p><em>企业合作</em><br>
     2025年</p>
     <ul>
-      <li>将基于CUDA的YOLOv8训练/推理链路迁移至8×华为昇腾910B（NPU），完成CANN/ACL适配与HCCL多卡训练</li>
+      <li>将 YOLOv8 的训练与推理流程从 CUDA 迁移到昇腾平台，适配算子并调试多卡训练</li>
       <li>核对算子差异并比较迁移前后的 mAP，优化训练数据读取和图模式执行</li>
-      <li>支持容器化上线与稳定运行</li>
+      <li>参与容器化部署与运行调试</li>
     </ul>
   </div>
 </div>
@@ -125,41 +125,46 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 ## 已发表论文
 
 <div class="publications">
+  {% assign article = site.publications | where: "order", 3 | first %}
   <div class="paper">
-    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Machine learning identifies exosome features related to hepatocellular carcinoma</h3>
-    <p><strong>期刊：</strong> <em>Frontiers in Cell and Developmental Biology</em> (2022), 10, 1020415</p>
-    <p><strong>作者：</strong> Kai Zhu, Qiqi Tao, <strong>Jiatao Yan</strong>, Zhichao Lang, Xinmiao Li, Yifei Li, Congcong Fan, Zhengping Yu</p>
-    <p><strong>DOI：</strong> <a href="https://doi.org/10.3389/fcell.2022.1020415" target="_blank">10.3389/fcell.2022.1020415</a></p>
-    <p class="contribution"><strong>共同第一作者（位次第三）</strong>：我设计并实现了机器学习分析流程，用随机森林和 LASSO 从外泌体相关基因中筛选与肝细胞癌预后有关的特征。</p>
+    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
+    <p><strong>期刊：</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    <p><strong>作者：</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
+    <p><strong>DOI：</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    <p class="contribution">{{ article.contribution[1] }}</p>
   </div>
 
+  {% assign article = site.publications | where: "order", 2 | first %}
   <div class="paper">
-    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Multi-omics and machine learning-driven CD8+ T cell heterogeneity score for head and neck squamous cell carcinoma</h3>
-    <p><strong>期刊：</strong> <em>Molecular Therapy – Nucleic Acids</em> (2025), 36(1), 102413</p>
-    <p><strong>作者：</strong> Di He, Zhan Yang, Tian Zhang, Yaxian Luo, Lianjie Peng, <strong>Jiatao Yan</strong>, Tao Qiu, Jingyu Zhang, Luying Qin, Zhichao Liu, Mouyuan Sun</p>
-    <p><strong>DOI：</strong> <a href="https://doi.org/10.1016/j.omtn.2024.102413" target="_blank">10.1016/j.omtn.2024.102413</a></p>
-    <p class="contribution">我使用 LASSO 等方法筛选与头颈部鳞状细胞癌预后相关的基因，参与构建 CD8+ T 细胞异质性评分。 </p>
+    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
+    <p><strong>期刊：</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    <p><strong>作者：</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
+    <p><strong>DOI：</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    <p class="contribution">{{ article.contribution[1] }}</p>
   </div>
 
+  {% assign article = site.publications | where: "order", 1 | first %}
   <div class="paper">
-    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis</h3>
-    <p><strong>期刊：</strong> <em>ACS Omega</em> (2025), 10(24), 25633–25647</p>
-    <p><strong>作者：</strong> Mouyuan Sun, Zhan Yang, Yaxian Luo, Luying Qin, Lianjie Peng, Chaoran Pan, <strong>Jiatao Yan</strong>, Tao Qiu, Yan Zhang</p>
-    <p><strong>DOI：</strong> <a href="https://doi.org/10.1021/acsomega.5c01337" target="_blank">10.1021/acsomega.5c01337</a></p>
-    <p class="contribution">我参与肾透明细胞癌多组学数据分析，使用机器学习方法筛选特征。 我分析了 SRD5A3-AS1/hsa-let-7e-5p/RRM2 轴与患者预后的关系，并参与单细胞和空间转录组分析。</p>
+    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
+    <p><strong>期刊：</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    <p><strong>作者：</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
+    <p><strong>DOI：</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    <p class="contribution">{{ article.contribution[1] }}</p>
   </div>
 
   </div>
 
-## 技术支持
+## 技术支持（未署名）
+{: #技术支持}
 
 <div class="publications">
+  {% assign article = site.publications | where: "order", 4 | first %}
   <div class="paper">
-    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>A multi-data fusion deep learning model for prognostic prediction in upper tract urothelial carcinoma</h3>
-    <p><strong>期刊：</strong> <em>Frontiers in Oncology</em> (2025), 15, 1644250</p>
-    <p><strong>作者：</strong> Hongdi Sun, Siping Chen, Yongxing Bao, Fengyan You, Honghui Zhu, Xin Yao, Lianguo Chen, Jiangwei Miao, Fanggui Shao, Xiaomin Gao, Binwei Lin</p>
-    <p><strong>DOI：</strong> <a href="https://doi.org/10.3389/fonc.2025.1644250" target="_blank">10.3389/fonc.2025.1644250</a></p>
-    <p class="contribution">我为多期 CT 影像与临床特征融合及模型评估提供技术支持，未在论文中署名。 我实现了分析不同期相 CT 图像的深度学习模块，提取供后续建模使用的影像特征。</p>
+    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
+    <p><strong>期刊：</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    <p><strong>作者：</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
+    <p><strong>DOI：</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    <p class="contribution">{{ article.contribution[1] }}</p>
   </div>
 
 </div>
@@ -179,6 +184,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <p><strong>状态：</strong> 申请已撤回</p>
     <p><strong>发明人：</strong> 严佳涛, 张思扬, 匡芳君, 王培臣, 郑朱子恺, 蒋昊, 杨政潭, 包瀚文, 夏春秋</p>
     <p><strong>简介：</strong> 结合姿态估计的公共场所吸烟行为实时检测方法。</p>
+    {% include academic/patent-record.html %}
   </div>
 
   <div class="software-copyrights">
@@ -199,65 +205,11 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 
 ## 学术成果与奖项
 
-2025 年担任 IEEE SMC 会议审稿人。[学术服务与荣誉](/cn/service/)
+2025 年 IEEE 系统、人类与控制论国际会议（SMC）审稿人。[学术服务与荣誉](/cn/service/)
 
 <div class="achievements">
 
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Recod.ai/LUC 科研图像篡改检测</h4>
-      <p>铜牌 | 排名 137/1,564 | Kaggle | 2026</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>ECG 图像数字化</h4>
-      <p><strong>铜牌</strong> | <strong>排名 97/1424</strong> | 前7% | Kaggle全球竞赛 | 2026.01.23</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-trophy" style="font-size: 1.2em; color:rgb(184, 115, 51); margin-right: 0.5em;"></i>斯坦福RNA 3D折叠竞赛</h4>
-      <p><strong>排名 338/1516</strong> | 前22% | Kaggle全球竞赛 | 2025.09.25</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-wave-square" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>耶鲁/北卡罗来纳州大学教堂山分校 - 地球物理波形反演</h4>
-      <p><strong>排名 255/1365</strong> | 前19% | Kaggle全球竞赛 | 2025.07.01</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-microscope" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>BYU - 细菌鞭毛马达定位 2025</h4>
-      <p><strong>排名 315/1136</strong> | 前28% | Kaggle全球竞赛 | 2025.06.05</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>卡路里消耗预测</h4>
-      <p><strong>排名 178/4316</strong> | 前5% | Kaggle竞赛 | 2025.06.01</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>播客收听时间预测</h4>
-      <p><strong>排名 116/3310</strong> | 前4% | Kaggle竞赛 | 2025.05.01</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>HuBMAP + HPA 竞赛</h4>
-      <p><strong>排名 441/1174</strong> | 前38% | Kaggle全球竞赛 | 2022.09.23</p>
-    </div>
-  </div>
+  {% include academic/cv-competitions.html lang_index=1 %}
 
   <div class="achievement-item">
     <div class="achievement-content">
@@ -313,10 +265,10 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   <div class="project-entry">
     <h3><i class="fas fa-disease" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>基于深度学习的疾病检测系统</h3>
     <div class="project-details">
-      <p>开发针对医学影像的目标检测系统，关注糖尿病足溃疡检测，实现不同的YOLOv8架构变体进行系统性对比研究。</p>
+      <p>我比较了不同 YOLOv8 模型在照片中定位糖尿病足溃疡的表现。</p>
       <ul>
         <li>实现多种注意力机制(GAM、CBAM、ECA、CoordAtt、TripletAttention)增强YOLOv8架构的特征提取能力</li>
-        <li>集成上采样技术(CARAFE、DySample)和动态卷积，提高小目标检测精度和特征图分辨率</li>
+        <li>比较 CARAFE、DySample 和动态卷积对小目标定位的影响</li>
         <li>设计基于三元组损失、Inner-CIoU和Focus Loss的自定义损失函数，优化医学图像中的目标检测性能</li>
         <li>建立实验框架，比较不同模型变体在糖尿病足溃疡图像数据集上的检测表现</li>
       </ul>
@@ -328,12 +280,12 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   <div class="project-entry">
     <h3><i class="fas fa-shield-alt" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Twitter质量与垃圾信息检测系统</h3>
     <div class="project-details">
-      <p>开发机器学习系统用于Twitter内容质量评估和垃圾信息检测，实现传统机器学习和深度学习两种方法对比。</p>
+      <p>我比较了朴素贝叶斯和双层 LSTM 在推文垃圾信息识别中的表现。</p>
       <ul>
         <li>处理包含11,968条推文的数据集，进行文本预处理和特征工程</li>
         <li>创建复合特征：关注者关注比率、每关注者行动数等用户行为指标，结合TF-IDF文本特征</li>
         <li>实现朴素贝叶斯分类器（网格搜索优化）和双层LSTM深度学习模型进行垃圾信息检测</li>
-        <li>使用ROC曲线、混淆矩阵、交叉验证等多种评估方法优化模型性能和阈值选择</li>
+        <li>通过交叉验证比较模型，结合 ROC 曲线和混淆矩阵分析不同阈值下的分类错误</li>
       </ul>
       <p><strong>使用的技术：</strong> Python, TensorFlow/Keras, LSTM, TF-IDF, NLTK, scikit-learn, Pandas, Matplotlib, Seaborn, WordCloud</p>
       <p><strong>时间：</strong> 2024年8月</p>
@@ -343,12 +295,12 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   <div class="project-entry">
     <h3><i class="fas fa-home" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Airbnb价格分析与预测系统</h3>
     <div class="project-details">
-      <p>基于各种物业特征和位置数据预测纽约市Airbnb房源价格，实现传统机器学习和深度学习两种价格预测方法。</p>
+      <p>我根据房型、位置等信息预测纽约市 Airbnb 房源的价格。</p>
       <ul>
-        <li>对包含49,000个房源的纽约市Airbnb数据集进行探索性分析，创建热力图和地理空间可视化查看价格分布模式</li>
+        <li>分析纽约市约 4.9 万条 Airbnb 房源记录，创建热力图和地理空间可视化查看价格分布模式</li>
         <li>使用GeoPandas和Contextily进行地理空间分析，结合NYC社区边界数据可视化房源分布和价格热点区域</li>
         <li>实现两种预测方法：RandomForest回归模型和Keras深度神经网络（双隐层架构）进行价格预测</li>
-        <li>通过特征工程和数据预处理提升模型性能，使用RMSE和MAE评估模型准确性</li>
+        <li>用均方根误差（RMSE）和平均绝对误差（MAE）比较两种模型的价格预测误差</li>
       </ul>
       <p><strong>使用的技术：</strong> Python, Pandas, Scikit-learn, Keras/TensorFlow, GeoPandas, Contextily, Matplotlib, Seaborn, RandomForest</p>
       <p><strong>时间：</strong> 2024年1月</p>
@@ -358,7 +310,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   <div class="project-entry">
     <h3><i class="fas fa-comment" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>航空公司情感分析系统</h3>
     <div class="project-details">
-      <p>为航空相关推文开发情感分析系统，将客户反馈分类为积极、消极或中性，实现传统机器学习和深度学习两种方法对比。<a href="https://github.com/M0M0KO/airline-sentiment" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
+      <p>我将航空服务评论分为正面、负面和中性三类，比较两种文本分类方法。<a href="https://github.com/M0M0KO/airline-sentiment" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
       <ul>
         <li>为Twitter数据设计文本预处理流程（去除标签、提及、表情符号、URL，词元化处理）</li>
         <li>实现两种不同的方法：基于CountVectorizer的朴素贝叶斯分类器和基于LSTM的深度学习模型</li>
@@ -373,11 +325,11 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   <div class="project-entry">
     <h3><i class="fas fa-smoking" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>吸烟行为检测系统</h3>
     <div class="project-details">
-      <p>本科毕业论文项目，在导师指导下学习结合YOLO目标检测与MediaPipe骨架跟踪技术，识别视频流中的吸烟动作。</p>
+      <p>本科毕业设计中，我结合 YOLO 目标检测和 MediaPipe 姿态跟踪，识别视频中的吸烟动作。</p>
       <ul>
         <li>使用YOLO目标检测技术在视频中识别香烟和相关物体</li>
         <li>使用MediaPipe进行实时骨架跟踪和姿态估计</li>
-        <li>在指导下设计算法识别特征吸烟手到嘴动作模式</li>
+        <li>跟踪手部靠近嘴部的动作，并结合香烟位置判断吸烟行为</li>
       </ul>
       <p><strong>使用的技术：</strong> YOLO, MediaPipe, 姿态估计, 动作识别, PyTorch, OpenCV</p>
       <p><strong>时间：</strong> 2023年4月</p>
@@ -386,14 +338,14 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   </div>
 
   <div class="project-entry">
-    <h3><i class="fas fa-heartbeat" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>心脏病预测系统</h3>
+    <h3><i class="fas fa-heartbeat" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>基于健康调查的自报心脏病史分类</h3>
     <div class="project-details">
       <p>使用美国 CDC 的 BRFSS 健康调查数据，分析健康指标与自报心脏病史之间的关系。<a href="https://github.com/M0M0KO/heart-disease-prediction" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
       <ul>
         <li>对包含各种健康指标和人口统计信息的数据集进行探索性分析</li>
         <li>通过特征选择和工程方法，筛选与自报心脏病史相关的特征</li>
         <li>实现和比较多种分类算法，包括K-近邻、支持向量机、随机森林和朴素贝叶斯</li>
-        <li>使用交叉验证技术优化模型参数提高预测性能</li>
+        <li>通过交叉验证比较不同参数设置下的分类表现</li>
         <li>创建可视化来理解健康因素之间的关系</li>
       </ul>
       <p><strong>使用的技术：</strong> Python, TensorFlow 2.11.0, scikit-learn, Pandas, NumPy, Matplotlib, Seaborn</p>
@@ -412,7 +364,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   <div class="interest-area">
     <h3><i class="fas fa-brain" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>医学人工智能</h3>
     <ul>
-      <li>学习用于医学图像分析和疾病诊断的深度学习</li>
+      <li>比较深度学习模型在医学影像分类与分割任务中的表现</li>
       <li>多模态临床数据整合和特征提取</li>
       <li>探索临床应用的计算机辅助诊断系统</li>
     </ul>
@@ -440,8 +392,8 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <h3><i class="fas fa-users" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>多智能体系统</h3>
     <ul>
       <li>理解多个智能体如何协同工作</li>
-      <li>对智能体群体中的涌现行为和集体智能好奇</li>
-      <li>想要学习多智能体人工智能系统的基础知识</li>
+      <li>分析个体行为如何影响群体决策</li>
+      <li>关注多智能体之间的信息共享与任务分配</li>
     </ul>
   </div>
 </div>
@@ -498,9 +450,10 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <div class="skill-category">
       <h3><i class="fas fa-certificate" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>证书</h3>
       <ul>
-        <li>DevCloud夏令营培训（华为）</li>
-        <li>人工智能基础Python（山东大学）</li>
-        <li>深度学习基础（山东大学）</li>
+        <li>华为云 DevCloud 暑期训练赛 · 北京站（2021）</li>
+        <li>Python 编程入门和数据可视化项目实战（山东大学，2022）</li>
+        <li>人工智能通识课：从零基础入门到 EasyDL 项目实战（山东大学，2022）</li>
+        <li>深度学习基础（山东大学，2022）</li>
       </ul>
     </div>
   </div>

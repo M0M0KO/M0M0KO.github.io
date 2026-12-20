@@ -3,7 +3,7 @@ layout: single
 section: project
 collection: projects
 category: embodied
-title: "Embodied intelligence and sensorimotor learning"
+title: "Research interest in embodied intelligence and sensorimotor learning"
 lang: en
 excerpt: "I am interested in how an agent learns a relationship between its actions and the sensory feedback that follows."
 project_key: embodied
