@@ -1,5 +1,6 @@
 ---
 layout: archive
+section: cv
 title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
@@ -15,7 +16,7 @@ redirect_from: ["/resume", "/resume/", "/cv-json/", "/resume-json", "/resume-jso
 
 <div style="text-align: center; margin-bottom: 1.5em;">
   <p style="font-size: 1.1em; color: var(--global-text-color); font-style: italic; max-width: 800px; margin: 0 auto;">
-PhD student in Neurobiology | Hangzhou Normal University
+PhD student in Biology (Neurobiology) | Hangzhou Normal University
   </p>
 
   <div class="download-button">
@@ -29,13 +30,13 @@ PhD student in Neurobiology | Hangzhou Normal University
 
 <div class="education">
   <div class="education-entry">
-    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>PhD student in Neurobiology</h3>
+    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>PhD Student in Biology, specializing in Neurobiology</h3>
     <p><em>School of Basic Medical Sciences, Hangzhou Normal University</em><br>
 Sep 2026 – present</p>
     <ul><li>Zhejiang–Belgium Joint Laboratory for Disorders of Consciousness. Supervisors: Prof. Haibo Di and Prof. Steven Laureys.</li></ul>
   </div>
   <div class="education-entry">
-    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>M.S. in Artificial Intelligence and Adaptive Systems (Distinction)</h3>
+    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>MSc in Artificial Intelligence and Adaptive Systems (Distinction)</h3>
     <p><em>Sussex Artificial Intelligence Institute, Zhejiang Gongshang University</em><br>
     Hangzhou, China | Sep 2024 - Jan 2026</p>
     <ul>
@@ -48,9 +49,9 @@ Sep 2026 – present</p>
   </div>
 
   <div class="education-entry">
-    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>B.S. in Computer Science and Technology</h3>
+    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Bachelor’s degree in Computer Science and Technology</h3>
     <p><em>Wenzhou Business College</em><br>
-    Wenzhou, China | 2019-2023</p>
+    Wenzhou, China | Sep 2019 – Jun 2023</p>
     <ul>
       <li><strong>GPA:</strong> 3.41/5.0 (84.7/100)</li>
       <li><strong>Thesis:</strong> "Smoking behavior detection based on deep learning and skeletal framework"</li>
@@ -72,11 +73,11 @@ Sep 2026 – present</p>
     <ul><li>I helped design the workflow and develop the code and documentation for a non-invasive BCI prototype.</li><li>I worked on the operator interface, event timing and logging, and the display of decoded responses after each task.</li></ul>
   </div>
   <div class="experience-entry">
-    <h3><i class="fas fa-flask" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Research Intern</h3>
+    <h3><i class="fas fa-flask" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Research Internship and Collaboration</h3>
     <p><em>Wenzhou Medical University First Affiliated Hospital - Hepato-Pancreato-biliary Surgery Laboratory</em><br>
-    Wenzhou, China | Sept 2022 - Jan 2023</p>
+    Wenzhou, China | Internship: Sep 2022 – Jan 2023</p>
     <ul>
-      <li>Assisted in developing medical image preprocessing software for clinical applications, resulting in software copyright registration (2022SR0252378)</li>
+      <li>My collaboration with the lab began before the internship and continued afterward through joint publications. I worked on medical image preprocessing software and machine learning analyses for clinical research. The hospital registered the software in February 2022 (2022SR0252378).</li>
       <li>Contributed to deep learning models for leukemia diagnosis based on tongue image analysis</li>
       <li>Helped create machine learning algorithms for exosome feature analysis in hepatocellular carcinoma research, contributing to a paper published in Frontiers in Cell and Developmental Biology</li>
       <li><strong>Technologies:</strong> PyTorch, TensorFlow, OpenCV</li>
@@ -129,7 +130,7 @@ Sep 2026 – present</p>
     <p><strong>Journal:</strong> <em>Frontiers in Cell and Developmental Biology</em> (2022), 10, 1020415</p>
     <p><strong>Authors:</strong> Kai Zhu, Qiqi Tao, <strong>Jiatao Yan</strong>, Zhichao Lang, Xinmiao Li, Yifei Li, Congcong Fan, Zhengping Yu</p>
     <p><strong>DOI:</strong> <a href="https://doi.org/10.3389/fcell.2022.1020415" target="_blank">10.3389/fcell.2022.1020415</a></p>
-    <p class="contribution"><strong>Co-first author (third position)</strong>: Designed and implemented the ML analysis pipeline. Compared multiple algorithms (Random Forest, SVM‑RFE, LASSO) to identify and validate high‑value exosome biomarkers from high‑dimensional proteomics data.</p>
+    <p class="contribution"><strong>Co-first author (third position)</strong>: I designed and implemented the machine learning workflow for selecting exosome-related genes associated with prognosis in hepatocellular carcinoma. I used random forests and LASSO to assess candidate genes.</p>
   </div>
 
 
@@ -142,7 +143,7 @@ Sep 2026 – present</p>
   </div>
 
   <div class="paper">
-    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis</h3>
+    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis</h3>
     <p><strong>Journal:</strong> <em>ACS Omega</em> (2025), 10(24), 25633–25647</p>
     <p><strong>Authors:</strong> Mouyuan Sun, Zhan Yang, Yaxian Luo, Luying Qin, Lianjie Peng, Chaoran Pan, <strong>Jiatao Yan</strong>, Tao Qiu, Yan Zhang</p>
     <p><strong>DOI：</strong> <a href="https://doi.org/10.1021/acsomega.5c01337" target="_blank">10.1021/acsomega.5c01337</a></p>
@@ -182,23 +183,14 @@ Sep 2026 – present</p>
 
   <div class="software-copyrights">
     <h3><i class="fas fa-file-code" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Software Copyrights</h3>
+    <p>I contributed to four registered programs. The First Affiliated Hospital of Wenzhou Medical University holds the copyright to the medical imaging software. I share the copyright to the other three with Wenzhou Business College and fellow developers.</p>
     <ul>
+      {% for row in site.data.profile.copyrights %}
       <li>
-        <strong>Medical Image Computing Software</strong> (2022SR0252378)<br>
-        <em>Registered: April 2022</em><br>
+        <strong>{{ row[1] }}</strong> ({{ row[0] }})<br>
+        <em>Registered: {{ row[3] }}</em><br>
       </li>
-      <li>
-        <strong>Human Skeleton Recognition Software</strong> (2022SR1258998)<br>
-        <em>Registered: October 2022</em><br>
-      </li>
-      <li>
-        <strong>Cigarette Recognition Software</strong> (2022SR1277520)<br>
-        <em>Registered: October 2022</em><br>
-      </li>
-      <li>
-        <strong>Smoking Behavior Detection Software</strong> (2022SR1277521)<br>
-        <em>Registered: October 2022</em><br>
-      </li>
+      {% endfor %}
     </ul>
   </div>
 </div>
@@ -308,11 +300,12 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
       <p>I worked on 3D segmentation of T2-weighted and diffusion-weighted MRI scans.</p>
       <ul>
         <li>Prepared NIfTI images and checked image alignment and segmentation masks</li>
-        <li>Compared 3D U-Net and Swin UNETR</li>
-        <li>In a separate CT project, I extracted features from multiple contrast phases</li>
-        <li>I helped integrate CT features with clinical data and evaluate the model</li>
+        <li>Compared 3D U-Net, Swin UNETR, TransUNet and DeepLabV3+</li>
+        <li>Normalized image intensities and combined segmentation masks</li>
+        <li>Converted 3D volumes to 2D slices for models with different input requirements</li>
       </ul>
       <p><strong>Technologies:</strong> Python, Deep Learning, 3D Segmentation, Multimodal Fusion, NiBabel, MONAI</p>
+      <p><strong>Date:</strong> April 2025</p>
 
 
     </div>
@@ -326,7 +319,7 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
         <li>Implemented and compared multiple YOLOv8 architecture variants enhanced with advanced attention mechanisms (GAM, CBAM, ECA, CoordAtt) for precise localization of diabetic wounds in clinical images</li>
         <li>Designed and evaluated custom YOLOv8 architectures integrating novel upsampling techniques including CARAFE and DySample for improved feature map resolution</li>
         <li>Developed innovative triplet-based loss functions and Inner-CIoU mechanisms to enhance detection accuracy for wounds of varying sizes and appearances</li>
-        <li>Employed dynamic convolution techniques to adaptively capture wound features across diverse clinical settings and lighting conditions</li>
+        <li>Evaluated dynamic convolution for detecting ulcers in diabetic foot images</li>
         <li>Constructed and curated specialized datasets of diabetic foot ulcers for training and comprehensive validation</li>
         <li>Compared detection accuracy and inference speed across YOLOv8 variants</li>
         <li>Implemented model explainability techniques to visualize feature importance and attention maps for clinical interpretation</li>
@@ -357,7 +350,7 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
     <div class="project-details">
       <p>Developed a comprehensive data analysis and machine learning system to predict Airbnb listing prices in New York City based on various property features and location data. </p>
       <ul>
-        <li>Performed extensive exploratory data analysis on NYC Airbnb dataset with over 48,000 listings, creating visualizations to reveal pricing patterns across neighborhoods</li>
+        <li>Performed extensive exploratory data analysis on NYC Airbnb dataset with approximately 49,000 listings, creating visualizations to reveal pricing patterns across neighborhoods</li>
         <li>Implemented geospatial analysis to visualize property distribution and identify high-value areas using Python GIS libraries</li>
         <li>Engineered relevant features by transforming categorical variables and creating new metrics to better capture pricing factors</li>
         <li>Developed a RandomForest regression model to predict continuous listing prices with optimized hyperparameters</li>
@@ -372,13 +365,13 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
   <div class="project-entry">
     <h3><i class="fas fa-comment" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Airline Sentiment Analysis System</h3>
     <div class="project-details">
-      <p>Learning to analyze airline customer sentiment from Twitter data using natural language processing techniques. <a href="https://github.com/M0M0KO/airline-sentiment" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
+      <p>I classified airline tweets as positive, negative or neutral. <a href="https://github.com/M0M0KO/airline-sentiment" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
       <ul>
         <li>Studying text preprocessing methods for social media data (handling hashtags, mentions, emojis, URLs)</li>
-        <li>Learning about different feature extraction approaches including TF-IDF vectorization and N-gram analysis</li>
-        <li>Working with various classification models and comparing their performance</li>
+        <li>Compared text features including TF-IDF and n-grams</li>
+        <li>Compared naïve Bayes and a two-layer LSTM</li>
         <li>Practicing error analysis to understand patterns in misclassified tweets</li>
-        <li>Creating visualizations using Matplotlib, Seaborn, and Plotly to understand sentiment trends</li>
+        <li>Created visualizations using Matplotlib, Seaborn, and Plotly to understand sentiment trends</li>
       </ul>
       <p><strong>Technologies:</strong> Python, NLTK, spaCy, scikit-learn, Pandas, Matplotlib, Seaborn, Plotly, WordCloud</p>
       <p><strong>Date:</strong> December 2023</p>
@@ -403,13 +396,13 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
   <div class="project-entry">
     <h3><i class="fas fa-heartbeat" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Heart Disease Prediction System</h3>
     <div class="project-details">
-      <p>Learning to analyze health indicators for heart disease prediction using machine learning approaches. <a href="https://github.com/M0M0KO/heart-disease-prediction" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
+      <p>I studied how health indicators relate to self-reported heart disease. <a href="https://github.com/M0M0KO/heart-disease-prediction" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
       <ul>
-        <li>Working with health metrics from the CDC's BRFSS survey dataset</li>
-        <li>Learning about feature selection and preprocessing for health indicators</li>
-        <li>Studying both traditional machine learning models and deep learning approaches</li>
+        <li>Analyzed health metrics from the CDC's BRFSS survey dataset</li>
+        <li>Preprocessed survey responses and selected features</li>
+        <li>Compared k-nearest neighbors, support vector machines, random forests and naïve Bayes using cross-validation</li>
         <li>Practicing model evaluation using cross-validation and performance metrics</li>
-        <li>Creating visualizations to understand relationships between health factors</li>
+        <li>Visualized relationships between health factors</li>
       </ul>
       <p><strong>Technologies:</strong> Python, TensorFlow 2.11.0, scikit-learn, Pandas, NumPy, Matplotlib, Seaborn</p>
       <p><strong>Date:</strong> May 2022</p>
@@ -422,7 +415,7 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
 
 ## Research Interests
 
-I study disorders of consciousness, computational neuroscience and brain–computer interfaces. [Research questions and projects](/projects/#area-1)
+I study disorders of consciousness, computational neuroscience and brain–computer interfaces. [Research questions](/research/) · [Projects](/projects/)
 
 <div class="research-interests">
   <div class="interest-area">
