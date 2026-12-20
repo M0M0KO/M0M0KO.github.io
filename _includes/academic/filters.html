@@ -1,0 +1,6 @@
+<div class="{% if page.section == 'papers' %}publication{% else %}project{% endif %}-filters filters" role="group" aria-label="{% if zh %}按类别筛选{% else %}Filter by category{% endif %}">
+  <button id="filter-all" class="filter-btn active" aria-pressed="true">{% if zh %}全部{% else %}All{% endif %}</button>
+  {% for category in include.groups %}
+    <button id="filter-{{ category[0] }}" class="filter-btn" aria-pressed="false" aria-controls="category-{{ category[0] }}">{% if zh %}{{ category[1].zh }}{% else %}{{ category[1].title }}{% endif %}</button>
+  {% endfor %}
+</div>

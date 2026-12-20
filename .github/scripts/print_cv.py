@@ -16,7 +16,12 @@ def render(browser, scratch):
         link = '<link rel="stylesheet" href="/assets/css/academic.css">'
         if link not in html or 'class="reference"' not in html:
             raise ValueError(f'Unexpected CV layout: {stem}')
-        html = html.replace(link, f'<style>{css}</style>')
+        start = html.index('<div class="cv-head">')
+        end = html.index('</section>', html.index('<section class="second">', start)) + len('</section>')
+        lang = 'zh-CN' if prefix else 'en'
+        html = (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8">'
+                f'<title>Jiatao Yan · CV</title><style>{css}</style></head>'
+                f'<body class="cv">{html[start:end]}</body></html>')
         html = html.replace('href="/', 'href="https://momokoyjt.top/')
         html = html.replace('<link rel="icon" href="https://momokoyjt.top/images/favicon.ico">', '')
         src = scratch / (stem + '.html')

@@ -86,13 +86,14 @@ document.addEventListener('DOMContentLoaded', function() {
   
   languageSwitchButtons.forEach(button => {
     button.addEventListener('click', function(e) {
+      const link = button.querySelector('a[data-lang]');
+      if (!link || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
-      const correspondingPage = getCorrespondingPage(window.location.pathname);
-      
-      // Log the generated URL for debugging (can be removed in production)
-      console.log('Switching to:', correspondingPage);
-      
-      window.location.href = correspondingPage;
+      const target = new URL(link.getAttribute('href') || getCorrespondingPage(window.location.pathname), location.href);
+      if (!target.hash && /^(#area-|#paper-|#projects|#kaggle|#awards|#service)/.test(location.hash)) {
+        target.hash = location.hash;
+      }
+      window.location.href = target.href;
     });
   });
-}); 
+});
