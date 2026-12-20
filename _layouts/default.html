@@ -3,18 +3,28 @@ layout: compress
 ---
 
 {% include base_path %}
+{% assign zh = false %}
+{% assign counterpart = page.url | prepend: '/cn' %}
+{% if page.lang == 'zh-CN' %}
+  {% assign zh = true %}
+  {% assign counterpart = page.url | remove_first: '/cn' %}
+{% endif %}
+{% if page.section == 'article' %}{% capture counterpart %}/cn/publications/#paper-{{ page.order }}{% endcapture %}{% endif %}
+{% if page.translation %}{% assign counterpart = page.translation %}{% endif %}
+{% if page.section == 'missing' or page.section == 'terms' or page.url == '/sitemap/' or page.collection == 'posts' %}{% assign counterpart = '/cn/' %}{% endif %}
 
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
+<html lang="{{ page.lang | default: "en" }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body class="{{ page.section | default: 'archive-page' }}">
+    <a class="skip" href="#main">{% if zh %}跳到正文{% else %}Skip to content{% endif %}</a>
 
     {% include browser-upgrade.html %}
-    {% include masthead.html %}
+    {% if zh %}{% include masthead-cn.html %}{% else %}{% include masthead.html %}{% endif %}
 
     {{ content }}
 
