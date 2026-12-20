@@ -10,11 +10,13 @@ permalink: "/cn/software/"
 <h2 class="label"><i aria-hidden="true" class="fas fa-code"></i> {% if zh %}公开代码{% else %}Public code{% endif %}</h2>
 <div class="repo-grid">
 {% for item in profile.software %}
-<section class="repo"><h3><i aria-hidden="true" class="fas fa-{% if item.repo == "heart-disease-prediction" %}heartbeat{% else %}plane{% endif %}"></i> {{ item.title[i] }}</h3><div><p>{{ item.note[i] }}</p>
-<a href="https://github.com/{{ site.author.github }}/{{ item.repo }}"><i aria-hidden="true" class="fab fa-github"></i> GitHub / {{ item.repo }} ↗</a></div></section>
+<section class="repo"><h3><i aria-hidden="true" class="fas fa-{{ item.icon }}"></i> {{ item.title[i] }}</h3><div><p>{{ item.note[i] }}</p>
+<a href="https://github.com/{{ site.author.github }}/{{ item.repo }}"><i aria-hidden="true" class="fab fa-github"></i> GitHub / {{ item.repo }} ↗</a>{% if item.demo %}<a href="{{ item.demo }}">{% if zh %}体验演示{% else %}Try the demo{% endif %} ↗</a>{% endif %}</div></section>
 {% endfor %}
 </div>
 <section class="registrations"><h2><i aria-hidden="true" class="fas fa-copyright"></i> {% if zh %}软件著作权{% else %}Software registrations{% endif %}</h2>
 <div><p>我参与开发了以下四项软件。医学图像计算软件由温州医科大学附属第一医院登记，另外三项由我与温州商学院等共同持有著作权。</p>{% for row in profile.copyrights %}<p class="record">{% if zh %}{{ row[2] }}{% else %}{{ row[1] }}{% endif %} <span class="meta">{{ row[0] }} · {{ row[3] }}</span></p>{% endfor %}</div></section>
-<section class="patent"><h2><i aria-hidden="true" class="fas fa-file-contract"></i> {% if zh %}专利申请{% else %}Patent application{% endif %}</h2><div><p>{% if zh %}一种吸烟行为识别摄像头及其吸烟行为判定方法{% else %}Camera and method for detecting smoking behavior{% endif %}</p><p class="meta"><i aria-hidden="true" class="fas fa-history"></i> 202310277784.1 · {% if zh %}申请已撤回{% else %}Application withdrawn{% endif %}</p>
-<p>{% if zh %}我与团队把姿态估计用于视频中的吸烟行为识别。发明人为严佳涛、张思扬、匡芳君、王培臣、郑朱子恺、蒋昊、杨政潭、包瀚文和夏春秋。{% else %}Our team used pose estimation to detect smoking gestures in video. The application lists nine inventors, including me.{% endif %}</p></div></section>
+<section class="patent"><h2><i aria-hidden="true" class="fas fa-file-contract"></i> {% if zh %}专利申请{% else %}Patent applications{% endif %}</h2><div><p>{% if zh %}一种吸烟行为识别摄像头及其吸烟行为判定方法{% else %}Camera and method for detecting smoking behavior{% endif %}</p><p class="meta"><i aria-hidden="true" class="fas fa-history"></i> 202310277784.1 · {% if zh %}申请已撤回{% else %}Application withdrawn{% endif %}</p>
+<p>{% if zh %}我与团队把姿态估计用于视频中的吸烟行为识别。第一发明人为严佳涛，其他发明人为张思扬、匡芳君、王培臣、郑朱子恺、蒋昊、杨政潭、包瀚文和夏春秋。{% else %}Our team used pose estimation to detect smoking gestures in video. I was the first of nine named inventors.{% endif %}</p>
+{% include academic/patent-record.html %}
+</div></section>

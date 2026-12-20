@@ -14,12 +14,12 @@ section: home
 
 ## At a Glance
 
-I’m a PhD student in Biology specializing in neurobiology at the School of Basic Medical Sciences, Hangzhou Normal University. I work with Prof. Haibo Di and Prof. Steven Laureys at the Zhejiang–Belgium Joint Laboratory for Disorders of Consciousness. My background is in computer vision and medical image analysis. I now use EEG, fMRI and computational models to study disorders of consciousness and brain–computer interfaces.
+I’m a PhD student in Biology specializing in neurobiology at the School of Basic Medical Sciences, Hangzhou Normal University. I work with Prof. Haibo Di and Prof. Steven Laureys at the Zhejiang–Belgium Joint Laboratory for Disorders of Consciousness. As an undergraduate, I worked on computer vision and activity recognition. During my MSc, I studied how to distinguish changes over time from differences between individuals in medical images. I now use EEG, fMRI and computational models to study disorders of consciousness and brain–computer interfaces.
 
 <div class="highlight-box">
   <div class="highlight-item">
     <i class="fas fa-graduation-cap" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>Education:</strong> PhD student in Biology (Neurobiology), MSc in Artificial Intelligence and Adaptive Systems (Distinction, Overall 79), Bachelor’s degree in Computer Science and Technology</p>
+    <p><strong>Education:</strong> PhD student in Biology (Neurobiology), MSc in Artificial Intelligence and Adaptive Systems (Distinction, Overall 79), Bachelor of Engineering in Computer Science and Technology</p>
   </div>
   <div class="highlight-item">
     <i class="fas fa-flask" style="font-size: 1.2em; color: #4285F4;"></i>
@@ -27,7 +27,7 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
   </div>
   <div class="highlight-item">
     <i class="fas fa-trophy" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>Experience:</strong> Kaggle Competitions Expert with bronze medals in PhysioNet ECG Digitization and Recod.ai/LUC Image Forgery Detection, Top 4% in Podcast Listening Time and Top 5% in Calorie Expenditure, Challenge Cup competition, National-level Undergraduate Innovation Training Program, work on four registered software programs and a withdrawn patent application for smoking detection</p>
+    <p><strong>Experience:</strong> Kaggle Competitions Expert with bronze medals in PhysioNet ECG Digitization and Recod.ai/LUC Image Forgery Detection, Top 4% in Podcast Listening Time and Top 5% in Calorie Expenditure, Challenge Cup competition, National-level Undergraduate Innovation Training Program, contributions to four registered software programs and two withdrawn patent applications</p>
   </div>
 </div>
 
@@ -40,30 +40,33 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
   <div class="publication-card">
     <i class="fas fa-file-alt" style="font-size: 1.2em; color: var(--global-text-color); margin-right: 0.5em;"></i>
     <div>
-      <h4>Machine learning identifies exosome features related to hepatocellular carcinoma</h4>
-      <p><em>Frontiers in Cell and Developmental Biology</em> (2022) · DOI: <a href="https://doi.org/10.3389/fcell.2022.1020415" target="_blank">10.3389/fcell.2022.1020415</a></p>
-      <p><strong>Co-first author (third position)</strong>: I designed and implemented the machine learning workflow for selecting exosome-related genes associated with prognosis in hepatocellular carcinoma. I used random forests and LASSO to assess candidate genes.</p>
-      <p><a href="https://doi.org/10.3389/fcell.2022.1020415" target="_blank">Access paper</a></p>
+      {% assign article = site.publications | where: "order", 3 | first %}
+      <h4>{{ article.title | escape }}</h4>
+      <p><em>{{ article.venue }}</em> ({{ article.year }}) · DOI: <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+      <p>{{ article.contribution[0] }}</p>
+      <p><a href="https://doi.org/{{ article.doi }}" target="_blank">Access paper</a></p>
     </div>
   </div>
 
   <div class="publication-card">
     <i class="fas fa-file-alt" style="font-size: 1.2em; color: var(--global-text-color); margin-right: 0.5em;"></i>
     <div>
-      <h4>Multi-omics and machine learning-driven CD8+ T cell heterogeneity score for head and neck squamous cell carcinoma</h4>
-      <p><em>Molecular Therapy – Nucleic Acids</em> (2025) · DOI: <a href="https://doi.org/10.1016/j.omtn.2024.102413" target="_blank">10.1016/j.omtn.2024.102413</a></p>
-      <p>As a co-author, I used LASSO and other methods to select candidate genes for a CD8+ T cell heterogeneity score.</p>
-      <p><a href="https://doi.org/10.1016/j.omtn.2024.102413" target="_blank">Access paper</a></p>
+      {% assign article = site.publications | where: "order", 2 | first %}
+      <h4>{{ article.title | escape }}</h4>
+      <p><em>{{ article.venue }}</em> ({{ article.year }}) · DOI: <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+      <p>{{ article.contribution[0] }}</p>
+      <p><a href="https://doi.org/{{ article.doi }}" target="_blank">Access paper</a></p>
     </div>
   </div>
 
   <div class="publication-card">
     <i class="fas fa-file-alt" style="font-size: 1.2em; color: var(--global-text-color); margin-right: 0.5em;"></i>
     <div>
-      <h4>Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis</h4>
-      <p><em>ACS Omega</em> (June 2025) · DOI: <a href="https://doi.org/10.1021/acsomega.5c01337" target="_blank">10.1021/acsomega.5c01337</a></p>
-      <p>I worked on feature selection for a study of clear cell renal cell carcinoma and contributed to single-cell and spatial transcriptomic analyses.</p>
-      <p><a href="https://doi.org/10.1021/acsomega.5c01337" target="_blank">Access paper</a></p>
+      {% assign article = site.publications | where: "order", 1 | first %}
+      <h4>{{ article.title | escape }}</h4>
+      <p><em>ACS Omega</em> (June 2025) · DOI: <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+      <p>{{ article.contribution[0] }}</p>
+      <p><a href="https://doi.org/{{ article.doi }}" target="_blank">Access paper</a></p>
     </div>
   </div>
 </div>
@@ -77,42 +80,45 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
 ## Selected Projects
 
  <div class="projects-preview">
+  {% assign featured = site.projects | where: 'project_key', 'bci-care' | where: 'lang', page.lang | first %}
   <div class="project-card">
     <div class="project-icon">
-      <i class="fas fa-images" style="font-size: 1.5em; color: #4285F4;"></i>
+      <i class="fas fa-wave-square" style="font-size: 1.5em; color: #4285F4;"></i>
     </div>
     <div class="project-details">
-      <h4>Scientific Content Integrity & Review Platform (NDA)</h4>
-      <p>I worked on tools for finding potentially duplicated image regions in research documents and tracing them back to their source pages.</p>
-      <p class="tech-used">Python | Computer vision | Image segmentation</p>
+      <h4><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a></h4>
+      <p>{{ featured.excerpt | strip_html }}</p>
+      <p class="tech-used">Brain–computer interfaces | Stimulus timing | Event logging</p>
     </div>
   </div>
 
+  {% assign featured = site.projects | where: 'project_key', 'medical-images' | where: 'lang', page.lang | first %}
   <div class="project-card">
     <div class="project-icon">
-      <i class="fas fa-file-alt" style="font-size: 1.5em; color: #4285F4;"></i>
+      <i class="fas fa-x-ray" style="font-size: 1.5em; color: #4285F4;"></i>
     </div>
     <div class="project-details">
-      <h4>Multi-Agent Document Workflow Platform (NDA)</h4>
-      <p>During my internship, I helped build a workflow for previewing documents, recognizing text and reviewing extracted passages.</p>
-      <p class="tech-used">OCR | Document processing | Multi-agent systems</p>
+      <h4><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a></h4>
+      <p>{{ featured.excerpt | strip_html }}</p>
+      <p class="tech-used">Medical imaging | Variational autoencoders | Representation learning</p>
     </div>
   </div>
 
+  {% assign featured = site.projects | where: 'project_key', 'ct-fusion' | where: 'lang', page.lang | first %}
   <div class="project-card">
     <div class="project-icon">
       <i class="fas fa-clinic-medical" style="font-size: 1.5em; color: #4285F4;"></i>
     </div>
     <div class="project-details">
-      <h4>Multi-phase CT + Clinical Data Fusion</h4>
-      <p>I helped combine multiphase CT features with clinical data to predict outcomes in upper tract urothelial carcinoma.</p>
-      <p class="tech-used">PyTorch | Medical Imaging | Multi-modal Fusion | XAI</p>
+      <h4><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a></h4>
+      <p>{{ featured.excerpt | strip_html }}</p>
+      <p class="tech-used">Multiphase CT | Feature fusion | Prognosis</p>
     </div>
   </div>
- </div>
+</div>
 
 <div class="download-button">
-  <a href="/cv/" class="btn btn-primary"><i class="fas fa-file-alt"></i> View full CV</a>
+  <a href="/projects/" class="btn btn-primary"><i class="fas fa-project-diagram"></i> View all projects</a>
 </div>
 
 ---
@@ -124,7 +130,7 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
     <i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
     <div>
       <h4>Predict Podcast Listening Time Competition</h4>
-      <p>Ranked 116th/3310 (Top 4%) | Kaggle Global Competition</p>
+      <p>Ranked {{ site.data.profile.competitions.podcast.rank }} (Top 4%) | Kaggle Global Competition</p>
     </div>
   </div>
 
@@ -132,7 +138,7 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
     <i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
     <div>
       <h4>Predict Calorie Expenditure Competition</h4>
-      <p>Ranked 178th/4316 (Top 5%) | Kaggle Global Competition</p>
+      <p>Ranked {{ site.data.profile.competitions.calorie.rank }} (Top 5%) | Kaggle Global Competition</p>
     </div>
   </div>
 
@@ -140,7 +146,7 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
     <i class="fas fa-medal" style="font-size: 1.2em; color: #CD7F32; margin-right: 0.5em;"></i>
     <div>
       <h4>PhysioNet - Digitization of ECG Images</h4>
-      <p>Bronze Medal | Ranked 97th/1424 (Top 7%) | Kaggle Global Competition</p>
+      <p>Bronze Medal | Ranked {{ site.data.profile.competitions.ecg.rank }} (Top 7%) | Kaggle Global Competition</p>
     </div>
   </div>
 
@@ -148,15 +154,15 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
     <i class="fas fa-medal" style="font-size: 1.2em; color: #CD7F32; margin-right: 0.5em;"></i>
     <div>
       <h4>Recod.ai/LUC · Scientific image forgery detection</h4>
-      <p>Bronze Medal | Ranked 137th/1,564 | Kaggle Global Competition</p>
+      <p>Bronze Medal | Ranked {{ site.data.profile.competitions.recod.rank }} | Kaggle Global Competition</p>
     </div>
   </div>
 
   <div class="achievement-card">
     <i class="fas fa-medal" style="font-size: 1.2em; color: #CD7F32; margin-right: 0.5em;"></i>
     <div>
-      <h4>Challenge Cup Competition</h4>
-      <p>Bronze Award | Zhejiang Province</p>
+      <h4>18th Zhejiang Challenge Cup</h4>
+      <p>Provincial bronze award</p>
     </div>
   </div>
 
@@ -164,7 +170,7 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
     <i class="fas fa-award" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
     <div>
       <h4>National-level Undergraduate Innovation Training Program</h4>
-      <p>National-level student research & innovation program</p>
+      <p>Team lead · “烟视感” smoking detection project</p>
     </div>
   </div>
 </div>
@@ -180,19 +186,19 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
 <div class="research-interests">
   <div>
     <i class="fas fa-brain" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
-    <strong>Medical AI</strong>: Learning about deep learning applications in medical image analysis, disease prediction, and multi-modal clinical data integration
+    <strong>Consciousness and its disorders</strong>: What can EEG and fMRI tell us about awareness when a patient cannot respond through speech or movement?
+  </div>
+  <div>
+    <i class="fas fa-project-diagram" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
+    <strong>Computational neuroscience</strong>: How do neural circuits retain information from earlier events and use it to guide decisions?
   </div>
   <div>
     <i class="fas fa-wave-square" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
-    <strong>Neuroscience & Consciousness</strong>: What can EEG and fMRI tell us about awareness in patients who cannot respond behaviorally?
-  </div>
-  <div>
-    <i class="fas fa-robot" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
-    <strong>Embodied Intelligence</strong>: Learning about sensorimotor control and how agents learn through interaction with the physical world
+    <strong>Brain–computer interfaces</strong>: How well do neural decoders work across people and recording sessions?
   </div>
   <div>
     <i class="fas fa-eye" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
-    <strong>Computer Vision</strong>: Studying attention-based object detection and image segmentation
+    <strong>Medical AI and computer vision</strong>: When do images improve predictions based on clinical data, and do those gains hold in other populations?
   </div>
 </div>
 

@@ -5,10 +5,18 @@
 {% if item.id == 'nyc-housing' %}<p>{% if zh %}我用 GeoPandas 和 Contextily 叠加街区边界和房源坐标，再以房型和位置等变量训练随机森林与双隐藏层神经网络。{% else %}I mapped listings against neighborhood boundaries using GeoPandas and Contextily, then trained a random forest and a two-hidden-layer neural network using features such as location and room type.{% endif %}</p>{% endif %}
 {% if item.id == 'pose' %}<p>{% if zh %}这项工作延续了国家级大学生创新训练项目中的目标检测研究。毕业设计获得优秀毕业论文，相关软件登记和专利申请状态见科研软件页。{% else %}This work grew out of our National Undergraduate Innovation Training Program project. My undergraduate thesis received an outstanding thesis award. The software page lists the related registrations and patent application status.{% endif %}</p>{% endif %}
 {% if item.id == 'text-analysis' %}<p>{% if zh %}在航空评论项目中，我用 CountVectorizer 和朴素贝叶斯建立基线，再用两层 LSTM 处理词序。垃圾信息识别项目还用了 TF–IDF、网格搜索和 ROC 曲线。{% else %}For the airline project, I used CountVectorizer and naïve Bayes as a baseline and a two-layer LSTM to model word order. The spam project also used TF–IDF, grid search and ROC curves.{% endif %}</p>{% endif %}
-{% if item.id == 'accelerator' %}<p>{% if zh %}我在 8 张昇腾 910B 上使用 CANN 和 ACL 适配算子，检查多卡训练中的通信和推理流程，并对比迁移前后的 mAP。{% else %}I used CANN and ACL on eight Ascend 910B devices, checked communication during distributed training and compared mean average precision across platforms.{% endif %}</p>{% endif %}
-{% if item.id == 'image-review' %}<p>{% if zh %}我也参与了科研图像局部复制检测。对高分辨率图像分块检测后，再拼接各块的掩膜，标出需要人工复核的位置。{% else %}I also worked on detecting copied regions in scientific images. We processed high-resolution images in tiles, then combined the masks to show reviewers where to look in the full image.{% endif %}</p>{% endif %}
 <div class="links">
+{% if item.id == 'care-platform' or item.id == 'heart-disease' or item.id == 'text-analysis' %}
+  {% case item.id %}
+    {% when 'care-platform' %}{% assign repo = 'doc-care-platform' %}
+    {% when 'heart-disease' %}{% assign repo = 'heart-disease-prediction' %}
+    {% when 'text-analysis' %}{% assign repo = 'airline-sentiment' %}
+  {% endcase %}
+  {% assign tool = profile.software | where: 'repo', repo | first %}
+  {% if tool.demo %}<a href="{{ tool.demo }}">{% if zh %}体验演示{% else %}Try the demo{% endif %} ↗</a>{% endif %}
+  <a href="https://github.com/{{ site.author.github }}/{{ repo }}">GitHub / {{ repo }} ↗</a>
+{% endif %}
 {% if item.paper %}<a href="{{ base }}publications/#paper-{{ item.paper }}">{% if zh %}相关论文{% else %}Related paper{% endif %} →</a>{% endif %}
-{% if item.id == 'text-analysis' or item.id == 'heart-disease' or item.id == 'pose' %}<a href="{{ base }}software/">{% if zh %}相关软件{% else %}Related software{% endif %} →</a>{% endif %}
+{% if item.id == 'pose' %}<a href="{{ base }}software/">{% if zh %}相关软件{% else %}Related software{% endif %} →</a>{% endif %}
 <a href="{{ base }}projects/#{{ item.id }}">← {% if zh %}返回项目列表{% else %}All projects{% endif %}</a>
 </div>

@@ -30,34 +30,40 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
 
 <div class="education">
   <div class="education-entry">
-    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>PhD Student in Biology, specializing in Neurobiology</h3>
-    <p><em>School of Basic Medical Sciences, Hangzhou Normal University</em><br>
-Sep 2026 – present</p>
-    <ul><li>Zhejiang–Belgium Joint Laboratory for Disorders of Consciousness. Supervisors: Prof. Haibo Di and Prof. Steven Laureys.</li></ul>
-  </div>
-  <div class="education-entry">
-    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>MSc in Artificial Intelligence and Adaptive Systems (Distinction)</h3>
-    <p><em>Sussex Artificial Intelligence Institute, Zhejiang Gongshang University</em><br>
-    Hangzhou, China | Sep 2024 - Jan 2026</p>
+    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>PhD student in Biology</h3>
+    <p><em>{{ site.data.profile.education[0].place[0] }}</em><br>
+    Hangzhou, China | Sep 2026 – present</p>
     <ul>
-      <li><strong>Core Courses:</strong> Intelligence in Animals and Machines, Intelligent Systems Techniques, Image Processing, Natural Language Processing, Machine Learning</li>
-      <li><strong>Supervisors:</strong> Assistant Professor Temitayo Olugbade (University of Sussex), Assistant Professor Peter Wijeratne (University of Sussex), and Professor Xie Mande (Zhejiang Gongshang University)</li>
-      <li><strong>Research Direction:</strong> Integrating physics models into a VAE framework to enhance latent-space interpretability.</li>
-      <li><strong>Overall Average:</strong> 79</li>
-      <li><strong>Thesis Title:</strong> Disentangling physics, anatomical, time, and identity information in latent variables of medical images (interpretable representation learning for Alzheimer's disease-related medical imaging)</li>
+      <li><strong>Research focus:</strong> Neurobiology, with a focus on disorders of consciousness, computational neuroscience and brain–computer interfaces.</li>
+      <li><strong>Laboratory:</strong> Zhejiang–Belgium Joint Laboratory for Disorders of Consciousness</li>
+      <li><strong>Supervisors:</strong> Prof. Haibo Di and Prof. Steven Laureys</li>
     </ul>
   </div>
 
   <div class="education-entry">
-    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Bachelor’s degree in Computer Science and Technology</h3>
-    <p><em>Wenzhou Business College</em><br>
+    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>MSc in Artificial Intelligence and Adaptive Systems (Distinction)</h3>
+    <p><em>{{ site.data.profile.education[1].place[0] }}</em><br>
+    Hangzhou, China | Sep 2024 – Jan 2026</p>
+    <ul>
+      <li><strong>Research focus:</strong> I incorporated a physical model into a variational autoencoder (VAE) to study how its latent variables represent anatomy, identity and changes over time.</li>
+      <li><strong>Supervisors:</strong> Assistant Professors Temitayo Olugbade and Peter Wijeratne (University of Sussex), and Prof. Mande Xie (Zhejiang Gongshang University)</li>
+      <li><strong>Thesis:</strong> <em>Disentangling physics, anatomical, time, and identity information in latent variables of medical images</em> (interpretable representation learning in Alzheimer’s disease imaging)</li>
+      <li><strong>Overall mark:</strong> 79</li>
+      <li><strong>Core courses:</strong> Intelligence in Animals and Machines, Intelligent Systems Techniques, Image Processing, Natural Language Processing, Machine Learning</li>
+      <li><strong>Campus activities:</strong> Class committee member</li>
+    </ul>
+  </div>
+
+  <div class="education-entry">
+    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Bachelor of Engineering in Computer Science and Technology</h3>
+    <p><em>{{ site.data.profile.education[2].place[0] }}</em><br>
     Wenzhou, China | Sep 2019 – Jun 2023</p>
     <ul>
+      <li><strong>Thesis advisor:</strong> Prof. Fangjun Kuang</li>
+      <li><strong>Thesis:</strong> <em>Smoking behavior detection based on deep learning and skeletal framework</em></li>
       <li><strong>GPA:</strong> 3.41/5.0 (84.7/100)</li>
-      <li><strong>Thesis:</strong> "Smoking behavior detection based on deep learning and skeletal framework"</li>
-      <li><strong>Relevant Coursework:</strong> Data Structures and Algorithms, Python Programming, Data Analysis, Machine Learning</li>
-      <li><strong>Thesis Advisor:</strong> Prof. Fangjun Kuang</li>
-      <li><strong>Leadership:</strong> Student union staff and club president during undergraduate study; class committee member during graduate study</li>
+      <li><strong>Relevant coursework:</strong> Data Structures and Algorithms, Python Programming, Data Analysis, Machine Learning</li>
+      <li><strong>Campus activities:</strong> Student union staff member and university club president</li>
     </ul>
   </div>
 </div>
@@ -89,9 +95,9 @@ Sep 2026 – present</p>
     <p><em>Wenzhou Business College</em><br>
     June 2022 - June 2023</p>
     <ul>
-      <li>Led four other students in exploring attention mechanisms for enhancing YOLO models</li>
+      <li>Led a team of five on the “烟视感” smoking detection project and tested attention modules in YOLO</li>
       <li>Implemented and tested self-attention module modifications, exploring methods to improve detection accuracy</li>
-      <li>Contributed to securing 3 software copyrights and 1 patent application based on project outcomes</li>
+      <li>Co-registered three software copyrights and contributed to one patent application, later withdrawn</li>
       <li><strong>Technologies:</strong> PyTorch, YOLO, Computer Vision, OpenCV</li>
       <li><strong>Advisor:</strong> Prof. Siyang Zhang</li>
     </ul>
@@ -113,8 +119,8 @@ Sep 2026 – present</p>
     <p><em>Industry partner</em><br>
     2025</p>
     <ul>
-      <li>Migrated CUDA‑based YOLOv8 training/inference pipeline to 8× Huawei Ascend 910B (NPU)</li>
-      <li>Completed CANN/ACL adaptation and HCCL multi‑card training; fixed operator discrepancies and aligned accuracy</li>
+      <li>Migrated CUDA‑based YOLOv8 training/inference pipeline to Ascend processors</li>
+      <li>Adapted operators and tested communication during distributed training</li>
       <li>Compared mAP across platforms and optimized data loading and graph execution; supported containerized deployment</li>
     </ul>
   </div>
@@ -125,60 +131,67 @@ Sep 2026 – present</p>
 ## Publications
 
 <div class="publications">
+  {% assign article = site.publications | where: "order", 3 | first %}
   <div class="paper">
-    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Machine learning identifies exosome features related to hepatocellular carcinoma</h3>
-    <p><strong>Journal:</strong> <em>Frontiers in Cell and Developmental Biology</em> (2022), 10, 1020415</p>
-    <p><strong>Authors:</strong> Kai Zhu, Qiqi Tao, <strong>Jiatao Yan</strong>, Zhichao Lang, Xinmiao Li, Yifei Li, Congcong Fan, Zhengping Yu</p>
-    <p><strong>DOI:</strong> <a href="https://doi.org/10.3389/fcell.2022.1020415" target="_blank">10.3389/fcell.2022.1020415</a></p>
-    <p class="contribution"><strong>Co-first author (third position)</strong>: I designed and implemented the machine learning workflow for selecting exosome-related genes associated with prognosis in hepatocellular carcinoma. I used random forests and LASSO to assess candidate genes.</p>
+    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
+    <p><strong>Journal:</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    <p><strong>Authors:</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
+    <p><strong>DOI:</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    <p class="contribution">{{ article.contribution[0] }}</p>
   </div>
 
 
+  {% assign article = site.publications | where: "order", 2 | first %}
   <div class="paper">
-    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Multi-omics and machine learning-driven CD8+ T cell heterogeneity score for head and neck squamous cell carcinoma</h3>
-    <p><strong>Journal:</strong> <em>Molecular Therapy – Nucleic Acids</em> (2025), 36(1), 102413</p>
-    <p><strong>Authors:</strong> Di He, Zhan Yang, Tian Zhang, Yaxian Luo, Lianjie Peng, <strong>Jiatao Yan</strong>, Tao Qiu, Jingyu Zhang, Luying Qin, Zhichao Liu, Mouyuan Sun</p>
-    <p><strong>DOI:</strong> <a href="https://doi.org/10.1016/j.omtn.2024.102413" target="_blank">10.1016/j.omtn.2024.102413</a></p>
-    <p class="contribution">I used feature selection methods including LASSO to identify genes associated with prognosis in head and neck squamous cell carcinoma. The selected genes provided inputs for a score that characterizes heterogeneity among CD8+ T cells.</p>
+    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
+    <p><strong>Journal:</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    <p><strong>Authors:</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
+    <p><strong>DOI:</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    <p class="contribution">{{ article.contribution[0] }}</p>
   </div>
 
+  {% assign article = site.publications | where: "order", 1 | first %}
   <div class="paper">
-    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis</h3>
-    <p><strong>Journal:</strong> <em>ACS Omega</em> (2025), 10(24), 25633–25647</p>
-    <p><strong>Authors:</strong> Mouyuan Sun, Zhan Yang, Yaxian Luo, Luying Qin, Lianjie Peng, Chaoran Pan, <strong>Jiatao Yan</strong>, Tao Qiu, Yan Zhang</p>
-    <p><strong>DOI：</strong> <a href="https://doi.org/10.1021/acsomega.5c01337" target="_blank">10.1021/acsomega.5c01337</a></p>
-    <p class="contribution">I applied machine learning to select features from multi-omics data in clear cell renal cell carcinoma. I examined the prognostic value of the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis and contributed to the single-cell and spatial transcriptomic analyses.</p>
+    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
+    <p><strong>Journal:</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    <p><strong>Authors:</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
+    <p><strong>DOI:</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    <p class="contribution">{{ article.contribution[0] }}</p>
   </div>
 
   </div>
 
-## Technical support
+## Technical support (non-author role)
+{: #technical-support}
 
 <div class="publications">
+  {% assign article = site.publications | where: "order", 4 | first %}
   <div class="paper">
-    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>A multi-data fusion deep learning model for prognostic prediction in upper tract urothelial carcinoma</h3>
-    <p><strong>Journal:</strong> <em>Frontiers in Oncology</em> (2025), 15, 1644250</p>
-    <p><strong>Authors:</strong> Hongdi Sun, Siping Chen, Yongxing Bao, Fengyan You, Honghui Zhu, Xin Yao, Lianguo Chen, Jiangwei Miao, Fanggui Shao, Xiaomin Gao, Binwei Lin</p>
-    <p><strong>DOI:</strong> <a href="https://doi.org/10.3389/fonc.2025.1644250" target="_blank">10.3389/fonc.2025.1644250</a></p>
-    <p class="contribution">I provided technical support for the integration of multiphase CT images and clinical features and helped evaluate the model. I am not a listed author. I implemented the deep learning component that extracted image features from different phases of the CT scans.</p>
+    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
+    <p><strong>Journal:</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    <p><strong>Authors:</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
+    <p><strong>DOI:</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    <p class="contribution">{{ article.contribution[0] }}</p>
   </div>
 
 </div>
 
 ---
 
-## Software Copyrights & Patent Application
+## Software Copyrights & Patent Applications
+{: #software-copyrights--patent-application}
 
 [Public software and registrations](/software/)
 
 <div class="patents">
   <div class="patent-item">
-    <h3><i class="fas fa-file-contract" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Patent Application</h3>
+    <h3><i class="fas fa-file-contract" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Patent Applications</h3>
     <p><strong>Title:</strong> Smoking Behavior Recognition Camera and Determination Method</p>
     <p><strong>Application Number:</strong> 202310277784.1</p>
     <p><strong>Status:</strong> Application withdrawn</p>
     <p><strong>Inventors:</strong> Jiatao Yan, Siyang Zhang, Fangjun Kuang, Peichen Wang, Zhuzikai Zheng, Hao Jiang, Zhengtan Yang, Hanwen Bao, Chunqiu Xia</p>
     <p><strong>Summary:</strong> A method combining pose estimation for real-time smoking behavior detection in public spaces.</p>
+    {% include academic/patent-record.html %}
   </div>
 
   <div class="software-copyrights">
@@ -199,65 +212,15 @@ Sep 2026 – present</p>
 
 ## Academic Achievements & Awards
 
-I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
-
 <div class="achievements">
-
   <div class="achievement-item">
     <div class="achievement-content">
-      <h4><i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Recod.ai/LUC · Scientific image forgery detection</h4>
-      <p>Bronze Medal | Ranked 137/1,564 | Kaggle | 2026</p>
+      <h4><i class="fas fa-user-check" aria-hidden="true" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i><a href="/service/#service">{{ site.data.profile.service[0].note[0] }} (SMC)</a></h4>
+      <p><strong>Peer reviewer</strong> | {{ site.data.profile.service[0].dates[0] }}</p>
     </div>
   </div>
 
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>ECG Image Digitization</h4>
-      <p><strong>Bronze Medal</strong> | <strong>Ranked 97/1424</strong> | Top 7% | Kaggle Global Competition | 2026.01.23</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-trophy" style="font-size: 1.2em; color:rgb(184, 115, 51); margin-right: 0.5em;"></i>Stanford RNA 3D Folding Competition</h4>
-      <p><strong>Ranked 338/1516</strong> | Top 22% | Kaggle Global Competition | 2025.09.25</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-wave-square" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Yale/UNC-CH - Geophysical Waveform Inversion</h4>
-      <p><strong>Ranked 255/1365</strong> | Top 19% | Kaggle Global Competition | 2025.07.01</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-microscope" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>BYU - Locating Bacterial Flagellar Motors 2025</h4>
-      <p><strong>Ranked 315/1136</strong> | Top 28% | Kaggle Global Competition | 2025.06.05</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Predict Calorie Expenditure</h4>
-      <p><strong>Ranked 178/4316</strong> | Top 5% | Kaggle Competition | 2025.06.01</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Predict Podcast Listening Time</h4>
-      <p><strong>Ranked 116/3310</strong> | Top 4% | Kaggle Competition | 2025.05.01</p>
-    </div>
-  </div>
-
-  <div class="achievement-item">
-    <div class="achievement-content">
-      <h4><i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>HuBMAP + HPA Competition</h4>
-      <p><strong>Ranked 441/1174</strong> | Top 38% | Kaggle Global Competition | 2022.09.23</p>
-    </div>
-  </div>
+  {% include academic/cv-competitions.html lang_index=0 %}
 
   <div class="achievement-item">
     <div class="achievement-content">
@@ -286,13 +249,13 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
 ## Projects
 
 <div class="projects">
+  {% assign project = site.data.profile.projects | where: "id", "documents" | first %}
   <div class="project-entry">
-    <h3><i class="fas fa-user-astronaut" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Reviewing figures in scientific documents</h3>
-    <div class="project-details"><p>I worked on tools for finding potentially duplicated image regions in research documents and tracing them back to their source pages.</p><p>I worked on image extraction, similarity search, and visual overlays that let reviewers inspect candidate matches side by side.</p></div>
-  </div>
-  <div class="project-entry">
-    <h3><i class="fas fa-user-astronaut" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Document review and multi-agent workflows</h3>
-    <div class="project-details"><p>During my internship, I helped build a workflow for previewing documents, recognizing text and reviewing extracted passages.</p><p>I worked on linking extracted passages to the original document and on tools that let a reviewer pause a task and resume it later.</p></div>
+    <h3><i class="fas fa-{{ site.data.project_icons["documents"] }}" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Document review and multi-agent workflows</h3>
+    <div class="project-details">
+      <p>During my internship, I helped build document previews and OCR tools. Reviewers could trace extracted passages back to the original page and resume a review after a pause.</p>
+      <p><strong>Date:</strong> {{ project.dates[0] }}</p>
+    </div>
   </div>
   <div class="project-entry">
     <h3><i class="fas fa-microscope" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Multimodal 3D Medical Image Segmentation</h3>
@@ -314,15 +277,15 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
   <div class="project-entry">
     <h3><i class="fas fa-disease" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Disease Detection Using Deep Learning</h3>
     <div class="project-details">
-      <p>Developed deep learning models for automated disease detection and classification from medical imaging data, with a focus on diabetic foot ulcer detection. </p>
+      <p>I compared YOLOv8 variants for locating diabetic foot ulcers in photographs.</p>
       <ul>
-        <li>Implemented and compared multiple YOLOv8 architecture variants enhanced with advanced attention mechanisms (GAM, CBAM, ECA, CoordAtt) for precise localization of diabetic wounds in clinical images</li>
-        <li>Designed and evaluated custom YOLOv8 architectures integrating novel upsampling techniques including CARAFE and DySample for improved feature map resolution</li>
-        <li>Developed innovative triplet-based loss functions and Inner-CIoU mechanisms to enhance detection accuracy for wounds of varying sizes and appearances</li>
+        <li>Tested GAM, CBAM, ECA, CoordAtt and Triplet Attention for ulcer localization</li>
+        <li>Compared CARAFE and DySample for upsampling feature maps</li>
+        <li>Tested triplet loss, Inner-CIoU and Focus Loss on ulcers of different sizes</li>
         <li>Evaluated dynamic convolution for detecting ulcers in diabetic foot images</li>
-        <li>Constructed and curated specialized datasets of diabetic foot ulcers for training and comprehensive validation</li>
+        <li>Prepared images and annotations for training and validation</li>
         <li>Compared detection accuracy and inference speed across YOLOv8 variants</li>
-        <li>Implemented model explainability techniques to visualize feature importance and attention maps for clinical interpretation</li>
+        <li>Visualized feature importance and attention maps to inspect model predictions</li>
       </ul>
       <p><strong>Technologies:</strong> PyTorch, YOLO, Attention Mechanisms (GAM/CBAM/ECA), Custom Loss Functions, Feature Upsampling Techniques, Dynamic Convolutions</p>
       <p><strong>Date:</strong> August 2024</p>
@@ -332,15 +295,15 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
   <div class="project-entry">
     <h3><i class="fas fa-shield-alt" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Twitter Quality and Spam Detection System</h3>
     <div class="project-details">
-      <p>Developed an advanced machine learning system for Twitter content quality assessment and spam detection, achieving over 88% accuracy in distinguishing between legitimate tweets and spam content. </p>
+      <p>I compared naïve Bayes and a two-layer LSTM for classifying spam in 11,968 tweets.</p>
       <ul>
-        <li>Implemented comprehensive data preprocessing techniques for Twitter data, including text normalization, feature extraction, and handling of missing values</li>
-        <li>Engineered complex features by combining user metrics (follower count, following count) and behavioral patterns to enhance classification performance</li>
-        <li>Applied sentiment analysis and content analysis techniques to identify quality patterns in tweets</li>
-        <li>Developed and compared multiple machine learning models to optimize classification accuracy</li>
-        <li>Created data visualizations to communicate findings and identify key patterns in Twitter content quality assessment</li>
+        <li>Normalized text and handled missing values</li>
+        <li>Combined TF–IDF features with activity measures and follower-to-following ratios</li>
+        <li>Examined sentiment and text patterns in tweets labeled as spam</li>
+        <li>Used grid search to tune naïve Bayes and cross-validation to compare classifiers</li>
+        <li>Used ROC curves and confusion matrices to examine classification errors at different thresholds</li>
       </ul>
-      <p><strong>Technologies:</strong> Python, NLTK, scikit-learn, Pandas, Matplotlib, Seaborn</p>
+      <p><strong>Technologies:</strong> Python, NLTK, scikit-learn, TensorFlow/Keras, Pandas, Matplotlib, Seaborn</p>
       <p><strong>Date:</strong> August 2024</p>
     </div>
   </div>
@@ -348,14 +311,14 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
   <div class="project-entry">
     <h3><i class="fas fa-home" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Airbnb Price Analysis and Prediction System</h3>
     <div class="project-details">
-      <p>Developed a comprehensive data analysis and machine learning system to predict Airbnb listing prices in New York City based on various property features and location data. </p>
+      <p>I modeled New York City Airbnb prices using location and property characteristics.</p>
       <ul>
-        <li>Performed extensive exploratory data analysis on NYC Airbnb dataset with approximately 49,000 listings, creating visualizations to reveal pricing patterns across neighborhoods</li>
-        <li>Implemented geospatial analysis to visualize property distribution and identify high-value areas using Python GIS libraries</li>
-        <li>Engineered relevant features by transforming categorical variables and creating new metrics to better capture pricing factors</li>
-        <li>Developed a RandomForest regression model to predict continuous listing prices with optimized hyperparameters</li>
+        <li>Mapped approximately 49,000 listings and compared prices across neighborhoods</li>
+        <li>Overlaid listing coordinates on neighborhood boundaries with GeoPandas and Contextily</li>
+        <li>Encoded categorical variables such as room type</li>
+        <li>Compared a random forest and a two-hidden-layer neural network using MAE and RMSE</li>
         <li>Created a classification model to categorize listings into price brackets</li>
-        <li>Built interactive visualizations to help hosts and travelers understand pricing determinants in the NYC short-term rental market</li>
+        <li>Built interactive maps of listing prices and property types</li>
       </ul>
       <p><strong>Technologies:</strong> Python, Pandas, Scikit-learn, GeoPandas, Matplotlib, Seaborn, RandomForest</p>
       <p><strong>Date:</strong> January 2024</p>
@@ -367,11 +330,11 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
     <div class="project-details">
       <p>I classified airline tweets as positive, negative or neutral. <a href="https://github.com/M0M0KO/airline-sentiment" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
       <ul>
-        <li>Studying text preprocessing methods for social media data (handling hashtags, mentions, emojis, URLs)</li>
+        <li>Preprocessed hashtags, mentions, emojis and URLs in airline tweets</li>
         <li>Compared text features including TF-IDF and n-grams</li>
         <li>Compared naïve Bayes and a two-layer LSTM</li>
-        <li>Practicing error analysis to understand patterns in misclassified tweets</li>
-        <li>Created visualizations using Matplotlib, Seaborn, and Plotly to understand sentiment trends</li>
+        <li>Reviewed misclassified tweets to identify which sentiment labels the models confused</li>
+        <li>Plotted sentiment distributions using Matplotlib, Seaborn and Plotly</li>
       </ul>
       <p><strong>Technologies:</strong> Python, NLTK, spaCy, scikit-learn, Pandas, Matplotlib, Seaborn, Plotly, WordCloud</p>
       <p><strong>Date:</strong> December 2023</p>
@@ -381,11 +344,11 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
   <div class="project-entry">
     <h3><i class="fas fa-smoking" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Smoking Behavior Detection System</h3>
     <div class="project-details">
-      <p>Undergraduate thesis project combining YOLO object detection with MediaPipe skeletal tracking to accurately identify and classify smoking gestures in video streams. </p>
+      <p>For my undergraduate thesis, I combined YOLO and MediaPipe to recognize smoking gestures in video.</p>
       <ul>
-        <li>Utilized YOLO object detection to identify cigarettes and related objects in video footage</li>
+        <li>Located cigarettes in video frames with YOLO</li>
         <li>Implemented MediaPipe for real-time skeletal tracking and pose estimation</li>
-        <li>Designed algorithms to recognize characteristic smoking hand-to-mouth gesture patterns</li>
+        <li>Tracked hand-to-mouth movements over time</li>
       </ul>
       <p><strong>Technologies:</strong> YOLO, MediaPipe, Pose Estimation, Action Recognition, PyTorch, OpenCV</p>
       <p><strong>Date:</strong> April 2023</p>
@@ -394,14 +357,13 @@ I reviewed for IEEE SMC in 2025. [Academic service and awards](/service/)
   </div>
 
   <div class="project-entry">
-    <h3><i class="fas fa-heartbeat" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Heart Disease Prediction System</h3>
+    <h3><i class="fas fa-heartbeat" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Classification of Self-Reported Heart Disease in the BRFSS Survey</h3>
     <div class="project-details">
       <p>I studied how health indicators relate to self-reported heart disease. <a href="https://github.com/M0M0KO/heart-disease-prediction" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
       <ul>
         <li>Analyzed health metrics from the CDC's BRFSS survey dataset</li>
         <li>Preprocessed survey responses and selected features</li>
         <li>Compared k-nearest neighbors, support vector machines, random forests and naïve Bayes using cross-validation</li>
-        <li>Practicing model evaluation using cross-validation and performance metrics</li>
         <li>Visualized relationships between health factors</li>
       </ul>
       <p><strong>Technologies:</strong> Python, TensorFlow 2.11.0, scikit-learn, Pandas, NumPy, Matplotlib, Seaborn</p>
@@ -421,7 +383,7 @@ I study disorders of consciousness, computational neuroscience and brain–compu
   <div class="interest-area">
     <h3><i class="fas fa-brain" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Medical Artificial Intelligence</h3>
     <ul>
-      <li>Learning deep learning methods for medical image analysis and disease diagnosis</li>
+      <li>Comparing deep learning models for medical image classification and segmentation</li>
       <li>Multi-modal integration and feature extraction for clinical data</li>
       <li>Exploring computer-aided diagnosis systems for real-world clinical use</li>
     </ul>
@@ -449,8 +411,8 @@ I study disorders of consciousness, computational neuroscience and brain–compu
     <h3><i class="fas fa-users" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Multi-Agent Systems</h3>
     <ul>
       <li>Understanding how multiple agents collaborate</li>
-      <li>Curious about emergent behaviors and collective intelligence</li>
-      <li>Learning the foundations of multi-agent AI systems</li>
+      <li>How individual actions shape collective decisions</li>
+      <li>Information sharing and task allocation among agents</li>
     </ul>
   </div>
 </div>
@@ -507,9 +469,10 @@ I study disorders of consciousness, computational neuroscience and brain–compu
     <div class="skill-category">
       <h3><i class="fas fa-certificate" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Certifications</h3>
       <ul>
-        <li>DevCloud Summer Training Camp (Huawei)</li>
-        <li>Python for AI Development (Shandong University)</li>
-        <li>Deep Learning Fundamentals (Shandong University)</li>
+        <li>Huawei Cloud DevCloud Summer Training Competition, Beijing (2021)</li>
+        <li>Python Programming and Data Visualization in Practice (Shandong University, 2022)</li>
+        <li>Artificial Intelligence General Course: From Scratch to EasyDL in Practice (Shandong University, 2022)</li>
+        <li>Deep Learning from Scratch (Shandong University, 2022)</li>
       </ul>
     </div>
   </div>

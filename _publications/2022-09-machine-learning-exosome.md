@@ -2,12 +2,12 @@
 title: Machine learning identifies exosome features related to hepatocellular carcinoma
 collection: publications
 permalink: /publications/2022-09-machine-learning-exosome/
-excerpt: As one of three equal contributors, I designed and implemented the machine learning analysis to identify exosome features associated with hepatocellular carcinoma.
+excerpt: Co-first author, listed third. I helped design and implement the analysis using random forests and LASSO to select exosome-related genes associated with liver cancer prognosis.
 date: 2022-09-19
 venue: Frontiers in Cell and Developmental Biology
 paperurl: https://pmc.ncbi.nlm.nih.gov/articles/PMC9527306/
 citation: Zhu K, Tao Q, Yan J, et al. Machine learning identifies exosome features related to hepatocellular carcinoma. Front Cell Dev Biol. 2022;10:1020415. doi:10.3389/fcell.2022.1020415
-citation_apa: Zhu, K., Tao, Q., Yan, J., Lang, Z., Li, X., Li, Y., Fan, C., & Yu, Z. (2022). Machine learning identifies exosome features related to hepatocellular carcinoma. Frontiers in Cell and Developmental Biology, 10, Article 1020415. https://doi.org/10.3389/fcell.2022.1020415
+citation_apa: Zhu, K., Tao, Q., Yan, J., Lang, Z., Li, X., Li, Y., Fan, C., & Yu, Z. (2022). Machine learning identifies exosome features related to hepatocellular carcinoma. <em>Frontiers in Cell and Developmental Biology, 10</em>, Article 1020415. https://doi.org/10.3389/fcell.2022.1020415
 category: journals
 header:
   teaser: publications/hcc_exosome_teaser.jpg
@@ -27,8 +27,8 @@ methods:
 - I used random forests and LASSO to select exosome-related genes associated with prognosis.
 - 我用随机森林和 LASSO 从外泌体相关基因中筛选预后特征。
 contribution:
-- As one of three equal contributors, I designed and implemented the machine learning analysis to identify exosome features associated with hepatocellular carcinoma.
-- 我与另外两位作者同为第一作者，署名第三。我设计并实现了机器学习分析流程，筛选与肝细胞癌相关的外泌体特征。
+- Co-first author, listed third. I helped design and implement the analysis using random forests and LASSO to select exosome-related genes associated with liver cancer prognosis.
+- 共同第一作者，署名第三。我参与设计并实现机器学习分析流程，使用随机森林和 LASSO 筛选与肝细胞癌预后相关的外泌体相关基因。
 ---
 
 ## Abstract
@@ -43,6 +43,6 @@ Conclusion: The RF signature can accurately predict prognosis of HCC patients an
 
 ## My contribution
 
-As one of three equal contributors, I designed and implemented the machine learning analysis to identify exosome features associated with hepatocellular carcinoma. I used random forests and LASSO to select exosome-related genes associated with prognosis.
+Co-first author, listed third. I helped design and implement the analysis using random forests and LASSO to select exosome-related genes associated with liver cancer prognosis.
 
 [Read the paper](https://doi.org/10.3389/fcell.2022.1020415)

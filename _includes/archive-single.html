@@ -48,7 +48,7 @@
         <div class="publication-meta" style="margin-bottom: 0.5em;">
           {% if post.collection == 'publications' %}
             <p style="margin-bottom: 0.5em;">
-              <i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ post.year | default: post.date }}
+              <i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {% if post.issue_date %}{% if page.lang == 'zh-CN' %}在线{% else %}Online{% endif %} {{ post.date | date: "%Y-%m-%d" }} · {% if page.lang == 'zh-CN' %}卷期{% else %}Issue{% endif %} {{ post.issue_date | date: "%Y-%m-%d" }}{% else %}{{ post.date | date: "%Y-%m-%d" }}{% endif %}
               {% if post.venue %}
                  | <i class="fa fa-fw fa-book" aria-hidden="true"></i> <span class="venue">{{ post.venue }}</span>
               {% endif %}
@@ -83,10 +83,10 @@
                 <div style="margin-top: 0.5em; font-size: 0.9em;">
                   <!-- Citation Tabs -->
                   <div class="citation-tabs" style="display: flex; background-color: #f8f9fa; border-bottom: 1px solid #ddd; margin-bottom: 10px;">
-                    <div class="tab active" data-tab="ama-{{ post.slug }}" style="padding: 8px 15px; cursor: pointer; border: 1px solid #ddd; border-bottom: none; border-radius: 4px 4px 0 0; margin-right: 5px; background-color: #f8f9fa; transition: all 0.2s ease; font-weight: 500;">AMA</div>
-                    <div class="tab" data-tab="apa-{{ post.slug }}" style="padding: 8px 15px; cursor: pointer; border: 1px solid #ddd; border-bottom: none; border-radius: 4px 4px 0 0; margin-right: 5px; transition: all 0.2s ease; font-weight: 500;">APA</div>
+                    <button type="button" class="tab active" data-tab="ama-{{ post.slug }}" style="padding: 8px 15px; cursor: pointer; border: 1px solid #ddd; border-bottom: none; border-radius: 4px 4px 0 0; margin-right: 5px; background-color: #f8f9fa; transition: all 0.2s ease; font-weight: 500;">AMA</button>
+                    <button type="button" class="tab" data-tab="apa-{{ post.slug }}" style="padding: 8px 15px; cursor: pointer; border: 1px solid #ddd; border-bottom: none; border-radius: 4px 4px 0 0; margin-right: 5px; transition: all 0.2s ease; font-weight: 500;">APA</button>
                     {% if post.bibtex %}
-                    <div class="tab" data-tab="bibtex-{{ post.slug }}" style="padding: 8px 15px; cursor: pointer; border: 1px solid #ddd; border-bottom: none; border-radius: 4px 4px 0 0; transition: all 0.2s ease; font-weight: 500;">BibTeX</div>
+                    <button type="button" class="tab" data-tab="bibtex-{{ post.slug }}" style="padding: 8px 15px; cursor: pointer; border: 1px solid #ddd; border-bottom: none; border-radius: 4px 4px 0 0; transition: all 0.2s ease; font-weight: 500;">BibTeX</button>
                     {% endif %}
                   </div>
 
@@ -102,6 +102,10 @@
                     <pre class="bibtex-content" style="white-space: pre-wrap; font-family: 'Courier New', Courier, monospace; margin: 0; font-size: 0.9em; background: transparent; border: none; line-height: 1.5; overflow-x: auto;">{{ post.bibtex }}</pre>
                   </div>
                   {% endif %}
+                  <button type="button" class="copy-reference" hidden>
+                    <i class="fas fa-copy" aria-hidden="true"></i> {% if page.lang == 'zh-CN' %}复制引用{% else %}Copy citation{% endif %}
+                  </button>
+                  <span role="status" class="copy-result"></span>
                 </div>
               </details>
             </div>
@@ -176,6 +180,9 @@
   }
 
   .citation-tabs { flex-wrap: wrap; }
+  .citation-tabs button { font: inherit; }
+  .copy-reference { font: inherit; color: inherit; background: transparent; cursor: pointer;
+    margin-top: .4em; padding: .35em .6em; border: 1px solid var(--global-border-color); border-radius: 4px; }
   .citation-block .tab-content { overflow-wrap: anywhere; }
   .citation-block .tab-content, .citation-tabs .tab { color: #30343b; }
   .citation-tabs .tab {
