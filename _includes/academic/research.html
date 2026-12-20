@@ -1,0 +1,21 @@
+{% include academic/context.html %}
+<p>{{ page.description }}</p>
+
+{% assign symbols = 'brain,project-diagram,wave-square,x-ray,robot' | split: ',' %}
+<div class="topic-grid">
+{% for area in profile.research %}
+  <section class="topic">
+  <h2 id="area-{{ forloop.index }}"><i aria-hidden="true" class="fas fa-{{ symbols[forloop.index0] }}"></i> {{ area.title[i] }}</h2>
+  <p class="question"><strong>{{ area.question[i] }}</strong></p>
+  <p>{{ area.body[i] }}</p>
+  {% if area.projects %}
+    <p class="related"><i aria-hidden="true" class="fas fa-link"></i> {% if zh %}相关项目{% else %}Related work{% endif %} ·
+    {% for key in area.projects %}
+      {% assign project = site.projects | where: 'project_key', key | where: 'lang', page.lang | first %}
+      <a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>{% unless forloop.last %} · {% endunless %}
+    {% endfor %}
+    </p>
+  {% endif %}
+  </section>
+{% endfor %}
+</div>

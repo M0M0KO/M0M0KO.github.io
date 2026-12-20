@@ -25,6 +25,8 @@
               "{{ teaser | prepend: "/images/" | prepend: base_path }}"
             {% endif %}
             alt="" style="width: 100px; height: auto; border-radius: 4px; border: 1px solid #eee;">
+        {% elsif post.project_key %}
+          <div class="project-symbol"><i aria-hidden="true" class="fas fa-{{ site.data.project_icons[post.project_key] | default: 'code' }}"></i></div>
         {% else %}
           <div style="width: 100px; height: 100px; background-color: #f5f5f5; border-radius: 4px; display: flex; justify-content: center; align-items: center; border: 1px solid #eee;">
             <i class="fas fa-file-alt" style="font-size: 2em; color: #ddd;"></i>
@@ -76,7 +78,7 @@
             <div class="citation-block" style="margin-bottom: 0.5em;">
               <details>
                 <summary style="cursor: pointer; color: #0366d6; font-size: 0.9em; font-weight: 500; padding: 8px; background-color: #f0f7ff; border-radius: 4px; display: inline-block; margin-bottom: 5px; transition: all 0.2s ease;">
-                  <i class="fas fa-quote-left" aria-hidden="true"></i> Show citation
+                  <i class="fas fa-quote-left" aria-hidden="true"></i> {% if page.lang == 'zh-CN' %}查看引用{% else %}Show citation{% endif %}
                 </summary>
                 <div style="margin-top: 0.5em; font-size: 0.9em;">
                   <!-- Citation Tabs -->
@@ -108,7 +110,7 @@
           <div class="download-links" style="margin-top: 0.5em;">
             {% if post.paperurl and post.paperurl != '' %}
               <a href="{{ post.paperurl }}" class="btn-pub" style="display: inline-block; padding: 4px 10px; background-color: #e8f0fe; border: 1px solid #d0e3ff; border-radius: 3px; font-size: 0.85em; margin-right: 0.5em; text-decoration: none; color: #0366d6; font-weight: 500; transition: all 0.2s ease;">
-                <i class="fas fa-file-pdf" aria-hidden="true"></i> Paper
+                <i class="fas fa-file-pdf" aria-hidden="true"></i> {% if page.lang == 'zh-CN' %}全文{% else %}Full text{% endif %}
               </a>
             {% endif %}
 
@@ -174,6 +176,7 @@
   }
 
   .citation-tabs { flex-wrap: wrap; }
+  .citation-block .tab-content { overflow-wrap: anywhere; }
   .citation-block .tab-content, .citation-tabs .tab { color: #30343b; }
   .citation-tabs .tab {
     opacity: 0.85;

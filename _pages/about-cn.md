@@ -1,6 +1,7 @@
 ---
 permalink: /cn/
 title: ""
+description: "严佳涛，杭州师范大学基础医学院生物学博士研究生（神经生物学方向），研究意识障碍、计算神经科学与脑机接口。"
 author_profile: true
 layout: single
 lang: zh-CN
@@ -14,26 +15,26 @@ section: home
 
 ## 简介
 
-我是杭州师范大学基础医学院神经生物学博士研究生，在浙江－比利时意识障碍联合实验室跟随狄海波教授和 Steven Laureys 教授开展研究。本科和硕士期间，我主要做计算机视觉和医学影像分析。现在我结合脑电、功能磁共振和计算模型，研究意识评估与脑机接口。
+我是杭州师范大学基础医学院生物学博士研究生（神经生物学方向），在浙江－比利时意识障碍联合实验室跟随狄海波教授和 Steven Laureys 教授开展研究。读博前，我主要做计算机视觉和医学影像分析。现在，我结合脑电、功能磁共振和计算模型，研究意识障碍评估与脑机接口。
 
 <div class="highlight-box">
   <div class="highlight-item">
     <i class="fas fa-graduation-cap" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>教育背景：</strong> 神经生物学博士在读，人工智能与自适应系统硕士（Distinction，均分79），计算机科学与技术学士</p>
+    <p><strong>教育背景：</strong> 生物学博士在读（神经生物学方向），人工智能与自适应系统硕士（Distinction，均分79），计算机科学与技术学士</p>
   </div>
   <div class="highlight-item">
     <i class="fas fa-flask" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>学习重点：</strong> 意识障碍、计算神经科学、脑机接口、医学人工智能和计算机视觉</p>
+    <p><strong>研究方向：</strong> 意识障碍、计算神经科学、脑机接口、医学人工智能和计算机视觉</p>
   </div>
   <div class="highlight-item">
     <i class="fas fa-trophy" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>经历：</strong> Kaggle 竞赛专家，心电图数字化与科研图像篡改检测两项铜牌，播客收听时间预测前 4%、卡路里消耗预测前 5%，“挑战杯”大学生竞赛、国家级大学生创新训练项目、4项软件著作权、1项发明专利申请（已撤回）</p>
+    <p><strong>经历：</strong> Kaggle 竞赛专家，心电图数字化与科研图像篡改检测两项铜牌，播客收听时间预测前 4%、卡路里消耗预测前 5%，“挑战杯”大学生竞赛、国家级大学生创新训练项目、参与开发 4 项已登记软件，参与申请吸烟行为识别发明专利（已撤回）</p>
   </div>
 </div>
 
 ---
 
-## 科研学习与参与
+<h2 id="科研学习与参与">代表性论文</h2>
 
 <div class="publication-preview">
   <div class="publication-card">
@@ -41,7 +42,7 @@ section: home
     <div>
       <h4>Machine learning identifies exosome features related to hepatocellular carcinoma</h4>
       <p><em>Frontiers in Cell and Developmental Biology</em> (2022) · DOI: <a href="https://doi.org/10.3389/fcell.2022.1020415" target="_blank">10.3389/fcell.2022.1020415</a></p>
-      <p><strong>共同第一作者（位次第三）</strong>：负责机器学习分析流程的设计与实现；比较随机森林、SVM‑RFE、LASSO等方法，从高维外泌体数据中筛选并验证关键生物标志物。</p>
+      <p><strong>共同第一作者（位次第三）</strong>：我设计并实现了机器学习分析流程，用随机森林和 LASSO 从外泌体相关基因中筛选与肝细胞癌预后有关的特征。</p>
       <p><a href="https://doi.org/10.3389/fcell.2022.1020415" target="_blank">访问论文</a></p>
     </div>
   </div>
@@ -51,7 +52,7 @@ section: home
     <div>
       <h4>Multi-omics and machine learning-driven CD8+ T cell heterogeneity score for head and neck squamous cell carcinoma</h4>
       <p><em>Molecular Therapy – Nucleic Acids</em> (2025) · DOI: <a href="https://doi.org/10.1016/j.omtn.2024.102413" target="_blank">10.1016/j.omtn.2024.102413</a></p>
-      <p>作为机器学习技术支持，实现包括LASSO回归在内的多种算法，从多组学数据中识别与HNSCC预后相关的关键基因，并为CD8+T细胞异质性评分提供特征输入。</p>
+      <p>作为共同作者，我使用 LASSO 等方法筛选与头颈部鳞状细胞癌预后相关的基因，为构建 CD8+ T 细胞异质性评分提供候选特征。</p>
       <p><a href="https://doi.org/10.1016/j.omtn.2024.102413" target="_blank">访问论文</a></p>
     </div>
   </div>
@@ -59,16 +60,16 @@ section: home
   <div class="publication-card">
     <i class="fas fa-file-alt" style="font-size: 1.2em; color: var(--global-text-color); margin-right: 0.5em;"></i>
     <div>
-      <h4>Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis</h4>
+      <h4>Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis</h4>
       <p><em>ACS Omega</em> (2025年6月) · DOI: <a href="https://doi.org/10.1021/acsomega.5c01337" target="_blank">10.1021/acsomega.5c01337</a></p>
-      <p>实现完整的机器学习分析流程，识别并量化SRD5A3‑AS1/hsa‑let‑7e‑5p/RRM2信号轴在透明细胞肾细胞癌（ccRCC）中的预后价值，并参与单细胞与空间转录组分析验证。</p>
+      <p>我参与了肾透明细胞癌多组学研究中的特征筛选，以及单细胞和空间转录组分析。</p>
       <p><a href="https://doi.org/10.1021/acsomega.5c01337" target="_blank">访问论文</a></p>
     </div>
   </div>
 </div>
 
 <div class="download-button">
-  <a href="/cn/publications/" class="btn btn-primary"><i class="fas fa-book-open"></i> 查看全部发表作品</a>
+  <a href="/cn/publications/" class="btn btn-primary"><i class="fas fa-book-open"></i> 查看全部学术论文</a>
 </div>
 
 ---
@@ -104,7 +105,7 @@ section: home
     </div>
     <div class="project-details">
       <h4>多期CT + 临床数据融合建模</h4>
-      <p>融合多期CT影像与结构化临床变量，用于诊断/预后等任务，关注稳健的特征融合与可解释性</p>
+      <p>我参与将多期 CT 影像特征与临床变量结合，用于预测上尿路尿路上皮癌患者的预后。</p>
       <p class="tech-used">PyTorch | 医学影像 | 多模态融合 | 可解释性</p>
     </div>
   </div>
@@ -169,7 +170,7 @@ section: home
 </div>
 
 <div class="download-button">
-  <a href="/cn/cv/" class="btn btn-primary"><i class="fas fa-trophy"></i> 查看全部经历</a>
+  <a href="/cn/service/" class="btn btn-primary"><i class="fas fa-trophy"></i> 查看全部荣誉</a>
 </div>
 
 ---
@@ -183,7 +184,7 @@ section: home
   </div>
   <div>
     <i class="fas fa-wave-square" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
-    <strong>神经AI与意识识别</strong>：关注意识/DoC 的意识识别与临床证据构建，探索 EEG 与 fMRI 融合建模以回答“如何证明对方是清醒的”这一核心问题
+    <strong>意识与意识障碍</strong>：当患者无法作出行为反应时，脑电和功能磁共振能为意识评估提供哪些证据？
   </div>
   <div>
     <i class="fas fa-robot" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>

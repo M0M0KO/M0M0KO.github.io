@@ -89,6 +89,16 @@
         theme.click();
       }
     });
+    // Preserve bookmarks to the research topics formerly listed on Projects.
+    const followTopic = () => {
+      if (document.querySelector('.project-filters') && /^#area-[1-5]$/.test(location.hash)) {
+        location.replace('../research/' + location.search + location.hash);
+      } else if (document.querySelector('.topic-grid') && location.hash === '#projects') {
+        location.replace('../projects/' + location.search + '#projects');
+      }
+    };
+    followTopic();
+    window.addEventListener('hashchange', followTopic);
     window.addEventListener('hashchange', () => {
       const item = document.getElementById(location.hash.slice(1));
       if (item && !item.getClientRects().length && item.closest('.project-category, .publication-category')) {
