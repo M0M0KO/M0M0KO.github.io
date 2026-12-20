@@ -5,6 +5,7 @@ collection: projects
 category: vision
 title: "Object detection in medical images"
 lang: en
+excerpt: "I compared variants of YOLOv8 for locating diabetic foot ulcers in photographs."
 project_key: detection
 permalink: /projects/medical-detection/
 translation: /projects/medical-detection-cn/

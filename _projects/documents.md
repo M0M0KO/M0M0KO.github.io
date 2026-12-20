@@ -5,6 +5,7 @@ collection: projects
 category: engineering
 title: "Document review and multi-agent workflows"
 lang: en
+excerpt: "During my internship, I helped build a workflow for previewing documents, recognizing text and reviewing extracted passages."
 project_key: documents
 permalink: /projects/documents/
 translation: /projects/documents-cn/

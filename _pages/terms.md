@@ -1,6 +1,6 @@
 ---
 permalink: /terms/
-layout: academic
+layout: single
 section: terms
 lang: en
 title: "Terms and Privacy Policy"
