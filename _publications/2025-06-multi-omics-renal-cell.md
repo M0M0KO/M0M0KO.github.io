@@ -1,19 +1,19 @@
 ---
-title: 'Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis'
+title: 'Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis'
 collection: publications
 permalink: /publications/2025-06-multi-omics-renal-cell/
 excerpt: I applied machine learning to select features from multi-omics data in clear cell renal cell carcinoma.
 date: 2025-06-05
 venue: ACS Omega
-paperurl: https://doi.org/10.1021/acsomega.5c01337
-citation: 'Sun M, Yang Z, Luo Y, et al. Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis. ACS Omega. 2025;10(24):25633–25647. doi:10.1021/acsomega.5c01337'
-citation_apa: 'Sun, M., Yang, Z., Luo, Y., Qin, L., Peng, L., Pan, C., Yan, J., Qiu, T., & Zhang, Y. (2025). Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis. ACS Omega, 10(24), 25633–25647. https://doi.org/10.1021/acsomega.5c01337'
+paperurl: https://pmc.ncbi.nlm.nih.gov/articles/PMC12199073/
+citation: 'Sun M, Yang Z, Luo Y, et al. Using multiomics and machine learning: Insights into improving the outcomes of clear cell renal cell carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis. ACS Omega. 2025;10(24):25633–25647. doi:10.1021/acsomega.5c01337'
+citation_apa: 'Sun, M., Yang, Z., Luo, Y., Qin, L., Peng, L., Pan, C., Yan, J., Qiu, T., & Zhang, Y. (2025). Using multiomics and machine learning: Insights into improving the outcomes of clear cell renal cell carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis. ACS Omega, 10(24), 25633–25647. https://doi.org/10.1021/acsomega.5c01337'
 category: journals
 header:
   teaser: publications/multiomics_rcc_teaser.jpg
 topic: Machine Learning
 doi: 10.1021/acsomega.5c01337
-bibtex: "@article{Yan2025_1,\n  author = {Mouyuan Sun and Zhan Yang and Yaxian Luo and Luying Qin and Lianjie Peng and Chaoran Pan and Jiatao Yan and Tao Qiu and Yan Zhang},\n  title = { {Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis} },\n  journal = {ACS Omega},\n\
+bibtex: "@article{Sun2025RCC,\n  author = {Mouyuan Sun and Zhan Yang and Yaxian Luo and Luying Qin and Lianjie Peng and Chaoran Pan and Jiatao Yan and Tao Qiu and Yan Zhang},\n  title = { {Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis} },\n  journal = {ACS Omega},\n\
   \  year = {2025},\n  volume = {10},\n  number = {24},\n  pages = {25633--25647},\n  doi = {10.1021/acsomega.5c01337}\n}"
 layout: single
 section: article

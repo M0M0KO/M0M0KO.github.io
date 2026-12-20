@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: ""
+description: "Jiatao Yan is a PhD student in Biology at Hangzhou Normal University specializing in neurobiology. He studies disorders of consciousness, computational neuroscience and brain–computer interfaces."
 author_profile: true
 lang: en
 redirect_from: ["/about/", "/about.html", "/tags/", "/categories/", "/add-publication-guide/", "/markdown/", "/nmp.html", "/non-menu-page/", "/nmp/", "/md/", "/talkmap.html", "/talkmap/map.html", "/markdown.html", "/collection-archive/", "/page-archive/", "/archive-layout-with-content/", "/posts/2013/08/blog-post-2/", "/posts/2012/08/blog-post-1/", "/posts/2012/08/blog-post-4/", "/posts/2014/08/blog-post-3/"]
@@ -13,26 +14,27 @@ section: home
 
 ## At a Glance
 
-I’m a PhD student in Neurobiology at Hangzhou Normal University. I work with Prof. Haibo Di and Prof. Steven Laureys at the Zhejiang–Belgium Joint Laboratory for Disorders of Consciousness. My background is in computer vision and medical image analysis. I now use EEG, fMRI and computational models to study consciousness and brain–computer interfaces.
+I’m a PhD student in Biology specializing in neurobiology at the School of Basic Medical Sciences, Hangzhou Normal University. I work with Prof. Haibo Di and Prof. Steven Laureys at the Zhejiang–Belgium Joint Laboratory for Disorders of Consciousness. My background is in computer vision and medical image analysis. I now use EEG, fMRI and computational models to study disorders of consciousness and brain–computer interfaces.
 
 <div class="highlight-box">
   <div class="highlight-item">
     <i class="fas fa-graduation-cap" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>Education:</strong> PhD student in Neurobiology, M.S. in AI & Adaptive Systems (Distinction, Overall 79), B.S. in Computer Science</p>
+    <p><strong>Education:</strong> PhD student in Biology (Neurobiology), MSc in Artificial Intelligence and Adaptive Systems (Distinction, Overall 79), Bachelor’s degree in Computer Science and Technology</p>
   </div>
   <div class="highlight-item">
     <i class="fas fa-flask" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>Learning Focus:</strong> Disorders of consciousness, computational neuroscience, BCI, medical AI and computer vision</p>
+    <p><strong>Research Areas:</strong> Disorders of consciousness, computational neuroscience, BCI, medical AI and computer vision</p>
   </div>
   <div class="highlight-item">
     <i class="fas fa-trophy" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>Experience:</strong> Kaggle Competitions Expert with bronze medals in PhysioNet ECG Digitization and Recod.ai/LUC Image Forgery Detection, Top 4% in Podcast Listening Time and Top 5% in Calorie Expenditure, Challenge Cup competition, National-level Undergraduate Innovation Training Program, 4 software copyrights, 1 withdrawn patent application</p>
+    <p><strong>Experience:</strong> Kaggle Competitions Expert with bronze medals in PhysioNet ECG Digitization and Recod.ai/LUC Image Forgery Detection, Top 4% in Podcast Listening Time and Top 5% in Calorie Expenditure, Challenge Cup competition, National-level Undergraduate Innovation Training Program, work on four registered software programs and a withdrawn patent application for smoking detection</p>
   </div>
 </div>
 
 ---
 
-## Research Learning and Participation
+## Selected Publications
+{: #research-learning-and-participation}
 
 <div class="publication-preview">
   <div class="publication-card">
@@ -40,7 +42,7 @@ I’m a PhD student in Neurobiology at Hangzhou Normal University. I work with P
     <div>
       <h4>Machine learning identifies exosome features related to hepatocellular carcinoma</h4>
       <p><em>Frontiers in Cell and Developmental Biology</em> (2022) · DOI: <a href="https://doi.org/10.3389/fcell.2022.1020415" target="_blank">10.3389/fcell.2022.1020415</a></p>
-      <p><strong>Co-first author (third position)</strong>: Designed the ML analysis pipeline; compared Random Forest, SVM‑RFE, and LASSO to identify and validate high‑value exosome biomarkers.</p>
+      <p><strong>Co-first author (third position)</strong>: I designed and implemented the machine learning workflow for selecting exosome-related genes associated with prognosis in hepatocellular carcinoma. I used random forests and LASSO to assess candidate genes.</p>
       <p><a href="https://doi.org/10.3389/fcell.2022.1020415" target="_blank">Access paper</a></p>
     </div>
   </div>
@@ -50,7 +52,7 @@ I’m a PhD student in Neurobiology at Hangzhou Normal University. I work with P
     <div>
       <h4>Multi-omics and machine learning-driven CD8+ T cell heterogeneity score for head and neck squamous cell carcinoma</h4>
       <p><em>Molecular Therapy – Nucleic Acids</em> (2025) · DOI: <a href="https://doi.org/10.1016/j.omtn.2024.102413" target="_blank">10.1016/j.omtn.2024.102413</a></p>
-      <p>Provided ML support including LASSO regression to identify key prognostic genes from multi‑omics data and supply features for the CD8+ T cell heterogeneity score.</p>
+      <p>As a co-author, I used LASSO and other methods to select candidate genes for a CD8+ T cell heterogeneity score.</p>
       <p><a href="https://doi.org/10.1016/j.omtn.2024.102413" target="_blank">Access paper</a></p>
     </div>
   </div>
@@ -58,9 +60,9 @@ I’m a PhD student in Neurobiology at Hangzhou Normal University. I work with P
   <div class="publication-card">
     <i class="fas fa-file-alt" style="font-size: 1.2em; color: var(--global-text-color); margin-right: 0.5em;"></i>
     <div>
-      <h4>Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis</h4>
+      <h4>Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis</h4>
       <p><em>ACS Omega</em> (June 2025) · DOI: <a href="https://doi.org/10.1021/acsomega.5c01337" target="_blank">10.1021/acsomega.5c01337</a></p>
-      <p>Implemented the complete ML analysis pipeline to identify and quantify the prognostic value of the SRD5A3‑AS1/hsa‑let‑7e‑5p/RRM2 axis in ccRCC, and contributed to validation using single‑cell and spatial transcriptomics.</p>
+      <p>I worked on feature selection for a study of clear cell renal cell carcinoma and contributed to single-cell and spatial transcriptomic analyses.</p>
       <p><a href="https://doi.org/10.1021/acsomega.5c01337" target="_blank">Access paper</a></p>
     </div>
   </div>
@@ -103,7 +105,7 @@ I’m a PhD student in Neurobiology at Hangzhou Normal University. I work with P
     </div>
     <div class="project-details">
       <h4>Multi-phase CT + Clinical Data Fusion</h4>
-      <p>Multimodal modeling with multi-phase CT imaging and structured clinical variables for diagnosis/prognosis tasks, focusing on robust feature fusion and interpretability</p>
+      <p>I helped combine multiphase CT features with clinical data to predict outcomes in upper tract urothelial carcinoma.</p>
       <p class="tech-used">PyTorch | Medical Imaging | Multi-modal Fusion | XAI</p>
     </div>
   </div>
@@ -168,7 +170,7 @@ I’m a PhD student in Neurobiology at Hangzhou Normal University. I work with P
 </div>
 
 <div class="download-button">
-  <a href="/cv/" class="btn btn-primary"><i class="fas fa-trophy"></i> View full achievements</a>
+  <a href="/service/" class="btn btn-primary"><i class="fas fa-trophy"></i> View all awards</a>
 </div>
 
 ---
@@ -182,7 +184,7 @@ I’m a PhD student in Neurobiology at Hangzhou Normal University. I work with P
   </div>
   <div>
     <i class="fas fa-wave-square" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
-    <strong>Neuroscience & Consciousness</strong>: Interested in consciousness identification and DoC assessment, especially multimodal fusion across EEG and fMRI for clinically meaningful evidence
+    <strong>Neuroscience & Consciousness</strong>: What can EEG and fMRI tell us about awareness in patients who cannot respond behaviorally?
   </div>
   <div>
     <i class="fas fa-robot" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
