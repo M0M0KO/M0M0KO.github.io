@@ -97,7 +97,7 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
     <ul>
       <li>Led a team of five on the “烟视感” smoking detection project and tested attention modules in YOLO</li>
       <li>Implemented and tested self-attention module modifications, exploring methods to improve detection accuracy</li>
-      <li>Co-registered three software copyrights and contributed to one patent application, later withdrawn</li>
+      <li>Co-registered three software copyrights and contributed to one patent application</li>
       <li><strong>Technologies:</strong> PyTorch, YOLO, Computer Vision, OpenCV</li>
       <li><strong>Advisor:</strong> Prof. Siyang Zhang</li>
     </ul>
@@ -188,7 +188,6 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
     <h3><i class="fas fa-file-contract" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Patent Applications</h3>
     <p><strong>Title:</strong> Smoking Behavior Recognition Camera and Determination Method</p>
     <p><strong>Application Number:</strong> 202310277784.1</p>
-    <p><strong>Status:</strong> Application withdrawn</p>
     <p><strong>Inventors:</strong> Jiatao Yan, Siyang Zhang, Fangjun Kuang, Peichen Wang, Zhuzikai Zheng, Hao Jiang, Zhengtan Yang, Hanwen Bao, Chunqiu Xia</p>
     <p><strong>Summary:</strong> A method combining pose estimation for real-time smoking behavior detection in public spaces.</p>
     {% include academic/patent-record.html %}

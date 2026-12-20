@@ -28,7 +28,7 @@ section: home
   </div>
   <div class="highlight-item">
     <i class="fas fa-trophy" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>经历：</strong> Kaggle 竞赛专家，心电图数字化与科研图像篡改检测两项铜牌，播客收听时间预测前 4%、卡路里消耗预测前 5%，“挑战杯”大学生竞赛、国家级大学生创新训练项目、参与开发 4 项已登记软件，参与两项发明专利申请（均已撤回）</p>
+    <p><strong>经历：</strong> Kaggle 竞赛专家，心电图数字化与科研图像篡改检测两项铜牌，播客收听时间预测前 4%、卡路里消耗预测前 5%，“挑战杯”大学生竞赛、国家级大学生创新训练项目、参与开发 4 项已登记软件，参与两项发明专利申请</p>
   </div>
 </div>
 
@@ -127,18 +127,10 @@ section: home
 
 <div class="achievements-preview">
   <div class="achievement-card">
-    <i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
+    <i class="fas fa-medal" style="font-size: 1.2em; color: #CD7F32; margin-right: 0.5em;"></i>
     <div>
-      <h4>预测播客收听时间竞赛</h4>
-      <p>排名 {{ site.data.profile.competitions.podcast.rank }}（前4%） | Kaggle 全球竞赛</p>
-    </div>
-  </div>
-
-  <div class="achievement-card">
-    <i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
-    <div>
-      <h4>预测卡路里消耗竞赛</h4>
-      <p>排名 {{ site.data.profile.competitions.calorie.rank }}（前5%） | Kaggle 全球竞赛</p>
+      <h4>Recod.ai/LUC 科研图像篡改检测</h4>
+      <p>铜牌 | 排名 {{ site.data.profile.competitions.recod.rank }} | Kaggle 全球竞赛</p>
     </div>
   </div>
 
@@ -151,10 +143,18 @@ section: home
   </div>
 
   <div class="achievement-card">
-    <i class="fas fa-medal" style="font-size: 1.2em; color: #CD7F32; margin-right: 0.5em;"></i>
+    <i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
     <div>
-      <h4>Recod.ai/LUC 科研图像篡改检测</h4>
-      <p>铜牌 | 排名 {{ site.data.profile.competitions.recod.rank }} | Kaggle 全球竞赛</p>
+      <h4>预测卡路里消耗竞赛</h4>
+      <p>排名 {{ site.data.profile.competitions.calorie.rank }}（前5%） | Kaggle 全球竞赛</p>
+    </div>
+  </div>
+
+  <div class="achievement-card">
+    <i class="fas fa-chart-line" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>
+    <div>
+      <h4>预测播客收听时间竞赛</h4>
+      <p>排名 {{ site.data.profile.competitions.podcast.rank }}（前4%） | Kaggle 全球竞赛</p>
     </div>
   </div>
 

@@ -97,7 +97,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <ul>
       <li>我负责“烟视感”人工智能吸烟识别项目，与另外 4 名同学合作，探索使用注意力机制增强YOLO模型</li>
       <li>尝试实现并测试自注意力模块修改方案，探索提高检测准确性的方法</li>
-      <li>与团队共同登记 3 项软件著作权，并提交 1 项发明专利申请（已撤回）</li>
+      <li>与团队共同登记 3 项软件著作权，并提交 1 项发明专利申请</li>
       <li><strong>技术：</strong> PyTorch, YOLO, 计算机视觉, OpenCV</li>
       <li><strong>指导教师：</strong> 张思扬教授</li>
     </ul>
@@ -187,7 +187,6 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <h3><i class="fas fa-file-contract" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>专利申请</h3>
     <p><strong>名称：</strong> 一种吸烟行为识别摄像头及其吸烟行为判定方法</p>
     <p><strong>申请号：</strong> 202310277784.1</p>
-    <p><strong>状态：</strong> 申请已撤回</p>
     <p><strong>发明人：</strong> 严佳涛, 张思扬, 匡芳君, 王培臣, 郑朱子恺, 蒋昊, 杨政潭, 包瀚文, 夏春秋</p>
     <p><strong>简介：</strong> 结合姿态估计的公共场所吸烟行为实时检测方法。</p>
     {% include academic/patent-record.html %}
