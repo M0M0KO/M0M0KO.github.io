@@ -5,7 +5,6 @@ detection: crosshairs
 documents: file-alt
 embodied: robot
 heart-disease: heartbeat
-image-review: images
 medical-images: notes-medical
 nyc-housing: city
 pose: running

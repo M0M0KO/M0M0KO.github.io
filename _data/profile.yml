@@ -154,13 +154,6 @@ projects:
     title: ["Disorders of Consciousness Care Platform", "意识障碍照护平台"]
     summary: ["I built a bilingual prototype to show how families, volunteers and staff coordinate care tasks.", "我开发了中英文交互原型，演示家属、志愿者和工作人员如何协作处理照护任务。"]
     detail: ["The demo uses fictional records. Switching roles shows what each person can see and how they follow up on a task.", "演示使用虚构资料。切换角色后，可以比较每个人能看到哪些信息，以及如何跟进同一项任务。"]
-  - id: image-review
-    category: engineering
-    slug: image-review
-    dates: ["2025", "2025"]
-    title: ["Reviewing figures in scientific documents", "科研文档与图像审阅"]
-    summary: ["I worked on tools for finding potentially duplicated image regions in research documents and tracing them back to their source pages.", "我参与开发科研文档审阅工具，从 PDF 中提取图片并保留所在页码，方便审阅人回到原文核对疑似重复的区域。"]
-    detail: ["I helped reviewers trace similar regions back to the original figures and compare them side by side.", "我参与设计对照视图，方便审阅人定位原图并逐一核对相似区域。"]
   - id: documents
     category: engineering
     slug: documents

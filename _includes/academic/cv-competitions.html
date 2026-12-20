@@ -6,7 +6,7 @@
       <p>{% if event.medal %}<strong>{{ event.medal[include.lang_index] }}</strong> | {% endif %}
         <strong>{% if include.lang_index == 1 %}排名{% else %}Ranked{% endif %} {{ event.rank }}</strong>
         {% if event.top %} | {% if include.lang_index == 1 %}前{% else %}Top{% endif %} {{ event.top }}%{% endif %}
-        | Kaggle | {{ event.date }}</p>
+        | Kaggle | <time datetime="{{ event.date | replace: '.', '-' }}" title="{{ event.date }}">{{ event.date | slice: 0, 4 }}</time></p>
     </div>
   </div>
 {% endfor %}

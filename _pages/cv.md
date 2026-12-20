@@ -30,34 +30,40 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
 
 <div class="education">
   <div class="education-entry">
-    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>PhD Student in Biology, specializing in Neurobiology</h3>
-    <p><em>School of Basic Medical Sciences, Hangzhou Normal University</em><br>
-Sep 2026 – present</p>
-    <ul><li>Zhejiang–Belgium Joint Laboratory for Disorders of Consciousness. Supervisors: Prof. Haibo Di and Prof. Steven Laureys.</li></ul>
+    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>PhD student in Biology</h3>
+    <p><em>{{ site.data.profile.education[0].place[0] }}</em><br>
+    Hangzhou, China | Sep 2026 – present</p>
+    <ul>
+      <li><strong>Research focus:</strong> Neurobiology, with a focus on disorders of consciousness, computational neuroscience and brain–computer interfaces.</li>
+      <li><strong>Laboratory:</strong> Zhejiang–Belgium Joint Laboratory for Disorders of Consciousness</li>
+      <li><strong>Supervisors:</strong> Prof. Haibo Di and Prof. Steven Laureys</li>
+    </ul>
   </div>
+
   <div class="education-entry">
     <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>MSc in Artificial Intelligence and Adaptive Systems (Distinction)</h3>
-    <p><em>Sussex Artificial Intelligence Institute, Zhejiang Gongshang University</em><br>
-    Hangzhou, China | Sep 2024 - Jan 2026</p>
+    <p><em>{{ site.data.profile.education[1].place[0] }}</em><br>
+    Hangzhou, China | Sep 2024 – Jan 2026</p>
     <ul>
-      <li><strong>Core Courses:</strong> Intelligence in Animals and Machines, Intelligent Systems Techniques, Image Processing, Natural Language Processing, Machine Learning</li>
-      <li><strong>Supervisors:</strong> Assistant Professor Temitayo Olugbade (University of Sussex), Assistant Professor Peter Wijeratne (University of Sussex), and Professor Xie Mande (Zhejiang Gongshang University)</li>
-      <li><strong>Research Direction:</strong> Integrating physics models into a VAE framework to enhance latent-space interpretability.</li>
-      <li><strong>Overall Average:</strong> 79</li>
-      <li><strong>Thesis Title:</strong> Disentangling physics, anatomical, time, and identity information in latent variables of medical images (interpretable representation learning for Alzheimer's disease-related medical imaging)</li>
+      <li><strong>Research focus:</strong> I incorporated a physical model into a variational autoencoder (VAE) to study how its latent variables represent anatomy, identity and changes over time.</li>
+      <li><strong>Supervisors:</strong> Assistant Professors Temitayo Olugbade and Peter Wijeratne (University of Sussex), and Prof. Mande Xie (Zhejiang Gongshang University)</li>
+      <li><strong>Thesis:</strong> <em>Disentangling physics, anatomical, time, and identity information in latent variables of medical images</em> (interpretable representation learning in Alzheimer’s disease imaging)</li>
+      <li><strong>Overall mark:</strong> 79</li>
+      <li><strong>Core courses:</strong> Intelligence in Animals and Machines, Intelligent Systems Techniques, Image Processing, Natural Language Processing, Machine Learning</li>
+      <li><strong>Campus activities:</strong> Class committee member</li>
     </ul>
   </div>
 
   <div class="education-entry">
     <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Bachelor of Engineering in Computer Science and Technology</h3>
-    <p><em>Wenzhou Business College</em><br>
+    <p><em>{{ site.data.profile.education[2].place[0] }}</em><br>
     Wenzhou, China | Sep 2019 – Jun 2023</p>
     <ul>
+      <li><strong>Thesis advisor:</strong> Prof. Fangjun Kuang</li>
+      <li><strong>Thesis:</strong> <em>Smoking behavior detection based on deep learning and skeletal framework</em></li>
       <li><strong>GPA:</strong> 3.41/5.0 (84.7/100)</li>
-      <li><strong>Thesis:</strong> "Smoking behavior detection based on deep learning and skeletal framework"</li>
-      <li><strong>Relevant Coursework:</strong> Data Structures and Algorithms, Python Programming, Data Analysis, Machine Learning</li>
-      <li><strong>Thesis Advisor:</strong> Prof. Fangjun Kuang</li>
-      <li><strong>Leadership:</strong> Student union staff and club president during undergraduate study; class committee member during graduate study</li>
+      <li><strong>Relevant coursework:</strong> Data Structures and Algorithms, Python Programming, Data Analysis, Machine Learning</li>
+      <li><strong>Campus activities:</strong> Student union staff member and university club president</li>
     </ul>
   </div>
 </div>
@@ -206,9 +212,13 @@ Sep 2026 – present</p>
 
 ## Academic Achievements & Awards
 
-Reviewer, 2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC). [Academic service and awards](/service/)
-
 <div class="achievements">
+  <div class="achievement-item">
+    <div class="achievement-content">
+      <h4><i class="fas fa-user-check" aria-hidden="true" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i><a href="/service/#service">{{ site.data.profile.service[0].note[0] }} (SMC)</a></h4>
+      <p><strong>Peer reviewer</strong> | {{ site.data.profile.service[0].dates[0] }}</p>
+    </div>
+  </div>
 
   {% include academic/cv-competitions.html lang_index=0 %}
 
@@ -239,13 +249,13 @@ Reviewer, 2025 IEEE International Conference on Systems, Man, and Cybernetics (S
 ## Projects
 
 <div class="projects">
+  {% assign project = site.data.profile.projects | where: "id", "documents" | first %}
   <div class="project-entry">
-    <h3><i class="fas fa-user-astronaut" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Reviewing figures in scientific documents</h3>
-    <div class="project-details"><p>I worked on tools for finding potentially duplicated image regions in research documents and tracing them back to their source pages.</p><p>I worked on image extraction, similarity search, and visual overlays that let reviewers inspect candidate matches side by side.</p></div>
-  </div>
-  <div class="project-entry">
-    <h3><i class="fas fa-user-astronaut" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Document review and multi-agent workflows</h3>
-    <div class="project-details"><p>During my internship, I helped build a workflow for previewing documents, recognizing text and reviewing extracted passages.</p><p>I worked on linking extracted passages to the original document and on tools that let a reviewer pause a task and resume it later.</p></div>
+    <h3><i class="fas fa-{{ site.data.project_icons["documents"] }}" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Document review and multi-agent workflows</h3>
+    <div class="project-details">
+      <p>During my internship, I helped build document previews and OCR tools. Reviewers could trace extracted passages back to the original page and resume a review after a pause.</p>
+      <p><strong>Date:</strong> {{ project.dates[0] }}</p>
+    </div>
   </div>
   <div class="project-entry">
     <h3><i class="fas fa-microscope" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Multimodal 3D Medical Image Segmentation</h3>
