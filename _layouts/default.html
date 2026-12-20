@@ -20,8 +20,7 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body class="{{ page.section | default: 'archive-page' }}">
-    <a class="skip" href="#main">{% if zh %}跳到正文{% else %}Skip to content{% endif %}</a>
+  <body>
 
     {% include browser-upgrade.html %}
     {% if zh %}{% include masthead-cn.html %}{% else %}{% include masthead.html %}{% endif %}

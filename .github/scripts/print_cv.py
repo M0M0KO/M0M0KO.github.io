@@ -1,6 +1,6 @@
-"""Render both public CVs from a production Jekyll build with Chromium.
+"""Render both public CVs from an offline JEKYLL_ENV=print build with Chromium.
 
-Run from the repository root after building. Supply an empty task directory
+Build with JEKYLL_ENV=print bundle exec jekyll build before running from the repository root. Supply an empty task directory
 outside the checkout, inspect the PDFs, then copy just the two PDFs to files/.
 """
 import argparse
@@ -13,8 +13,7 @@ def render(browser, scratch):
     scratch.mkdir(parents=True, exist_ok=True)
     for prefix, stem in [('', 'CV'), ('cn/', 'CV-cn')]:
         html = (site / prefix / 'cv/index.html').read_text(encoding='utf-8')
-        link = '<link rel="stylesheet" href="/assets/css/academic.css">'
-        if link not in html or 'class="reference"' not in html:
+        if 'class="reference"' not in html:
             raise ValueError(f'Unexpected CV layout: {stem}')
         start = html.index('<div class="cv-head">')
         end = html.index('</section>', html.index('<section class="second">', start)) + len('</section>')

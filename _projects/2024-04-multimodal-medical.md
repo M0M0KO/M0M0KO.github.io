@@ -5,6 +5,7 @@ collection: projects
 category: medical
 title: "Learning from scans taken over time"
 lang: en
+excerpt: "My MSc research asked how to separate changes over time from anatomical differences between people in medical images."
 project_key: medical-images
 permalink: /projects/multimodal-medical/
 translation: /projects/multimodal-medical-cn/
