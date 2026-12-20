@@ -1,0 +1,5 @@
+{% assign zh = false %}{% assign i = 0 %}{% assign base = '/' %}{% assign other = '/cn/' %}
+{% if page.lang == 'zh-CN' %}{% assign zh = true %}{% assign i = 1 %}{% assign base = '/cn/' %}{% assign other = '/' %}{% endif %}
+{% assign profile = site.data.profile %}
+{% assign papers = site.publications | where: 'kind', 'authored' | sort: 'order' %}
+{% assign support = site.publications | where: 'kind', 'support' %}

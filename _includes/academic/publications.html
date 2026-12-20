@@ -1,0 +1,11 @@
+<p class="links"><a href="{{ site.author.orcid }}">ORCID ↗</a><a href="{{ site.author.googlescholar }}">Google Scholar ↗</a><a href="mailto:{{ site.author.email }}">{% if zh %}联系我{% else %}Contact me{% endif %}</a></p>
+{% include academic/filters.html groups=site.publication_category %}
+<div id="all-publications">
+<section id="category-journals" class="publication-category">
+<h2 class="label">{% if zh %}署名期刊论文{% else %}Peer-reviewed articles{% endif %}</h2>
+{% for paper in papers %}{% include academic/paper.html %}{% endfor %}
+</section>
+<section id="category-support" class="publication-category">
+<h2 class="label">{% if zh %}科研技术支持 · 未署名{% else %}Technical contributions · Non-author role{% endif %}</h2>
+{% for paper in support %}{% include academic/paper.html %}{% endfor %}
+</section></div>

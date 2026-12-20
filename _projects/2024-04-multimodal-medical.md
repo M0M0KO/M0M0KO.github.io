@@ -1,35 +1,15 @@
 ---
-title: "test"
-excerpt: "test"
-header:
-  teaser: 
+layout: single
+section: project
 collection: projects
 category: medical
-date: 2024-04-01
+title: "Learning from scans taken over time"
+lang: en
+project_key: medical-images
 permalink: /projects/multimodal-medical/
-repository: "https://github.com/M0M0KO/test"
+translation: /projects/multimodal-medical-cn/
 ---
 
-## Project Overview
-
-test
-
-### Project Objectives:
-
-test
-
-## Data Analysis Process
-
-test
-
-### 1. test
-test
-
-### 2. test
-test
-
-### 3. test
-test
-
-### 4. test
-test
+{% include academic/context.html %}
+{% assign item = profile.projects | where: "id", page.project_key | first %}
+{% include academic/project.html %}

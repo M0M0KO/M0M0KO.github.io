@@ -10,20 +10,20 @@
       tab.addEventListener('click', function() {
         // 获取当前details元素
         const details = this.closest('details');
-        
+
         // 移除所有tab的active类
         details.querySelectorAll('.tab').forEach(function(t) {
           t.classList.remove('active');
         });
-        
+
         // 添加当前tab的active类
         this.classList.add('active');
-        
+
         // 隐藏所有内容
         details.querySelectorAll('.tab-content').forEach(function(content) {
           content.style.display = 'none';
         });
-        
+
         // 显示当前tab对应的内容
         const tabId = this.getAttribute('data-tab');
         details.querySelector(`#${tabId}-content`).style.display = 'block';
@@ -34,18 +34,21 @@
   // 初始化出版物筛选功能
   function initPublicationFilters() {
     const filterButtons = document.querySelectorAll('.filter-btn');
-    const categories = document.querySelectorAll('.publication-category');
-    
+    const categories = document.querySelectorAll('.publication-category, .project-category');
+
     if (filterButtons.length > 0) {
       filterButtons.forEach(button => {
         button.addEventListener('click', function() {
           // 移除所有按钮的active类
-          filterButtons.forEach(btn => btn.classList.remove('active'));
+          filterButtons.forEach(btn => {
+            btn.classList.remove('active');
+            btn.setAttribute('aria-pressed', String(btn === this));
+          });
           // 添加当前按钮的active类
           this.classList.add('active');
-          
+
           const filterId = this.id;
-          
+
           if (filterId === 'filter-all') {
             // 显示所有分类
             categories.forEach(category => {
@@ -56,7 +59,7 @@
             categories.forEach(category => {
               category.style.display = 'none';
             });
-            
+
             // 只显示选定的分类
             const categoryId = filterId.replace('filter-', 'category-');
             const categoryElement = document.getElementById(categoryId);
@@ -73,8 +76,26 @@
   function initAllFeatures() {
     initCitationTabs();
     initPublicationFilters();
-    
-    // 在这里可以添加更多需要初始化的功能
+
+    const menu = document.querySelector('#site-nav button');
+    new MutationObserver(() => {
+      menu.setAttribute('aria-expanded', String(menu.classList.contains('close')));
+    }).observe(menu, {attributes: true, attributeFilter: ['class']});
+    const theme = document.querySelector('#theme-toggle a');
+    theme.addEventListener('click', event => event.preventDefault());
+    theme.addEventListener('keydown', event => {
+      if (event.key === ' ') {
+        event.preventDefault();
+        theme.click();
+      }
+    });
+    window.addEventListener('hashchange', () => {
+      const item = document.getElementById(location.hash.slice(1));
+      if (item && !item.getClientRects().length && item.closest('.project-category, .publication-category')) {
+        document.getElementById('filter-all').click();
+        item.scrollIntoView();
+      }
+    });
   }
 
   // 如果DOM正在加载中，等待DOMContentLoaded事件
@@ -84,9 +105,9 @@
     // 如果DOM已经加载完毕，直接执行
     initAllFeatures();
   }
-  
+
   // 如果页面使用了Turbolinks或其他动态加载机制，这里可以添加相应事件监听
   if (typeof window.Turbolinks !== 'undefined') {
     document.addEventListener('turbolinks:load', initAllFeatures);
   }
-})(); 
+})();

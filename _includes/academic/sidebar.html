@@ -1,20 +1,2 @@
-<aside class="profile" aria-label="{% if zh %}个人资料{% else %}Profile{% endif %}">
-  <img src="/images/{{ site.author.avatar }}" alt="{% if zh %}严佳涛{% else %}Jiatao Yan{% endif %}" width="204" height="204" fetchpriority="high">
-  <div class="identity">
-    <strong>{% if zh %}严佳涛{% else %}Jiatao Yan{% endif %}</strong>
-    <span>{{ site.author.pronouns }}</span>
-    <p>{% if zh %}神经生物学博士研究生，研究意识障碍、计算神经科学与脑机接口。{% else %}PhD student in Neurobiology studying disorders of consciousness, computational neuroscience and brain–computer interfaces.{% endif %}</p>
-  </div>
-  <ul class="affiliation">
-    <li><i aria-hidden="true">&#xf3c5;</i>{% if zh %}中国杭州{% else %}{{ site.author.location }}{% endif %}</li>
-    <li><i aria-hidden="true">&#xf19c;</i>{% if zh %}杭州师范大学{% else %}{{ site.author.employer }}{% endif %}</li>
-  </ul>
-  <ul class="networks">
-    <li><a href="mailto:{{ site.author.email }}"><i aria-hidden="true">&#xf0e0;</i>{% if zh %}邮箱{% else %}Email{% endif %}</a></li>
-    <li><a href="{{ site.author.googlescholar }}"><i class="scholar" aria-hidden="true">&#xe9d4;</i>Google Scholar</a></li>
-    <li><a href="{{ site.author.orcid }}"><i class="network orcid" aria-hidden="true">&#xf8d2;</i>ORCID</a></li>
-    <li><a href="{{ site.author.researchgate }}"><i class="network" aria-hidden="true">&#xf4f8;</i>ResearchGate</a></li>
-    <li><a href="https://github.com/{{ site.author.github }}"><i class="network" aria-hidden="true">&#xf09b;</i>GitHub</a></li>
-    <li><a href="https://www.kaggle.com/{{ site.author.kaggle }}"><i class="network kaggle" aria-hidden="true">&#xf5fa;</i>Kaggle</a></li>
-  </ul>
-</aside>
+{% comment %}Compatibility for previous home page includes.{% endcomment %}
+{% include sidebar.html %}

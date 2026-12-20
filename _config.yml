@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Jiatao Yan · 严佳涛"
+title                    : "Jiatao Yan / Personal Website"
 title_separator          : "-"
 name                     : &name "Jiatao Yan"
 description              : &description "PhD Student in Neurobiology"
@@ -25,7 +25,7 @@ author:
   avatar           : "profile.png"
   name             : "Jiatao Yan"
   pronouns         : "he/him"  
-  bio              : "PhD student in Neurobiology at Hangzhou Normal University, advised by Prof. Haibo Di and Prof. Steven Laureys"
+  bio              : "PhD student in Neurobiology studying disorders of consciousness, computational neuroscience and brain–computer interfaces."
   location         : "Hangzhou, China"
   employer         : "Hangzhou Normal University"
   uri              : # URL
@@ -74,6 +74,33 @@ author:
   xing             : # Username
   youtube          : # Username
   zhihu            : # Username
+
+# Publication Category - The following the list of publication categories and their headings
+publication_category:
+  journals:
+    zh: '署名论文'
+    title: 'Journal Articles'
+  support:
+    zh: '技术支持'
+    title: 'Technical contributions'
+
+# Project Category - The list of project categories and their headings
+project_category:
+  medical:
+    zh: '医学人工智能'
+    title: 'Medical AI Projects'
+  vision:
+    zh: '计算机视觉'
+    title: 'Computer Vision Projects'
+  data:
+    zh: '数据分析'
+    title: 'Data Analysis Projects'
+  engineering:
+    zh: '软件工程'
+    title: 'Software engineering'
+  embodied:
+    zh: '具身智能'
+    title: 'Embodied AI Learning Projects'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -172,16 +199,20 @@ exclude:
   - talkmap.ipynb
   - markdown_generator
   - scripts
-  - _posts
+  - _posts/2012-08-14-blog-post-1.md
+  - _posts/2013-08-14-blog-post-2.md
+  - _posts/2014-08-14-blog-post-3.md
+  - _posts/2015-08-14-blog-post-4.md
+  - _posts/2199-01-01-future-post.md
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/vendor
   - _portfolio
   - _teaching
   - _talks
-  - _projects
   - _publications/2023-YOLOv11-LCDFS.md
   - CONTRIBUTING.md
   - docker-compose.yaml
-  - assets/css/main.scss
-  - assets/js
   - README.md
   - _pages/archive-layout-with-content.md
   - _pages/category-archive.html
@@ -191,13 +222,10 @@ exclude:
   - _pages/non-menu-page.md
   - _pages/page-archive.html
   - _pages/portfolio.html
-  - _pages/sitemap.md
   - _pages/tag-archive.html
   - _pages/talkmap.html
   - _pages/talks.html
   - _pages/teaching.html
-  - _pages/year-archive-cn.html
-  - _pages/year-archive.html
   - log
   - node_modules
   - package.json*
@@ -234,9 +262,88 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
+  teaching:
+    output: true
+    permalink: /:collection/:path/
   publications:
     output: true
     permalink: /:collection/:path/
+  projects:
+    output: true
+    permalink: /:collection/:path/
+  portfolio:
+    output: true
+    permalink: /:collection/:path/
+  talks:
+    output: true
+    permalink: /:collection/:path/
+
+
+# These settings control how pages and collections are included in the site
+defaults:
+  # _posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: true
+      share: true
+      related: true
+  # _pages
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: false
+  # _teaching
+  - scope:
+      path: ""
+      type: teaching
+    values:
+      layout: single
+      author_profile: false
+      share: true
+      comments: true
+  # _publications
+  - scope:
+      path: ""
+      type: publications
+    values:
+      layout: single
+      author_profile: false
+      share: true
+      comments: true
+  # _projects
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: single
+      author_profile: false
+      share: true
+      comments: true
+  # _portfolio
+  - scope:
+      path: ""
+      type: portfolio
+    values:
+      layout: single
+      author_profile: false
+      share: true
+      comment: true
+  # _talks
+  - scope:
+      path: ""
+      type: talks
+    values:
+      layout: talk
+      author_profile: false
+      share: true
+
 
 # Sass/SCSS
 sass:
