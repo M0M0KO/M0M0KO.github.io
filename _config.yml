@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Jiatao Yan / Personal Website"
 title_separator          : "-"
 name                     : &name "Jiatao Yan"
-description              : &description "PhD Student in Neurobiology"
+description              : &description "PhD Student in Biology (Neurobiology)"
 url                      : "https://momokoyjt.top"
 baseurl                  : ""
 repository               : "M0M0KO/M0M0KO.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "profile.png"
   name             : "Jiatao Yan"
   pronouns         : "he/him"
-  bio              : "PhD student in Neurobiology studying disorders of consciousness, computational neuroscience and brain–computer interfaces."
+  bio              : "PhD student in Biology specializing in neurobiology. I study disorders of consciousness and brain–computer interfaces."
   location         : "Hangzhou, China"
   employer         : "Hangzhou Normal University"
   uri              : # URL
@@ -192,6 +192,14 @@ exclude:
   - gulpfile.js
   - LICENSE
   - local
+  - images/publications/yolov11_teaser.jpg
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
   - memory-bank
   - addNewInfoMd
   - talkmap

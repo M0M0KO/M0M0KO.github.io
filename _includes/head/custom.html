@@ -14,6 +14,9 @@
 
 
 
+{% if page.section == 'research' or page.section == 'service' or page.section == 'software' or page.url == '/projects/' or page.url == '/cn/projects/' %}
+<link rel="stylesheet" href="{{ '/assets/css/academic-sections.css' | relative_url }}">
+{% endif %}
 {% if page.mathjax %}<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>{% endif %}
 {% if page.lang and page.section != 'article' and page.section != 'missing' and page.section != 'terms' %}
 <link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}">

@@ -1,0 +1,96 @@
+/* Shared accents from the home page */
+:root { --accent: #4285f4; --soft: rgba(66,133,244,.09); --bronze: #995926; }
+html[data-theme="dark"] { --accent: #81b3ff; --soft: rgba(100,163,255,.13); --bronze: #efb781; }
+.topic-grid, .repo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,20rem),1fr));
+  gap: 1em;
+  margin: 1.25em 0;
+}
+.topic, .repo {
+  display: flex;
+  flex-direction: column;
+  padding: 1.15em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.09);
+  overflow-wrap: anywhere;
+}
+.topic:first-child {
+  grid-column: 1/-1;
+  background: var(--soft);
+  border-left: 4px solid var(--accent);
+}
+.topic-grid .topic h2, .repo-grid .repo h3 {
+  display: flex;
+  align-items: center;
+  gap: .6em;
+  margin: 0 0 .7em;
+  padding: 0;
+  font-size: 1.14em;
+  line-height: 1.25;
+  border: 0;
+  scroll-margin-top: 6rem;
+}
+.topic h2 i, .repo h3 i, .project-symbol {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2em;
+  height: 2em;
+  border-radius: 8px;
+  background: var(--soft);
+  color: var(--accent);
+}
+.topic p, .repo p { margin: 0 0 .65em; line-height: 1.55; }
+.topic .question { margin-bottom: .35em; }
+.topic p:last-child { margin-bottom: 0; }
+.topic p.related, .repo a {
+  margin-top: auto;
+  border-top: 1px solid var(--global-border-color);
+  padding-top: .75em;
+  font-size: .86em;
+}
+.repo > div { display: flex; flex-direction: column; flex: 1; }
+.topic .related i, .service-list h2 i,
+.label i, .registrations i, .patent i { color: var(--accent); margin-right: .28em; }
+.project-symbol { font-size: 1.8em; margin: .2em auto; }
+.service-list .entry, .registrations .record {
+  display: grid;
+  grid-template-columns: 5em 1fr;
+  align-items: start;
+  gap: .75em;
+  border-bottom: 1px solid var(--global-border-color);
+  padding: .9em 0;
+  margin: 0;
+}
+.service-list .entry h3 { margin: 0; font-size: 1.02em; }
+.service-list .entry p { margin: .3em 0 0; font-size: .91em; }
+.service-list .meta {
+  font-size: .9em;
+  text-align: center;
+  padding: .25em;
+  border-radius: 5px;
+  background: var(--soft);
+  font-variant-numeric: tabular-nums;
+  font-weight: bold;
+}
+.service-list .rankings strong { color: var(--bronze); white-space: nowrap; }
+.rankings td:last-child { font-variant-numeric: tabular-nums; }
+.registrations .record { grid-template-columns: 1fr auto; padding: .55em 0; }
+.registrations .meta, .patent .meta { font-size: .9em; font-variant-numeric: tabular-nums; }
+.patent .meta { background: var(--soft); padding: .45em .7em; border-radius: 5px; width: fit-content; }
+@media (max-width: 40em) {
+  .registrations .record { grid-template-columns: 1fr; gap: .2em; }
+  .service-list .entry { grid-template-columns: 3.45em 1fr; }
+  .topic, .repo { padding: .95em; }
+  .publication-image:has(.project-symbol) { flex-basis: 3em !important; }
+  .project-symbol { font-size: 1.4em; }
+}
+#main :is(.topic-grid, .repo, .service-list, .archive__item:has(.project-symbol)) a {
+  color: #1766a4;
+  text-underline-offset: .15em;
+}
+html[data-theme="dark"] #main :is(.topic-grid, .repo, .service-list, .archive__item:has(.project-symbol)) a {
+  color: #a7d7ff;
+}

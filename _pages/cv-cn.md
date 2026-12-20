@@ -1,5 +1,6 @@
 ---
 layout: archive
+section: cv
 title: "个人简历"
 permalink: /cn/cv/
 author_profile: true
@@ -15,7 +16,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 
 <div style="text-align: center; margin-bottom: 1.5em;">
   <p style="font-size: 1.1em; color: var(--global-text-color); font-style: italic; max-width: 800px; margin: 0 auto;">
-杭州师范大学基础医学院 | 神经生物学博士研究生
+杭州师范大学基础医学院 | 生物学博士研究生（神经生物学方向）
   </p>
 
   <div class="download-button">
@@ -29,7 +30,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 
 <div class="education">
   <div class="education-entry">
-    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>神经生物学博士研究生</h3>
+    <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>生物学博士研究生（研究方向：神经生物学）</h3>
     <p><em>杭州师范大学基础医学院</em><br>
 2026.09 至今</p>
     <ul><li>浙江－比利时意识障碍联合实验室。导师为狄海波教授和 Steven Laureys 教授。</li></ul>
@@ -50,7 +51,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   <div class="education-entry">
     <h3><i class="fas fa-graduation-cap" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>计算机科学与技术学士</h3>
     <p><em>温州商学院</em><br>
-    中国温州 | 2019-2023</p>
+    中国温州 | 2019年9月 - 2023年6月</p>
     <ul>
       <li><strong>GPA：</strong> 3.41/5.0 (84.7/100)</li>
       <li><strong>毕业论文：</strong> "基于深度学习和骨架框架的吸烟行为检测"</li>
@@ -72,11 +73,11 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <ul><li>参与非侵入式脑机接口原型的流程设计、代码开发与技术文档整理。</li><li>我参与设计操作界面，记录刺激事件和时间标记，并在任务结束后展示解码结果。</li></ul>
   </div>
   <div class="experience-entry">
-    <h3><i class="fas fa-flask" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>实习学生</h3>
+    <h3><i class="fas fa-flask" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>科研实习与合作</h3>
     <p><em>温州医科大学附属第一医院 - 肝胆胰外科实验室</em><br>
-    中国温州 | 2022年9月 - 2023年1月</p>
+    中国温州 | 正式实习：2022 年 9 月至 2023 年 1 月</p>
     <ul>
-      <li>协助开发临床应用的医学图像预处理软件，获得软件著作权登记（2022SR0252378）</li>
+      <li>我在正式实习前就开始与实验室合作，参与医学图像预处理软件开发和临床研究中的机器学习分析。医院于 2022 年 2 月登记了该软件（2022SR0252378）。实习结束后，我继续参与合作论文的相关工作。</li>
       <li>参与基于舌象分析的白血病诊断深度学习模型开发</li>
       <li>协助创建肝细胞癌研究中的外泌体特征分析机器学习算法</li>
       <li><strong>技术：</strong> PyTorch, TensorFlow, OpenCV</li>
@@ -88,7 +89,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <p><em>温州商学院</em><br>
     2022年6月 - 2023年6月</p>
     <ul>
-      <li>作为团队负责人与其他4名同学合作，探索使用注意力机制增强YOLO模型</li>
+      <li>我负责“烟视感”人工智能吸烟识别项目，与另外 4 名同学合作，探索使用注意力机制增强YOLO模型</li>
       <li>尝试实现并测试自注意力模块修改方案，探索提高检测准确性的方法</li>
       <li>在团队合作下获得了3项软件著作权和递交1项发明专利申请</li>
       <li><strong>技术：</strong> PyTorch, YOLO, 计算机视觉, OpenCV</li>
@@ -129,7 +130,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <p><strong>期刊：</strong> <em>Frontiers in Cell and Developmental Biology</em> (2022), 10, 1020415</p>
     <p><strong>作者：</strong> Kai Zhu, Qiqi Tao, <strong>Jiatao Yan</strong>, Zhichao Lang, Xinmiao Li, Yifei Li, Congcong Fan, Zhengping Yu</p>
     <p><strong>DOI：</strong> <a href="https://doi.org/10.3389/fcell.2022.1020415" target="_blank">10.3389/fcell.2022.1020415</a></p>
-    <p class="contribution"><strong>共同第一作者（位次第三）</strong>：负责机器学习分析流程的设计与实现。应用并比较了多种算法（随机森林、SVM‑RFE、LASSO），从高维外泌体蛋白质组数据中筛选并验证出具有高预测价值的关键生物标志物。</p>
+    <p class="contribution"><strong>共同第一作者（位次第三）</strong>：我设计并实现了机器学习分析流程，用随机森林和 LASSO 从外泌体相关基因中筛选与肝细胞癌预后有关的特征。</p>
   </div>
 
   <div class="paper">
@@ -137,11 +138,11 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <p><strong>期刊：</strong> <em>Molecular Therapy – Nucleic Acids</em> (2025), 36(1), 102413</p>
     <p><strong>作者：</strong> Di He, Zhan Yang, Tian Zhang, Yaxian Luo, Lianjie Peng, <strong>Jiatao Yan</strong>, Tao Qiu, Jingyu Zhang, Luying Qin, Zhichao Liu, Mouyuan Sun</p>
     <p><strong>DOI：</strong> <a href="https://doi.org/10.1016/j.omtn.2024.102413" target="_blank">10.1016/j.omtn.2024.102413</a></p>
-    <p class="contribution">我使用 LASSO 等方法筛选与头颈部鳞状细胞癌预后相关的基因，参与构建 CD8+ T 细胞异质性评分。 这一步把多组学数据中的候选基因缩小到一组与预后相关的特征，用于计算评分。</p>
+    <p class="contribution">我使用 LASSO 等方法筛选与头颈部鳞状细胞癌预后相关的基因，参与构建 CD8+ T 细胞异质性评分。 </p>
   </div>
 
   <div class="paper">
-    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis</h3>
+    <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis</h3>
     <p><strong>期刊：</strong> <em>ACS Omega</em> (2025), 10(24), 25633–25647</p>
     <p><strong>作者：</strong> Mouyuan Sun, Zhan Yang, Yaxian Luo, Luying Qin, Lianjie Peng, Chaoran Pan, <strong>Jiatao Yan</strong>, Tao Qiu, Yan Zhang</p>
     <p><strong>DOI：</strong> <a href="https://doi.org/10.1021/acsomega.5c01337" target="_blank">10.1021/acsomega.5c01337</a></p>
@@ -173,7 +174,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 <div class="patents">
   <div class="patent-item">
     <h3><i class="fas fa-file-contract" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>专利申请</h3>
-    <p><strong>名称：</strong> 吸烟行为识别摄像头及判定方法</p>
+    <p><strong>名称：</strong> 一种吸烟行为识别摄像头及其吸烟行为判定方法</p>
     <p><strong>申请号：</strong> 202310277784.1</p>
     <p><strong>状态：</strong> 申请已撤回</p>
     <p><strong>发明人：</strong> 严佳涛, 张思扬, 匡芳君, 王培臣, 郑朱子恺, 蒋昊, 杨政潭, 包瀚文, 夏春秋</p>
@@ -182,23 +183,14 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 
   <div class="software-copyrights">
     <h3><i class="fas fa-file-code" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>软件著作权</h3>
+    <p>我参与开发了以下四项软件。医学图像计算软件由温州医科大学附属第一医院登记，另外三项由我与温州商学院等共同持有著作权。</p>
     <ul>
+      {% for row in site.data.profile.copyrights %}
       <li>
-        <strong>医学图像计算软件</strong> (2022SR0252378)<br>
-        <em>授权时间: 2022年4月</em><br>
+        <strong>{{ row[4] }}</strong> ({{ row[0] }})<br>
+        <em>登记日期：{{ row[3] }}</em><br>
       </li>
-      <li>
-        <strong>人体骨架识别软件</strong> (2022SR1258998)<br>
-        <em>授权时间: 2022年10月</em><br>
-      </li>
-      <li>
-        <strong>香烟识别软件</strong> (2022SR1277520)<br>
-        <em>授权时间: 2022年10月</em><br>
-      </li>
-      <li>
-        <strong>吸烟行为检测软件</strong> (2022SR1277521)<br>
-        <em>授权时间: 2022年10月</em><br>
-      </li>
+      {% endfor %}
     </ul>
   </div>
 </div>
@@ -326,7 +318,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
         <li>实现多种注意力机制(GAM、CBAM、ECA、CoordAtt、TripletAttention)增强YOLOv8架构的特征提取能力</li>
         <li>集成上采样技术(CARAFE、DySample)和动态卷积，提高小目标检测精度和特征图分辨率</li>
         <li>设计基于三元组损失、Inner-CIoU和Focus Loss的自定义损失函数，优化医学图像中的目标检测性能</li>
-        <li>建立实验框架，通过模型变体的比较，验证不同技术组合在临床场景中的有效性</li>
+        <li>建立实验框架，比较不同模型变体在糖尿病足溃疡图像数据集上的检测表现</li>
       </ul>
       <p><strong>使用的技术：</strong> PyTorch, YOLOv8, 注意力机制, 动态卷积, 自定义损失函数, 上采样技术, 医学图像处理</p>
       <p><strong>时间：</strong> 2024年8月</p>
@@ -396,10 +388,10 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   <div class="project-entry">
     <h3><i class="fas fa-heartbeat" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>心脏病预测系统</h3>
     <div class="project-details">
-      <p>基于患者数据和健康指标预测心脏病的可能性<a href="https://github.com/M0M0KO/heart-disease-prediction" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
+      <p>使用美国 CDC 的 BRFSS 健康调查数据，分析健康指标与自报心脏病史之间的关系。<a href="https://github.com/M0M0KO/heart-disease-prediction" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
       <ul>
         <li>对包含各种健康指标和人口统计信息的数据集进行探索性分析</li>
-        <li>通过特征选择和工程方法，识别心脏病的关键预测因素</li>
+        <li>通过特征选择和工程方法，筛选与自报心脏病史相关的特征</li>
         <li>实现和比较多种分类算法，包括K-近邻、支持向量机、随机森林和朴素贝叶斯</li>
         <li>使用交叉验证技术优化模型参数提高预测性能</li>
         <li>创建可视化来理解健康因素之间的关系</li>
@@ -414,7 +406,7 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 
 ## 研究兴趣
 
-我主要研究意识障碍、计算神经科学和脑机接口。[研究问题与项目经历](/cn/projects/#area-1)
+我主要研究意识障碍、计算神经科学和脑机接口。[研究方向](/cn/research/) · [项目经历](/cn/projects/)
 
 <div class="research-interests">
   <div class="interest-area">
