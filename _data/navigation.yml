@@ -8,16 +8,21 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
-  - title: "About"
-    url: /
-  - title: "Research"
-    url: /projects/
   - title: "Publications"
     url: /publications/
-  - title: "Software"
-    url: /software/
-  - title: "Service & awards"
-    url: /service/
+
+  - title: "Projects"
+    url: /projects/
+
+  # - title: "Talks"
+  #   url: /talks/
+
+  # - title: "Teaching"
+  #   url: /teaching/
+
+  # - title: "Portfolio"
+  #   url: /portfolio/
+
   - title: "Blog Posts"
     url: /year-archive/
 
@@ -37,16 +42,12 @@ main:
 
 # Chinese navigation
 zh-main:
-  - title: "关于我"
-    url: /cn/
-  - title: "研究方向"
-    url: /cn/projects/
-  - title: "论文"
+  - title: "发表作品"
     url: /cn/publications/
-  - title: "科研软件"
-    url: /cn/software/
-  - title: "服务与荣誉"
-    url: /cn/service/
+
+  - title: "项目经历"
+    url: /cn/projects/
+
   - title: "博客文章"
     url: /cn/year-archive/
 
