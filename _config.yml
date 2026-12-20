@@ -81,8 +81,8 @@ publication_category:
     zh: '署名论文'
     title: 'Journal Articles'
   support:
-    zh: '技术支持'
-    title: 'Technical contributions'
+    zh: '技术支持（未署名）'
+    title: 'Technical contributions (non-author role)'
 
 # Project Category - The list of project categories and their headings
 project_category:

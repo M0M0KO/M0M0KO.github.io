@@ -94,3 +94,9 @@ html[data-theme="dark"] { --accent: #81b3ff; --soft: rgba(100,163,255,.13); --br
 html[data-theme="dark"] #main :is(.topic-grid, .repo, .service-list, .archive__item:has(.project-symbol)) a {
   color: #a7d7ff;
 }
+
+/* Give the featured demo room for both links. */
+.repo:has(a + a) { grid-column: 1 / -1; }
+.repo:has(a + a) > div { flex-direction: row; flex-wrap: wrap; column-gap: 1em; }
+.repo:has(a + a) p { flex-basis: 100%; }
+.patent > div > p:first-child { font-weight: bold; }

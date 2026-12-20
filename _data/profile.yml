@@ -10,7 +10,7 @@ education:
     note: ["I studied how to separate anatomy, time and individual differences in learned representations of medical images. Overall mark: 79.", "研究如何从医学影像的模型表征中区分解剖结构、时间变化和个体差异。综合均分 79。"]
     detail: ["My dissertation, “Disentangling physics, anatomical, time, and identity information in latent variables of medical images”, explored how to interpret a variational autoencoder. My supervisors were Temitayo Olugbade, Peter Wijeratne and Mande Xie. Coursework covered machine learning, image processing, natural language processing, intelligence in animals and machines, and intelligent systems techniques.", "硕士论文研究如何解释医学影像变分自编码器中的潜变量。导师为萨塞克斯大学的 Temitayo Olugbade、Peter Wijeratne 和浙江工商大学的谢满德。主要课程包括机器学习、图像处理、自然语言处理、动物与机器智能和智能系统技术。"]
   - dates: ["Sep 2019 – Jun 2023", "2019.09 – 2023.06"]
-    title: ["BSc in Computer Science and Technology", "计算机科学与技术学士"]
+    title: ["Bachelor of Engineering in Computer Science and Technology", "计算机科学与技术（工学学士）"]
     place: ["Wenzhou Business College", "温州商学院"]
     note: ["My thesis explored smoking detection using skeletal tracking and deep learning.", "本科毕业设计结合人体骨架跟踪与深度学习识别吸烟行为。"]
     detail: ["I studied algorithms and data structures, Python, data analysis and machine learning. My GPA was 3.41/5.0 (84.7/100). Fangjun Kuang supervised my thesis. My thesis combined YOLO with MediaPipe pose tracking.", "主要课程包括数据结构与算法、Python 编程、数据分析和机器学习。GPA 为 3.41/5.0（84.7/100），毕业设计由匡芳君老师指导。毕业设计采用 YOLO 和 MediaPipe 进行检测和姿态跟踪。"]
@@ -33,7 +33,7 @@ experience:
   - dates: ["Jun 2022 – Jun 2023", "2022.06 – 2023.06"]
     title: ["Team lead · National Undergraduate Innovation Training Program", "国家级大学生创新训练项目 · 项目负责人"]
     place: ["Wenzhou Business College", "温州商学院"]
-    note: ["I led four other students in a project on attention mechanisms for object detection.", "我担任项目负责人，与另外 4 名同学共同研究注意力机制在目标检测中的应用。"]
+    note: ["I led a team of five studying attention mechanisms for detecting smoking in video.", "我负责“烟视感”人工智能吸烟识别项目，与另外四名同学研究注意力机制在目标检测中的应用。"]
     detail: ["We implemented and tested self-attention modules for YOLO using PyTorch and OpenCV. Prof. Siyang Zhang advised the team.", "在张思扬教授指导下，团队使用 PyTorch 和 OpenCV 实现并测试了 YOLO 中的自注意力模块。"]
 research:
   - title: ["Consciousness and its disorders", "意识与意识障碍"]
@@ -71,10 +71,17 @@ awards:
   - dates: ["2023", "2023"]
     title: ["18th Challenge Cup · Zhejiang bronze medal", "第 18 届“挑战杯”大学生竞赛 · 浙江省铜奖"]
 software:
+  - repo: doc-care-platform
+    icon: hands-helping
+    demo: "https://momokoyjt.top/doc-care-platform/"
+    title: ["Disorders of Consciousness Care Platform", "意识障碍照护平台"]
+    note: ["A bilingual demo with fictional records. Switch between family, volunteer and staff views to follow a care task.", "这套双语演示使用虚构资料。切换家属、志愿者和工作人员视角，可以看到同一项照护任务由谁发起、谁跟进。"]
   - repo: heart-disease-prediction
-    title: ["Heart disease prediction", "心脏病预测"]
+    icon: heartbeat
+    title: ["Self-reported heart disease in the BRFSS survey", "健康调查中的自报心脏病史"]
     note: ["An analysis of health indicators from the CDC’s BRFSS survey, covering feature selection, classification and cross-validation.", "使用美国 CDC 的 BRFSS 调查数据，演示健康指标的特征筛选、分类建模与交叉验证。"]
   - repo: airline-sentiment
+    icon: plane
     title: ["Airline sentiment analysis", "航空评论情感分析"]
     note: ["A text classification project covering social media preprocessing, feature extraction and error analysis.", "围绕航空服务评论，演示社交媒体文本清洗、特征提取和分类错误分析。"]
 copyrights:
@@ -95,8 +102,8 @@ projects:
     slug: ct-fusion
     dates: ["2025", "2025"]
     title: ["Multiphase CT and clinical data", "多期 CT 影像与临床数据融合"]
-    summary: ["I helped develop a model that combines CT scans acquired at different phases with clinical variables to study prognosis in upper tract urothelial carcinoma.", "我参与上尿路尿路上皮癌预后研究，将不同期相的 CT 图像与临床变量合并建模。"]
-    detail: ["I implemented the image analysis component and helped evaluate the combined model. My role was technical support, and I am not listed as an author.", "我负责实现影像分析部分，并参与融合模型的评估。这项工作属于技术支持，我未在论文中署名。"]
+    summary: ["I provided technical support for a study combining multiphase CT and clinical data to predict prognosis in upper tract urothelial carcinoma.", "我为上尿路尿路上皮癌预后研究提供技术支持，参与多期 CT 影像与临床变量的融合建模。"]
+    detail: ["I implemented the image analysis component and helped evaluate the combined model. I am not a listed author.", "我负责实现影像分析部分，并参与融合模型的评估。我未在论文中署名。"]
     paper: 4
   - id: pose
     category: vision
@@ -118,19 +125,19 @@ projects:
     dates: ["2023–2024", "2023–2024"]
     title: ["Sentiment and spam classification", "评论情感分析与垃圾信息识别"]
     summary: ["I classified airline feedback as positive, negative or neutral and worked on a separate spam detection task.", "我将航空服务评论分为正面、负面和中性三类，另做了社交媒体垃圾信息识别。"]
-    detail: ["I compared naïve Bayes models using word counts or TF–IDF features with two-layer LSTMs. I used confusion matrices to see which categories the models tended to mix up.", "我比较了基于词频或 TF–IDF 特征的朴素贝叶斯模型与双层 LSTM，用混淆矩阵检查哪些类别最容易混淆。"]
+    detail: ["I used confusion matrices to see which sentiment labels were hardest to distinguish. The public repository covers the airline reviews.", "我用混淆矩阵检查哪些情感类别最容易混淆。公开仓库收录的是航空评论分析。"]
   - id: nyc-housing
     category: data
     slug: airbnb-price-analysis
     dates: ["2024", "2024"]
-    title: ["Mapping short-term rental prices in New York", "纽约短租价格的空间分布与预测"]
+    title: ["Mapping and predicting short-term rental prices in New York", "纽约短租价格的空间分布与预测"]
     summary: ["I mapped roughly 49,000 Airbnb listings in New York City and examined how prices varied by neighborhood and property type.", "我用 GeoPandas 绘制纽约市约 4.9 万条 Airbnb 房源的分布图，比较不同街区和房型的价格。"]
     detail: ["I compared a random forest with a neural network, using mean absolute error and root mean squared error to assess the size of the prediction errors.", "我比较了随机森林和神经网络的预测结果，分别用平均绝对误差和均方根误差衡量预测偏差。"]
   - id: heart-disease
     category: data
     slug: heart-disease
     dates: ["2022", "2022"]
-    title: ["Health survey classification", "健康调查数据分类"]
+    title: ["Classifying self-reported heart disease", "基于健康调查的自报心脏病史分类"]
     summary: ["I used the CDC’s BRFSS survey to explore the relationship between health indicators and self-reported heart disease.", "我使用美国 CDC 的 BRFSS 调查数据，分析健康指标与自报心脏病史之间的关系。"]
     detail: ["I compared k-nearest neighbors, support vector machines, random forests and naïve Bayes with cross-validation.", "我用交叉验证比较了 K 近邻、支持向量机、随机森林和朴素贝叶斯四类模型。"]
   - id: bci-care
@@ -138,15 +145,22 @@ projects:
     slug: bci-care
     dates: ["2026", "2026"]
     title: ["A non-invasive BCI prototype for rehabilitation", "康复与照护场景中的非侵入式脑机接口"]
-    summary: ["I helped the Jiannaoqiao team design a prototype for the functional rehabilitation and intelligent care track of the 2026 BCI competition.", "我在健脑桥团队参与 2026 全球脑机接口 × 医保创新场景大赛的功能康复与智能照护赛道，协助设计非侵入式脑机接口原型。"]
+    summary: ["I helped the Jiannaoqiao team design a non-invasive brain–computer interface for a 2026 rehabilitation and care competition.", "我参与健脑桥团队的非侵入式脑机接口原型设计，面向 2026 年全球脑机接口 × 医保创新场景大赛的功能康复与智能照护赛道。"]
     detail: ["I worked on the operator interface, the timing of stimuli and event logs, and the display of decoded responses after a task. I also wrote technical documentation for the team.", "我参与操作台与刺激呈现流程设计，把刺激时间标记写入任务日志，并在任务结束后展示解码结果、整理技术文档。"]
+  - id: care-platform
+    category: engineering
+    slug: care-platform
+    dates: ["Interactive demo", "交互演示"]
+    title: ["Disorders of Consciousness Care Platform", "意识障碍照护平台"]
+    summary: ["I built a bilingual prototype to show how families, volunteers and staff coordinate care tasks.", "我开发了中英文交互原型，演示家属、志愿者和工作人员如何协作处理照护任务。"]
+    detail: ["The demo uses fictional records. Switching roles shows what each person can see and how they follow up on a task.", "演示使用虚构资料。切换角色后，可以比较每个人能看到哪些信息，以及如何跟进同一项任务。"]
   - id: image-review
     category: engineering
     slug: image-review
     dates: ["2025", "2025"]
     title: ["Reviewing figures in scientific documents", "科研文档与图像审阅"]
     summary: ["I worked on tools for finding potentially duplicated image regions in research documents and tracing them back to their source pages.", "我参与开发科研文档审阅工具，从 PDF 中提取图片并保留所在页码，方便审阅人回到原文核对疑似重复的区域。"]
-    detail: ["I worked on image extraction, similarity search, and visual overlays that let reviewers inspect candidate matches side by side.", "我参与图像提取、相似检索与可视化，把疑似匹配区域标在图上，供审阅人逐一比较。"]
+    detail: ["I helped reviewers trace similar regions back to the original figures and compare them side by side.", "我参与设计对照视图，方便审阅人定位原图并逐一核对相似区域。"]
   - id: documents
     category: engineering
     slug: documents
@@ -165,15 +179,81 @@ projects:
     category: embodied
     slug: embodied-learning
     dates: ["Research interest", "研究兴趣"]
-    title: ["Embodied intelligence and sensorimotor learning", "具身智能与感觉运动学习"]
+    title: ["Research interest in embodied intelligence and sensorimotor learning", "研究兴趣 · 具身智能与感觉运动学习"]
     summary: ["I am interested in how an agent learns a relationship between its actions and the sensory feedback that follows.", "我关注智能体如何从自己的动作和随后的感觉反馈中学习。"]
     detail: ["One question I follow is how a robot adjusts its next movement when an object moves differently than it expected. I am also interested in reinforcement learning for control and coordination between agents.", "例如，机器人推动物体时，如果物体移动的距离与预期不同，它会怎样调整下一次动作？我也关注强化学习在运动控制与多智能体协作中的应用。"]
 competitions:
-  - ["2026", "Recod.ai/LUC · Scientific image forgery detection", "Recod.ai/LUC 科研图像篡改检测", "137 / 1,564", "Bronze", "铜牌"]
-  - ["2026", "PhysioNet · ECG image digitization", "PhysioNet 心电图数字化", "97 / 1,424", "Bronze", "铜牌"]
-  - ["2025", "Stanford RNA 3D Folding", "斯坦福 RNA 三维折叠", "338 / 1,516"]
-  - ["2025", "Yale/UNC · Geophysical waveform inversion", "耶鲁大学与北卡罗来纳大学地球物理波形反演", "255 / 1,365"]
-  - ["2025", "BYU · Locating bacterial flagellar motors", "BYU 细菌鞭毛马达定位", "315 / 1,136"]
-  - ["2025", "Calorie expenditure", "卡路里消耗预测", "178 / 4,316", "Top 5%", "前 5%"]
-  - ["2025", "Podcast listening time", "播客收听时长预测", "116 / 3,310", "Top 4%", "前 4%"]
-  - ["2022", "HuBMAP + HPA", "HuBMAP + HPA", "441 / 1,174"]
+  recod:
+    title: ["Recod.ai/LUC · Scientific image forgery detection", "Recod.ai/LUC 科研图像篡改检测"]
+    date: "2026"
+    rank: "137/1,564"
+    slug: recodai-luc-scientific-image-forgery-detection
+    icon: chart-line
+    medal: ["Bronze", "铜牌"]
+  ecg:
+    title: ["PhysioNet · ECG image digitization", "PhysioNet 心电图数字化"]
+    date: "2026.01.23"
+    rank: "97/1,424"
+    slug: physionet-ecg-image-digitization
+    icon: chart-line
+    medal: ["Bronze", "铜牌"]
+    top: 7
+  rogii:
+    title: ["ROGII · Wellbore Geology Prediction", "ROGII 井筒地质预测"]
+    date: "2026"
+    rank: "1,238/6,125"
+    slug: rogii-wellbore-geology-prediction
+    icon: mountain
+  orbit:
+    title: ["Orbit Wars", "Orbit Wars 轨道策略竞赛"]
+    date: "2026"
+    rank: "540/4,729"
+    slug: orbit-wars
+    icon: satellite
+  bird:
+    title: ["BirdCLEF+ 2026", "BirdCLEF+ 2026 生物声学物种识别"]
+    date: "2026"
+    rank: "948/4,094"
+    slug: birdclef-2026
+    icon: dove
+  rna:
+    title: ["Stanford RNA 3D Folding", "斯坦福 RNA 三维折叠"]
+    date: "2025.09.25"
+    rank: "338/1,516"
+    slug: stanford-rna-3d-folding
+    icon: dna
+  wave:
+    title: ["Yale/UNC · Geophysical waveform inversion", "耶鲁大学与北卡罗来纳大学地球物理波形反演"]
+    date: "2025.07.01"
+    rank: "255/1,365"
+    slug: waveform-inversion
+    icon: wave-square
+    top: 19
+  byu:
+    title: ["BYU · Locating bacterial flagellar motors", "BYU 细菌鞭毛马达定位"]
+    date: "2025.06.05"
+    rank: "315/1,136"
+    slug: byu-locating-bacterial-flagellar-motors-2025
+    icon: microscope
+    top: 28
+  calorie:
+    title: ["Calorie expenditure", "卡路里消耗预测"]
+    date: "2025.06.01"
+    rank: "178/4,316"
+    slug: playground-series-s5e5
+    icon: chart-line
+    top: 5
+  podcast:
+    title: ["Podcast listening time", "播客收听时长预测"]
+    date: "2025.05.01"
+    rank: "116/3,310"
+    slug: playground-series-s5e4
+    icon: chart-line
+    top: 4
+  hubmap:
+    title: ["HuBMAP + HPA", "HuBMAP + HPA"]
+    date: "2022.09.23"
+    rank: "441/1,174"
+    slug: hubmap-organ-segmentation
+    icon: chart-line
+    top: 38

@@ -6,11 +6,33 @@
 (function() {
   // 初始化引用切换标签功能
   function initCitationTabs() {
+    const zh = document.documentElement.lang.startsWith('zh');
+    document.querySelectorAll('.copy-reference').forEach(button => {
+      button.hidden = false;
+      button.addEventListener('click', async () => {
+        const details = button.closest('details');
+        const tab = details.querySelector('.tab.active');
+        const panel = document.getElementById(tab.dataset.tab + '-content');
+        const status = details.querySelector('.copy-result');
+        try {
+          await navigator.clipboard.writeText(panel.innerText.trim());
+          if (tab.classList.contains('active')) {
+            status.textContent = (zh ? '已复制 ' : 'Copied ') + tab.textContent;
+          }
+        } catch {
+          const selection = window.getSelection();
+          selection.selectAllChildren(panel);
+          status.textContent = zh ? '已选中，请手动复制' : 'Text selected. Copy it manually.';
+        }
+      });
+    });
     document.querySelectorAll('.citation-tabs .tab').forEach(function(tab) {
       tab.addEventListener('click', function() {
         // 获取当前details元素
         const details = this.closest('details');
 
+        const status = details.querySelector('.copy-result');
+        if (status) status.textContent = '';
         // 移除所有tab的active类
         details.querySelectorAll('.tab').forEach(function(t) {
           t.classList.remove('active');

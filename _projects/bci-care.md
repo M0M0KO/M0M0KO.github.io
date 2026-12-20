@@ -5,7 +5,7 @@ collection: projects
 category: medical
 title: "A non-invasive BCI prototype for rehabilitation"
 lang: en
-excerpt: "I helped the Jiannaoqiao team design a prototype for the functional rehabilitation and intelligent care track of the 2026 BCI competition."
+excerpt: "I helped the Jiannaoqiao team design a non-invasive brain–computer interface for a 2026 rehabilitation and care competition."
 project_key: bci-care
 permalink: /projects/bci-care/
 translation: /projects/bci-care-cn/

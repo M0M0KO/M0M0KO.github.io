@@ -11,6 +11,15 @@
 <table class="rankings" aria-labelledby="kaggle"><thead><tr>
 <th scope="col">{% if zh %}年份{% else %}Year{% endif %}</th><th scope="col">{% if zh %}赛事{% else %}Competition{% endif %}</th>
 <th scope="col">{% if zh %}排名 / 参赛队伍{% else %}Rank / teams{% endif %}</th></tr></thead>
-<tbody>{% for c in profile.competitions %}<tr><td>{{ c[0] }}</td>
-<td>{% if zh %}{{ c[2] }}{% else %}{{ c[1] }}{% endif %}{% if c[4] %} · <strong>{% if c[4] == "Bronze" %}<i aria-hidden="true" class="fas fa-medal"></i> {% endif %}{% if zh %}{{ c[5] }}{% else %}{{ c[4] }}{% endif %}</strong>{% endif %}</td><td>{{ c[3] }}</td></tr>{% endfor %}</tbody></table>
+<tbody>
+{% for pair in profile.competitions %}
+  {% assign c = pair[1] %}
+  <tr><td>{{ c.date | slice: 0, 4 }}</td>
+    <td><a href="https://www.kaggle.com/competitions/{{ c.slug }}">{{ c.title[i] }}</a>
+      {% if c.medal %} · <strong><i aria-hidden="true" class="fas fa-medal"></i> {{ c.medal[i] }}</strong>
+      {% elsif pair[0] == 'calorie' or pair[0] == 'podcast' %} · <strong>{% if zh %}前{% else %}Top{% endif %} {{ c.top }}%</strong>{% endif %}
+    </td><td>{{ c.rank }}</td>
+  </tr>
+{% endfor %}
+</tbody></table>
 {% endif %}

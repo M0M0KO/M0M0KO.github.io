@@ -3,11 +3,11 @@ title: Multi-omics and machine learning-driven CD8+ T cell heterogeneity score f
 collection: publications
 date: 2024-12-05
 permalink: /publications/2024-12-multiomics-machine-learning/
-excerpt: I used feature selection methods including LASSO to identify genes associated with prognosis in head and neck squamous cell carcinoma.
+excerpt: As a co-author, I worked on gene selection for a CD8+ T cell heterogeneity score in head and neck cancer. Our analysis used LASSO.
 venue: Molecular Therapy – Nucleic Acids
 paperurl: https://pmc.ncbi.nlm.nih.gov/articles/PMC11869859/
 citation: He D, Yang Z, Zhang T, et al. Multi-omics and machine learning-driven CD8+ T cell heterogeneity score for head and neck squamous cell carcinoma. Mol Ther Nucleic Acids. 2025;36(1):102413. doi:10.1016/j.omtn.2024.102413
-citation_apa: He, D., Yang, Z., Zhang, T., Luo, Y., Peng, L., Yan, J., Qiu, T., Zhang, J., Qin, L., Liu, Z., & Sun, M. (2025). Multi-omics and machine learning-driven CD8+ T cell heterogeneity score for head and neck squamous cell carcinoma. Molecular Therapy – Nucleic Acids, 36(1), Article 102413. https://doi.org/10.1016/j.omtn.2024.102413
+citation_apa: He, D., Yang, Z., Zhang, T., Luo, Y., Peng, L., Yan, J., Qiu, T., Zhang, J., Qin, L., Liu, Z., & Sun, M. (2025). Multi-omics and machine learning-driven CD8+ T cell heterogeneity score for head and neck squamous cell carcinoma. <em>Molecular Therapy – Nucleic Acids, 36</em>(1), Article 102413. https://doi.org/10.1016/j.omtn.2024.102413
 category: journals
 header:
   teaser: publications/tcell_pdf_teaser.jpg
@@ -22,19 +22,20 @@ lang: en
 kind: authored
 authors: Di He, Zhan Yang, Tian Zhang, Yaxian Luo, Lianjie Peng, Jiatao Yan, Tao Qiu, Jingyu Zhang, Luying Qin, Zhichao Liu, Mouyuan Sun
 year: 2025
+issue_date: 2025-03-11
 volume: 36(1), 102413
 methods:
 - The selected genes provided inputs for a score that characterizes heterogeneity among CD8+ T cells.
 - 这一步把多组学数据中的候选基因缩小到一组与预后相关的特征，用于计算评分。
 contribution:
-- I used feature selection methods including LASSO to identify genes associated with prognosis in head and neck squamous cell carcinoma.
-- 我使用 LASSO 等方法筛选与头颈部鳞状细胞癌预后相关的基因，参与构建 CD8+ T 细胞异质性评分。
+- As a co-author, I worked on gene selection for a CD8+ T cell heterogeneity score in head and neck cancer. Our analysis used LASSO.
+- 作为共同作者，我参与筛选与头颈部鳞状细胞癌预后相关的基因。团队使用 LASSO 等方法，为构建 CD8+ T 细胞异质性评分筛选候选特征。
 ---
 
 
 
 ## My contribution
 
-I used feature selection methods including LASSO to identify genes associated with prognosis in head and neck squamous cell carcinoma. The selected genes provided inputs for a score that characterizes heterogeneity among CD8+ T cells.
+As a co-author, I worked on gene selection for a CD8+ T cell heterogeneity score in head and neck cancer. Our analysis used LASSO.
 
 [Read the paper](https://doi.org/10.1016/j.omtn.2024.102413)

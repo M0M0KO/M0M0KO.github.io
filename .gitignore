@@ -12,3 +12,6 @@ Gemfile.lock
 # Ingore files created by npm
 node_modules
 package-lock.json
+# Local archive copies
+/_publications/2023-YOLOv11-LCDFS.md
+/images/publications/yolov11_teaser.jpg
