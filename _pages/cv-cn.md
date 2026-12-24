@@ -75,21 +75,30 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 <div class="experience">
   <div class="experience-entry">
     <h3><i class="fas fa-flask" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>健脑桥团队 · 全球脑机接口 × 医保创新场景大赛</h3>
-    <p>功能康复与智能照护赛道 | 2026</p>
-    <ul><li>参与非侵入式脑机接口原型的流程设计、代码开发与技术文档整理。</li><li>我参与设计操作界面，记录刺激事件和时间标记，并在任务结束后展示解码结果。</li></ul>
+    <p>功能康复与智能照护赛道 · 决赛三等奖 | 2026</p>
+    <ul><li>团队联系人 · 学生成员排名第一</li><li>我参与设计操作界面和刺激呈现流程，编写代码记录刺激事件及时间标记，并参与任务结束后的解码结果展示、系统调试和技术文档撰写。</li></ul>
   </div>
+
   <div class="experience-entry">
-    <h3><i class="fas fa-flask" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>科研实习与合作</h3>
-    <p><em>温州医科大学附属第一医院 - 肝胆胰外科实验室</em><br>
-    中国温州 | 正式实习：2022 年 9 月至 2023 年 1 月</p>
+    <h3><i class="fas fa-building" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>实习生</h3>
+    <p><em>浙江大学城乡规划设计研究院有限公司</em><br>
+    中国杭州 | 2025年9月 - 2026年4月</p>
     <ul>
-      <li>我在正式实习前就开始与实验室合作，参与医学图像预处理软件开发和临床研究中的机器学习分析。医院于 2022 年 2 月登记了该软件（2022SR0252378）。实习结束后，我继续参与合作论文的相关工作。</li>
-      <li>参与基于舌象分析的白血病诊断深度学习模型开发</li>
-      <li>协助创建肝细胞癌研究中的外泌体特征分析机器学习算法</li>
-      <li><strong>技术：</strong> PyTorch, TensorFlow, OpenCV</li>
+      <li>我参与开发文档预览、格式转换和 OCR 文字识别功能，将提取的条款与原文页码和段落关联。审阅人可以回到原文核对内容，也可以暂停任务，稍后继续。</li>
+      <li>我参与搭建基于 LangChain 的多智能体系统，将信息提取、工具调用、计算和结果汇总分配给不同角色，并跟踪各步骤的依赖关系和执行状态。</li>
     </ul>
   </div>
 
+  <div class="experience-entry">
+    <h3><i class="fas fa-project-diagram" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>政企合作 · 目标检测模型跨硬件迁移</h3>
+    <p><em>企业合作</em><br>
+    2025年</p>
+    <ul>
+      <li>将 YOLOv8 的训练与推理流程从 CUDA 迁移到昇腾平台，适配算子并调试多卡训练</li>
+      <li>核对算子差异并比较迁移前后的 mAP，优化训练数据读取和图模式执行</li>
+      <li>参与容器化部署与运行调试</li>
+    </ul>
+  </div>
   <div class="experience-entry">
     <h3><i class="fas fa-users" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>学生团队负责人，国家级大学生创新训练项目</h3>
     <p><em>温州商学院</em><br>
@@ -104,24 +113,14 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   </div>
 
   <div class="experience-entry">
-    <h3><i class="fas fa-building" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>实习生</h3>
-    <p><em>浙江大学城乡规划设计研究院有限公司</em><br>
-    中国杭州 | 2025年9月 - 2026年4月</p>
+    <h3><i class="fas fa-flask" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>科研实习与合作</h3>
+    <p><em>温州医科大学附属第一医院 - 肝胆胰外科实验室</em><br>
+    中国温州 | 正式实习：2022 年 9 月至 2023 年 1 月</p>
     <ul>
-      <li>参与文档处理与多智能体协作工具开发。</li>
-      <li>我参与实现文档预览和 OCR 文字提取，让审阅任务可以暂停，再从中断处继续。</li>
-
-    </ul>
-  </div>
-
-  <div class="experience-entry">
-    <h3><i class="fas fa-project-diagram" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>参与政企项目</h3>
-    <p><em>企业合作</em><br>
-    2025年</p>
-    <ul>
-      <li>将 YOLOv8 的训练与推理流程从 CUDA 迁移到昇腾平台，适配算子并调试多卡训练</li>
-      <li>核对算子差异并比较迁移前后的 mAP，优化训练数据读取和图模式执行</li>
-      <li>参与容器化部署与运行调试</li>
+      <li>我在正式实习前就开始与实验室合作，参与医学图像预处理软件开发和临床研究中的机器学习分析。医院于 2022 年 2 月登记了该软件（2022SR0252378）。实习结束后，我继续参与合作论文的相关工作。</li>
+      <li>参与基于舌象分析的白血病诊断深度学习模型开发</li>
+      <li>协助创建肝细胞癌研究中的外泌体特征分析机器学习算法</li>
+      <li><strong>技术：</strong> PyTorch, TensorFlow, OpenCV</li>
     </ul>
   </div>
 </div>
@@ -160,6 +159,19 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 
   </div>
 
+## 预印本
+
+<div class="publications">
+  {% assign preprints = site.publications | where: "kind", "preprint" %}
+  {% for article in preprints %}
+  <div class="paper">
+    <h3><i class="fas fa-file-alt" aria-hidden="true"></i> <a href="{{ article.paperurl }}">{{ article.title | escape }}</a></h3>
+    <p>{{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }} · <em>{{ article.venue }}</em> ({{ article.year }}) · DOI: <a href="https://doi.org/{{ article.doi }}">{{ article.doi }}</a></p>
+    <p class="contribution">{{ article.contribution[1] }}</p>
+  </div>
+  {% endfor %}
+</div>
+
 ## 技术支持（未署名）
 {: #技术支持}
 
@@ -185,16 +197,12 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
 <div class="patents">
   <div class="patent-item">
     <h3><i class="fas fa-file-contract" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>专利申请</h3>
-    <p><strong>名称：</strong> 一种吸烟行为识别摄像头及其吸烟行为判定方法</p>
-    <p><strong>申请号：</strong> 202310277784.1</p>
-    <p><strong>发明人：</strong> 严佳涛, 张思扬, 匡芳君, 王培臣, 郑朱子恺, 蒋昊, 杨政潭, 包瀚文, 夏春秋</p>
-    <p><strong>简介：</strong> 结合姿态估计的公共场所吸烟行为实时检测方法。</p>
     {% include academic/patent-record.html %}
   </div>
 
   <div class="software-copyrights">
     <h3><i class="fas fa-file-code" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>软件著作权</h3>
-    <p>我参与开发了以下四项软件。医学图像计算软件由温州医科大学附属第一医院登记，另外三项由我与温州商学院等共同持有著作权。</p>
+    <p>我参与开发了以下 4 项软件，负责撰写和提交软件著作权登记材料，4 项均已完成登记。医学图像计算软件的著作权归温州医科大学附属第一医院所有，其余 3 项由我与温州商学院等共同持有。</p>
     <ul>
       {% for row in site.data.profile.copyrights %}
       <li>
@@ -215,6 +223,13 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
     <div class="achievement-content">
       <h4><i class="fas fa-user-check" aria-hidden="true" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i><a href="/cn/service/#service">{{ site.data.profile.service[0].note[1] }} (SMC)</a></h4>
       <p><strong>审稿人</strong> | {{ site.data.profile.service[0].dates[1] }}</p>
+    </div>
+  </div>
+
+  <div class="achievement-item">
+    <div class="achievement-content">
+      <h4><i class="fas fa-trophy" aria-hidden="true" style="color: #4285F4;"></i> {{ site.data.profile.awards[0].title[1] }}</h4>
+      <p>{{ site.data.profile.awards[0].note[1] }} | 2026</p>
     </div>
   </div>
 
@@ -251,7 +266,8 @@ redirect_from: ["/cn/resume", "/cn/resume/"]
   <div class="project-entry">
     <h3><i class="fas fa-{{ site.data.project_icons["documents"] }}" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>文档审查与多智能体协作</h3>
     <div class="project-details">
-      <p>实习期间，我参与开发文档预览、OCR 识别和条款提取功能。审阅人可以从提取结果跳回原文，也可以暂停任务，稍后继续审阅。</p>
+      <p>我参与开发文档预览、格式转换和 OCR 文字识别功能，将提取的条款与原文页码和段落关联。审阅人可以回到原文核对内容，也可以暂停任务，稍后继续。</p>
+      <p>我参与搭建基于 LangChain 的多智能体系统，将信息提取、工具调用、计算和结果汇总分配给不同角色，并跟踪各步骤的依赖关系和执行状态。</p>
       <p><strong>时间：</strong> {{ project.dates[1] }}</p>
     </div>
   </div>

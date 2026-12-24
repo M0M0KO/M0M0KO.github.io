@@ -40,7 +40,8 @@ def check_language(prefix):
                 for x in entities), f"Missing personal profile in {prefix} homepage")
     require("{{" not in cv and "{%" not in home, "Unrendered Liquid")
     require(not re.search(r"338/1,516.{0,30}(Top |前)22%", plain(cv)), "Use exact Stanford rank")
-    require(not re.search(r"\b\d+/\d{4}\b", plain(home + cv)), "Unformatted ranking")
+    ranking_text = re.sub(r"10\.\d{4,9}/\S+", "", plain(home + cv))
+    require(not re.search(r"\b\d+/\d{4}\b", ranking_text), "Unformatted ranking")
     date_pattern = r'<time datetime="(\d{4}-\d{2}-\d{2})"'
     dates = re.findall(date_pattern, service.split('id="kaggle"', 1)[-1].split('</table>', 1)[0])
     cv_dates = re.findall(r'Kaggle \| ' + date_pattern, cv)

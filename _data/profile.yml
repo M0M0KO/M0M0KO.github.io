@@ -60,6 +60,9 @@ service:
     note: ["IEEE International Conference on Systems, Man, and Cybernetics", "IEEE 系统、人类与控制论国际会议"]
 awards:
   - dates: ["2026", "2026"]
+    title: ["Global Brain–Computer Interface × Healthcare Security Innovation Competition · Third Prize in the Finals", "全球脑机接口 × 医保创新场景大赛 · 决赛三等奖"]
+    note: ["Functional Rehabilitation and Intelligent Care · Jiannaoqiao team · First-listed student member and team contact", "功能康复与智能照护赛道 · 健脑桥团队 · 团队联系人 · 学生成员排名第一"]
+  - dates: ["2026", "2026"]
     title: ["Kaggle Competitions Expert · Two bronze medals", "Kaggle 竞赛专家 · 两枚铜牌"]
     note: ["PhysioNet ECG image digitization (97/1,424) and Recod.ai/LUC scientific image forgery detection (137/1,564).", "PhysioNet 心电图数字化（97/1,424）和 Recod.ai/LUC 科研图像篡改检测（137/1,564）。"]
   - dates: ["2025", "2025"]
@@ -75,7 +78,7 @@ software:
     icon: hands-helping
     demo: "https://momokoyjt.top/doc-care-platform/"
     title: ["Disorders of Consciousness Care Platform", "意识障碍照护平台"]
-    note: ["A bilingual demo with fictional records. Switch between family, volunteer and staff views to follow a care task.", "这套双语演示使用虚构资料。切换家属、志愿者和工作人员视角，可以看到同一项照护任务由谁发起、谁跟进。"]
+    note: ["I built a bilingual prototype for families, volunteers and staff caring for people with disorders of consciousness. Using fictional cases, visitors can switch roles to request care, volunteer for a task and follow it through to completion.", "我为意识障碍患者家属、志愿者和工作人员开发了中英文照护协作平台原型。演示使用虚构案例，用户可以切换角色，体验家属发布照护需求、志愿者接单、工作人员跟进任务的全过程。"]
   - repo: heart-disease-prediction
     icon: heartbeat
     title: ["Self-reported heart disease in the BRFSS survey", "健康调查中的自报心脏病史"]
@@ -144,9 +147,9 @@ projects:
     category: medical
     slug: bci-care
     dates: ["2026", "2026"]
-    title: ["A non-invasive BCI prototype for rehabilitation", "康复与照护场景中的非侵入式脑机接口"]
-    summary: ["I helped the Jiannaoqiao team design a non-invasive brain–computer interface for a 2026 rehabilitation and care competition.", "我参与健脑桥团队的非侵入式脑机接口原型设计，面向 2026 年全球脑机接口 × 医保创新场景大赛的功能康复与智能照护赛道。"]
-    detail: ["I worked on the operator interface, the timing of stimuli and event logs, and the display of decoded responses after a task. I also wrote technical documentation for the team.", "我参与操作台与刺激呈现流程设计，把刺激时间标记写入任务日志，并在任务结束后展示解码结果、整理技术文档。"]
+    title: ["A non-invasive BCI for rehabilitation and care", "康复与照护场景中的非侵入式脑机接口"]
+    summary: ["I served as the Jiannaoqiao team’s contact and was listed first among its student members. I helped develop a non-invasive BCI prototype that won third prize in the functional rehabilitation and intelligent care finals of the 2026 Global Brain–Computer Interface × Healthcare Security Innovation Competition.", "我担任健脑桥团队联系人（学生成员排名第一），参与非侵入式脑机接口原型的设计与开发。团队获 2026 年全球脑机接口 × 医保创新场景大赛功能康复与智能照护赛道决赛三等奖。"]
+    detail: ["I helped design the operator interface and stimulus presentation sequence. I implemented event logging and stimulus timestamps, worked on displaying decoded responses after each task and prepared technical documentation.", "我参与设计操作界面和刺激呈现流程，编写代码记录刺激事件及时间标记，并参与任务结束后的解码结果展示、系统调试和技术文档撰写。"]
   - id: care-platform
     category: engineering
     slug: care-platform
@@ -159,8 +162,9 @@ projects:
     slug: documents
     dates: ["2025–2026", "2025–2026"]
     title: ["Document review and multi-agent workflows", "文档审查与多智能体协作"]
-    summary: ["During my internship, I helped build a workflow for previewing documents, recognizing text and reviewing extracted passages.", "实习期间，我参与开发文档预览、OCR 文字识别、信息提取与人工审阅流程。"]
-    detail: ["I worked on linking extracted passages to the original document and on tools that let a reviewer pause a task and resume it later.", "我参与将提取的条款与原文段落、页码关联，让审阅人可以回查出处，也可以中断任务后继续处理。"]
+    summary: ["During my internship, I helped build tools for document review and multi-agent coordination, from extracting clauses to scheduling tasks and tracking their progress.", "实习期间，我参与开发文档审查系统和多智能体协作工具，负责文档解析、条款提取，并参与任务拆分与执行流程设计。"]
+    detail: ["I worked on document previews, format conversion and OCR. Reviewers can trace extracted clauses back to the original page and paragraph, pause a review and resume it later.", "我参与开发文档预览、格式转换和 OCR 文字识别功能，将提取的条款与原文页码和段落关联。审阅人可以回到原文核对内容，也可以暂停任务，稍后继续。"]
+    agents: ["I used LangChain to coordinate agents that extract information, call tools, perform calculations and compile results. I also worked on tracking task dependencies and execution status.", "我参与搭建基于 LangChain 的多智能体系统，将信息提取、工具调用、计算和结果汇总分配给不同角色，并跟踪各步骤的依赖关系和执行状态。"]
   - id: detection
     category: vision
     slug: medical-detection

@@ -3,7 +3,7 @@ title: Multi-omics and machine learning-driven CD8+ T cell heterogeneity score f
 collection: publications
 date: 2024-12-05
 permalink: /publications/2024-12-multiomics-machine-learning/
-excerpt: As a co-author, I worked on gene selection for a CD8+ T cell heterogeneity score in head and neck cancer. Our analysis used LASSO.
+excerpt: "Co-author. I implemented part of the machine learning analysis, using LASSO and other methods to select prognostic genes for a CD8+ T cell heterogeneity score in head and neck squamous cell carcinoma. I also helped evaluate the models."
 venue: Molecular Therapy – Nucleic Acids
 paperurl: https://pmc.ncbi.nlm.nih.gov/articles/PMC11869859/
 citation: He D, Yang Z, Zhang T, et al. Multi-omics and machine learning-driven CD8+ T cell heterogeneity score for head and neck squamous cell carcinoma. Mol Ther Nucleic Acids. 2025;36(1):102413. doi:10.1016/j.omtn.2024.102413
@@ -27,15 +27,13 @@ volume: 36(1), 102413
 methods:
 - The selected genes provided inputs for a score that characterizes heterogeneity among CD8+ T cells.
 - 这一步把多组学数据中的候选基因缩小到一组与预后相关的特征，用于计算评分。
-contribution:
-- As a co-author, I worked on gene selection for a CD8+ T cell heterogeneity score in head and neck cancer. Our analysis used LASSO.
-- 作为共同作者，我参与筛选与头颈部鳞状细胞癌预后相关的基因。团队使用 LASSO 等方法，为构建 CD8+ T 细胞异质性评分筛选候选特征。
+contribution: ["Co-author. I implemented part of the machine learning analysis, using LASSO and other methods to select prognostic genes for a CD8+ T cell heterogeneity score in head and neck squamous cell carcinoma. I also helped evaluate the models.", "共同作者。我负责部分机器学习分析，使用 LASSO 等方法筛选与头颈部鳞状细胞癌患者预后相关的基因，为构建 CD8+ T 细胞异质性评分提供候选特征，并参与模型评估。"]
 ---
 
 
 
 ## My contribution
 
-As a co-author, I worked on gene selection for a CD8+ T cell heterogeneity score in head and neck cancer. Our analysis used LASSO.
+Co-author. I implemented part of the machine learning analysis, using LASSO and other methods to select prognostic genes for a CD8+ T cell heterogeneity score in head and neck squamous cell carcinoma. I also helped evaluate the models.
 
 [Read the paper](https://doi.org/10.1016/j.omtn.2024.102413)

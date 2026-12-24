@@ -74,22 +74,31 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
 
 <div class="experience">
   <div class="experience-entry">
-    <h3><i class="fas fa-flask" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Jiannaoqiao team · Brain–computer interface competition</h3>
-    <p>Functional rehabilitation and intelligent care | 2026</p>
-    <ul><li>I helped design the workflow and develop the code and documentation for a non-invasive BCI prototype.</li><li>I worked on the operator interface, event timing and logging, and the display of decoded responses after each task.</li></ul>
+    <h3><i class="fas fa-flask" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Jiannaoqiao team · Global Brain–Computer Interface × Healthcare Security Innovation Competition</h3>
+    <p>Functional Rehabilitation and Intelligent Care · Third Prize in the Finals | 2026</p>
+    <ul><li>First-listed student member and team contact</li><li>I helped design the operator interface and stimulus presentation sequence. I implemented event logging and stimulus timestamps, worked on displaying decoded responses after each task and prepared technical documentation.</li></ul>
   </div>
+
   <div class="experience-entry">
-    <h3><i class="fas fa-flask" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Research Internship and Collaboration</h3>
-    <p><em>Wenzhou Medical University First Affiliated Hospital - Hepato-Pancreato-biliary Surgery Laboratory</em><br>
-    Wenzhou, China | Internship: Sep 2022 – Jan 2023</p>
+    <h3><i class="fas fa-building" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Intern</h3>
+    <p><em>Zhejiang University Urban — Rural Planning & Design Institute Co., Ltd</em><br>
+    Hangzhou, China | Sep 2025 - Apr 2026</p>
     <ul>
-      <li>My collaboration with the lab began before the internship and continued afterward through joint publications. I worked on medical image preprocessing software and machine learning analyses for clinical research. The hospital registered the software in February 2022 (2022SR0252378).</li>
-      <li>Contributed to deep learning models for leukemia diagnosis based on tongue image analysis</li>
-      <li>Helped create machine learning algorithms for exosome feature analysis in hepatocellular carcinoma research, contributing to a paper published in Frontiers in Cell and Developmental Biology</li>
-      <li><strong>Technologies:</strong> PyTorch, TensorFlow, OpenCV</li>
+      <li>I worked on document previews, format conversion and OCR. Reviewers can trace extracted clauses back to the original page and paragraph, pause a review and resume it later.</li>
+      <li>I used LangChain to coordinate agents that extract information, call tools, perform calculations and compile results. I also worked on tracking task dependencies and execution status.</li>
     </ul>
   </div>
 
+  <div class="experience-entry">
+    <h3><i class="fas fa-project-diagram" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Government–Industry Collaboration · Porting Object Detection Models Across Hardware Platforms</h3>
+    <p><em>Industry partner</em><br>
+    2025</p>
+    <ul>
+      <li>Migrated CUDA‑based YOLOv8 training/inference pipeline to Ascend processors</li>
+      <li>Adapted operators and tested communication during distributed training</li>
+      <li>Compared mAP across platforms and optimized data loading and graph execution; supported containerized deployment</li>
+    </ul>
+  </div>
   <div class="experience-entry">
     <h3><i class="fas fa-users" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Student Team Leader, National Innovation Training Project</h3>
     <p><em>Wenzhou Business College</em><br>
@@ -104,24 +113,14 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
   </div>
 
   <div class="experience-entry">
-    <h3><i class="fas fa-building" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Intern</h3>
-    <p><em>Zhejiang University Urban — Rural Planning & Design Institute Co., Ltd</em><br>
-    Hangzhou, China | Sep 2025 - Apr 2026</p>
+    <h3><i class="fas fa-flask" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Research Internship and Collaboration</h3>
+    <p><em>Wenzhou Medical University First Affiliated Hospital - Hepato-Pancreato-biliary Surgery Laboratory</em><br>
+    Wenzhou, China | Internship: Sep 2022 – Jan 2023</p>
     <ul>
-      <li>I worked on document processing and tools for coordinating multiple AI agents.</li>
-      <li>My work covered document previews, text extraction with OCR and support for pausing and resuming review tasks.</li>
-
-    </ul>
-  </div>
-
-  <div class="experience-entry">
-    <h3><i class="fas fa-project-diagram" style="font-size: 1.2em; margin-right: 0.5em; color: #4285F4;"></i>Enterprise Collaboration Project</h3>
-    <p><em>Industry partner</em><br>
-    2025</p>
-    <ul>
-      <li>Migrated CUDA‑based YOLOv8 training/inference pipeline to Ascend processors</li>
-      <li>Adapted operators and tested communication during distributed training</li>
-      <li>Compared mAP across platforms and optimized data loading and graph execution; supported containerized deployment</li>
+      <li>My collaboration with the lab began before the internship and continued afterward through joint publications. I worked on medical image preprocessing software and machine learning analyses for clinical research. The hospital registered the software in February 2022 (2022SR0252378).</li>
+      <li>Contributed to deep learning models for leukemia diagnosis based on tongue image analysis</li>
+      <li>Helped create machine learning algorithms for exosome feature analysis in hepatocellular carcinoma research, contributing to a paper published in Frontiers in Cell and Developmental Biology</li>
+      <li><strong>Technologies:</strong> PyTorch, TensorFlow, OpenCV</li>
     </ul>
   </div>
 </div>
@@ -161,6 +160,19 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
 
   </div>
 
+## Preprints
+
+<div class="publications">
+  {% assign preprints = site.publications | where: "kind", "preprint" %}
+  {% for article in preprints %}
+  <div class="paper">
+    <h3><i class="fas fa-file-alt" aria-hidden="true"></i> <a href="{{ article.paperurl }}">{{ article.title | escape }}</a></h3>
+    <p>{{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }} · <em>{{ article.venue }}</em> ({{ article.year }}) · DOI: <a href="https://doi.org/{{ article.doi }}">{{ article.doi }}</a></p>
+    <p class="contribution">{{ article.contribution[0] }}</p>
+  </div>
+  {% endfor %}
+</div>
+
 ## Technical support (non-author role)
 {: #technical-support}
 
@@ -186,16 +198,12 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
 <div class="patents">
   <div class="patent-item">
     <h3><i class="fas fa-file-contract" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Patent Applications</h3>
-    <p><strong>Title:</strong> Smoking Behavior Recognition Camera and Determination Method</p>
-    <p><strong>Application Number:</strong> 202310277784.1</p>
-    <p><strong>Inventors:</strong> Jiatao Yan, Siyang Zhang, Fangjun Kuang, Peichen Wang, Zhuzikai Zheng, Hao Jiang, Zhengtan Yang, Hanwen Bao, Chunqiu Xia</p>
-    <p><strong>Summary:</strong> A method combining pose estimation for real-time smoking behavior detection in public spaces.</p>
     {% include academic/patent-record.html %}
   </div>
 
   <div class="software-copyrights">
     <h3><i class="fas fa-file-code" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>Software Copyrights</h3>
-    <p>I contributed to four registered programs. The First Affiliated Hospital of Wenzhou Medical University holds the copyright to the medical imaging software. I share the copyright to the other three with Wenzhou Business College and fellow developers.</p>
+    <p>I helped develop four software programs and prepared and submitted all four software copyright applications. All four were registered. The First Affiliated Hospital of Wenzhou Medical University holds the copyright to the medical imaging software. I share the copyrights to the other three with Wenzhou Business College and fellow developers.</p>
     <ul>
       {% for row in site.data.profile.copyrights %}
       <li>
@@ -216,6 +224,13 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
     <div class="achievement-content">
       <h4><i class="fas fa-user-check" aria-hidden="true" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i><a href="/service/#service">{{ site.data.profile.service[0].note[0] }} (SMC)</a></h4>
       <p><strong>Peer reviewer</strong> | {{ site.data.profile.service[0].dates[0] }}</p>
+    </div>
+  </div>
+
+  <div class="achievement-item">
+    <div class="achievement-content">
+      <h4><i class="fas fa-trophy" aria-hidden="true" style="color: #4285F4;"></i> {{ site.data.profile.awards[0].title[0] }}</h4>
+      <p>{{ site.data.profile.awards[0].note[0] }} | 2026</p>
     </div>
   </div>
 
@@ -252,7 +267,8 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
   <div class="project-entry">
     <h3><i class="fas fa-{{ site.data.project_icons["documents"] }}" style="font-size: 1.2em; color: #4285F4; margin-right: 0.5em;"></i>Document review and multi-agent workflows</h3>
     <div class="project-details">
-      <p>During my internship, I helped build document previews and OCR tools. Reviewers could trace extracted passages back to the original page and resume a review after a pause.</p>
+      <p>I worked on document previews, format conversion and OCR. Reviewers can trace extracted clauses back to the original page and paragraph, pause a review and resume it later.</p>
+      <p>I used LangChain to coordinate agents that extract information, call tools, perform calculations and compile results. I also worked on tracking task dependencies and execution status.</p>
       <p><strong>Date:</strong> {{ project.dates[0] }}</p>
     </div>
   </div>

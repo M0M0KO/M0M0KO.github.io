@@ -80,6 +80,9 @@ publication_category:
   journals:
     zh: '署名论文'
     title: 'Journal Articles'
+  preprints:
+    zh: '预印本'
+    title: 'Preprints'
   support:
     zh: '技术支持（未署名）'
     title: 'Technical contributions (non-author role)'

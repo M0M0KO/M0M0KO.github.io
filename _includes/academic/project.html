@@ -1,6 +1,9 @@
 <p class="meta">{{ item.dates[i] }}</p>
 <p>{{ item.summary[i] }}</p>
+{% if item.id == 'documents' %}<h2>{% if zh %}文档审查系统{% else %}Document review system{% endif %}</h2>{% endif %}
 <p>{{ item.detail[i] }}</p>
+{% if item.agents %}<h2>{% if zh %}多智能体协作系统{% else %}Multi-agent system{% endif %}</h2>
+<p>{{ item.agents[i] }}</p><p class="meta">Python · LangChain · OCR · Docker · REST API</p>{% endif %}
 {% if item.id == 'medical-images' %}<p>{% if zh %}我也做过多模态医学影像分割，使用 NiBabel 和 MONAI 处理 T2 与扩散加权影像，核对配准和掩膜，比较 3D U-Net 与 Swin UNETR 等网络。{% else %}In a separate MRI segmentation project, I used NiBabel and MONAI to prepare T2-weighted and diffusion-weighted scans, check their alignment and masks, and compare architectures such as 3D U-Net and Swin UNETR.{% endif %}</p>{% endif %}
 {% if item.id == 'nyc-housing' %}<p>{% if zh %}我用 GeoPandas 和 Contextily 叠加街区边界和房源坐标，再以房型和位置等变量训练随机森林与双隐藏层神经网络。{% else %}I mapped listings against neighborhood boundaries using GeoPandas and Contextily, then trained a random forest and a two-hidden-layer neural network using features such as location and room type.{% endif %}</p>{% endif %}
 {% if item.id == 'pose' %}<p>{% if zh %}这项工作延续了国家级大学生创新训练项目中的目标检测研究。毕业设计获得优秀毕业论文，相关软件登记和专利申请状态见科研软件页。{% else %}This work grew out of our National Undergraduate Innovation Training Program project. My undergraduate thesis received an outstanding thesis award. The software page lists the related registrations and patent application status.{% endif %}</p>{% endif %}

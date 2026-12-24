@@ -27,7 +27,7 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
   </div>
   <div class="highlight-item">
     <i class="fas fa-trophy" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>Experience:</strong> Kaggle Competitions Expert with bronze medals in PhysioNet ECG Digitization and Recod.ai/LUC Image Forgery Detection, Top 4% in Podcast Listening Time and Top 5% in Calorie Expenditure, Challenge Cup competition, National-level Undergraduate Innovation Training Program, contributions to four registered software programs and two patent applications</p>
+    <p><strong>Experience:</strong> Kaggle Competitions Expert (bronze medals in ECG digitization and scientific image forgery detection, top 4% in podcast listening time prediction and top 5% in calorie expenditure prediction). I won a provincial bronze medal in the Challenge Cup and shared third prize in the finals of the Global Brain–Computer Interface × Healthcare Security Innovation Competition. I led a national undergraduate innovation project and prepared applications for four software copyright registrations and two invention patents.</p>
   </div>
 </div>
 
@@ -88,7 +88,7 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
     <div class="project-details">
       <h4><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a></h4>
       <p>{{ featured.excerpt | strip_html }}</p>
-      <p class="tech-used">Brain–computer interfaces | Stimulus timing | Event logging</p>
+      <p class="tech-used">Brain–computer interfaces | Stimulus timing | Event logging | Signal decoding</p>
     </div>
   </div>
 
