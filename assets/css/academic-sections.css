@@ -45,7 +45,7 @@ html[data-theme="dark"] { --accent: #81b3ff; --soft: rgba(100,163,255,.13); --br
 .topic p, .repo p { margin: 0 0 .65em; line-height: 1.55; }
 .topic .question { margin-bottom: .35em; }
 .topic p:last-child { margin-bottom: 0; }
-.topic p.related, .repo a {
+.topic p.related, .repo-links {
   margin-top: auto;
   border-top: 1px solid var(--global-border-color);
   padding-top: .75em;
@@ -97,6 +97,6 @@ html[data-theme="dark"] #main :is(.topic-grid, .repo, .service-list, .archive__i
 
 /* Give the featured demo room for both links. */
 .repo:has(a + a) { grid-column: 1 / -1; }
-.repo:has(a + a) > div { flex-direction: row; flex-wrap: wrap; column-gap: 1em; }
-.repo:has(a + a) p { flex-basis: 100%; }
-.patent > div > p:first-child { font-weight: bold; }
+.repo-links { display: flex; flex-wrap: wrap; gap: .5em 1em; }
+
+.patent hr, .patent-item hr { border: 0; border-top: 1px solid var(--global-border-color); margin: 1.4em 0; }

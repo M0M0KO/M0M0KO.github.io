@@ -11,12 +11,11 @@ permalink: "/software/"
 <div class="repo-grid">
 {% for item in profile.software %}
 <section class="repo"><h3><i aria-hidden="true" class="fas fa-{{ item.icon }}"></i> {{ item.title[i] }}</h3><div><p>{{ item.note[i] }}</p>
-<a href="https://github.com/{{ site.author.github }}/{{ item.repo }}"><i aria-hidden="true" class="fab fa-github"></i> GitHub / {{ item.repo }} ↗</a>{% if item.demo %}<a href="{{ item.demo }}">{% if zh %}体验演示{% else %}Try the demo{% endif %} ↗</a>{% endif %}</div></section>
+<div class="repo-links"><a href="https://github.com/{{ site.author.github }}/{{ item.repo }}"><i aria-hidden="true" class="fab fa-github"></i> GitHub / {{ item.repo }} ↗</a>{% if item.demo %}<a href="{{ item.demo }}">{% if zh %}体验演示{% else %}Try the demo{% endif %} ↗</a>{% endif %}</div></div></section>
 {% endfor %}
 </div>
-<section class="registrations"><h2><i aria-hidden="true" class="fas fa-copyright"></i> {% if zh %}软件著作权{% else %}Software registrations{% endif %}</h2>
-<div><p>I contributed to four registered programs. The First Affiliated Hospital of Wenzhou Medical University holds the copyright to the medical imaging software. I share the copyright to the other three with Wenzhou Business College and fellow developers.</p>{% for row in profile.copyrights %}<p class="record">{% if zh %}{{ row[2] }}{% else %}{{ row[1] }}{% endif %} <span class="meta">{{ row[0] }} · {{ row[3] }}</span></p>{% endfor %}</div></section>
-<section class="patent"><h2><i aria-hidden="true" class="fas fa-file-contract"></i> {% if zh %}专利申请{% else %}Patent applications{% endif %}</h2><div><p>{% if zh %}一种吸烟行为识别摄像头及其吸烟行为判定方法{% else %}Camera and method for detecting smoking behavior{% endif %}</p><p class="meta">{% if zh %}申请号{% else %}Application no.{% endif %} 202310277784.1</p>
-<p>{% if zh %}我与团队把姿态估计用于视频中的吸烟行为识别。第一发明人为严佳涛，其他发明人为张思扬、匡芳君、王培臣、郑朱子恺、蒋昊、杨政潭、包瀚文和夏春秋。{% else %}Our team used pose estimation to detect smoking gestures in video. I was the first of nine named inventors.{% endif %}</p>
+<section class="registrations"><h2><i aria-hidden="true" class="fas fa-copyright"></i> {% if zh %}软件著作权{% else %}Software copyrights{% endif %}</h2>
+<div><p>I helped develop four software programs and prepared and submitted all four software copyright applications. All four were registered. The First Affiliated Hospital of Wenzhou Medical University holds the copyright to the medical imaging software. I share the copyrights to the other three with Wenzhou Business College and fellow developers.</p>{% for row in profile.copyrights %}<p class="record">{% if zh %}{{ row[2] }}{% else %}{{ row[1] }}{% endif %} <span class="meta">{{ row[0] }} · {{ row[3] }}</span></p>{% endfor %}</div></section>
+<section class="patent"><h2><i aria-hidden="true" class="fas fa-file-contract"></i> {% if zh %}专利申请{% else %}Patent applications{% endif %}</h2><div>
 {% include academic/patent-record.html %}
 </div></section>

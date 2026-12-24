@@ -2,7 +2,7 @@
 title: 'Using Multiomics and Machine Learning: Insights into Improving the Outcomes of Clear Cell Renal Cell Carcinoma via the SRD5A3-AS1/hsa-let-7e-5p/RRM2 Axis'
 collection: publications
 permalink: /publications/2025-06-multi-omics-renal-cell/
-excerpt: I reviewed and analyzed the literature for our multi-omics study of prognosis in clear cell renal cell carcinoma. The study combined machine learning with single-cell and spatial transcriptomic analyses.
+excerpt: "Co-author. I helped design and implement the machine learning pipeline for clear cell renal cell carcinoma. I compared classifiers, assessed feature importance and helped identify candidate genes and examine the association between the RRM2 regulatory axis and prognosis."
 date: 2025-06-05
 venue: ACS Omega
 paperurl: https://pmc.ncbi.nlm.nih.gov/articles/PMC12199073/
@@ -27,9 +27,7 @@ volume: 10(24), 25633–25647
 methods:
 - The study examined the prognostic value of the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis.
 - 研究评估了 SRD5A3-AS1/hsa-let-7e-5p/RRM2 轴的预后价值。
-contribution:
-- I reviewed and analyzed the literature for our multi-omics study of prognosis in clear cell renal cell carcinoma. The study combined machine learning with single-cell and spatial transcriptomic analyses.
-- 我参与收集和分析肾透明细胞癌预后研究的相关文献，为多组学分析提供背景资料。研究结合了机器学习、单细胞和空间转录组分析。
+contribution: ["Co-author. I helped design and implement the machine learning pipeline for clear cell renal cell carcinoma. I compared classifiers, assessed feature importance and helped identify candidate genes and examine the association between the RRM2 regulatory axis and prognosis.", "共同作者。我参与设计并实现机器学习分析流程，比较多种分类模型的表现，分析基因特征的重要性，参与筛选肾透明细胞癌相关的候选基因，并研究 RRM2 及其相关调控轴与患者预后的关系。"]
 ---
 
 ## Abstract
@@ -38,6 +36,6 @@ Background: the paucity of early diagnostic markers for clear cell renal cell ca
 
 ## My contribution
 
-I reviewed and analyzed the literature for our multi-omics study of prognosis in clear cell renal cell carcinoma. The study combined machine learning with single-cell and spatial transcriptomic analyses. We examined the prognostic value of the SRD5A3-AS1/hsa-let-7e-5p/RRM2 axis.
+Co-author. I helped design and implement the machine learning pipeline for clear cell renal cell carcinoma. I compared classifiers, assessed feature importance and helped identify candidate genes and examine the association between the RRM2 regulatory axis and prognosis.
 
 [Read the paper](https://doi.org/10.1021/acsomega.5c01337)

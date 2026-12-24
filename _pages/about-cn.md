@@ -28,7 +28,7 @@ section: home
   </div>
   <div class="highlight-item">
     <i class="fas fa-trophy" style="font-size: 1.2em; color: #4285F4;"></i>
-    <p><strong>经历：</strong> Kaggle 竞赛专家，心电图数字化与科研图像篡改检测两项铜牌，播客收听时间预测前 4%、卡路里消耗预测前 5%，“挑战杯”大学生竞赛、国家级大学生创新训练项目、参与开发 4 项已登记软件，参与两项发明专利申请</p>
+    <p><strong>经历：</strong> Kaggle 竞赛专家（心电图数字化、科研图像篡改检测两项铜牌，播客收听时长预测前 4%，卡路里消耗预测前 5%）。曾获浙江省“挑战杯”大学生竞赛铜奖、全球脑机接口 × 医保创新场景大赛决赛三等奖，担任国家级大学生创新训练项目负责人。参与开发 4 项软件并完成软件著作权登记，撰写并提交 2 项发明专利申请。</p>
   </div>
 </div>
 
@@ -88,7 +88,7 @@ section: home
     <div class="project-details">
       <h4><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a></h4>
       <p>{{ featured.excerpt | strip_html }}</p>
-      <p class="tech-used">脑机接口 | 刺激呈现 | 事件记录</p>
+      <p class="tech-used">脑机接口 | 刺激呈现 | 事件记录 | 信号解码</p>
     </div>
   </div>
 
