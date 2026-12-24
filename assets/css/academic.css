@@ -249,3 +249,26 @@ body.home #main{width:min(1250px,89%);display:grid;grid-template-columns:22% min
   #site-nav .visible-links .masthead__menu-item--lg a{font-size:3.6vw}
 }
 @media(prefers-reduced-motion:reduce){.masthead,#main,.page__footer{animation:none}}
+
+.journal-metrics {
+  margin: .35rem 0 .55rem;
+  font-size: .83em;
+  line-height: 1.45;
+}
+.journal-metrics__row + .journal-metrics__row { margin-top: .16em; }
+
+@media print {
+  .cv .second { zoom: .91; }
+  .cv .journal-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 7pt;
+    margin: 2pt 0 3pt;
+    font-size: 8pt;
+    line-height: 1.18;
+  }
+  .cv .journal-metrics__row + .journal-metrics__row { margin-top: 0; }
+  .cv .second .reference { padding: 3pt 0; }
+  .cv .second .label { margin-top: 7pt; }
+  .cv .second .entry { padding: 3pt 0; }
+}

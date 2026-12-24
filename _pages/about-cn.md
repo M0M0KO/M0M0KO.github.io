@@ -43,6 +43,7 @@ section: home
       {% assign article = site.publications | where: "order", 3 | first %}
       <h4>{{ article.title | escape }}</h4>
       <p><em>{{ article.venue }}</em> ({{ article.year }}) · DOI: <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    {% include academic/journal-metrics.html doi=article.doi %}
       <p>{{ article.contribution[1] }}</p>
       <p><a href="https://doi.org/{{ article.doi }}" target="_blank">访问论文</a></p>
     </div>
@@ -54,6 +55,7 @@ section: home
       {% assign article = site.publications | where: "order", 2 | first %}
       <h4>{{ article.title | escape }}</h4>
       <p><em>{{ article.venue }}</em> ({{ article.year }}) · DOI: <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    {% include academic/journal-metrics.html doi=article.doi %}
       <p>{{ article.contribution[1] }}</p>
       <p><a href="https://doi.org/{{ article.doi }}" target="_blank">访问论文</a></p>
     </div>
@@ -65,6 +67,7 @@ section: home
       {% assign article = site.publications | where: "order", 1 | first %}
       <h4>{{ article.title | escape }}</h4>
       <p><em>ACS Omega</em> (2025年6月) · DOI: <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    {% include academic/journal-metrics.html doi=article.doi %}
       <p>{{ article.contribution[1] }}</p>
       <p><a href="https://doi.org/{{ article.doi }}" target="_blank">访问论文</a></p>
     </div>

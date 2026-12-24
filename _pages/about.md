@@ -43,6 +43,7 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
       {% assign article = site.publications | where: "order", 3 | first %}
       <h4>{{ article.title | escape }}</h4>
       <p><em>{{ article.venue }}</em> ({{ article.year }}) · DOI: <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    {% include academic/journal-metrics.html doi=article.doi %}
       <p>{{ article.contribution[0] }}</p>
       <p><a href="https://doi.org/{{ article.doi }}" target="_blank">Access paper</a></p>
     </div>
@@ -54,6 +55,7 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
       {% assign article = site.publications | where: "order", 2 | first %}
       <h4>{{ article.title | escape }}</h4>
       <p><em>{{ article.venue }}</em> ({{ article.year }}) · DOI: <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    {% include academic/journal-metrics.html doi=article.doi %}
       <p>{{ article.contribution[0] }}</p>
       <p><a href="https://doi.org/{{ article.doi }}" target="_blank">Access paper</a></p>
     </div>
@@ -65,6 +67,7 @@ I’m a PhD student in Biology specializing in neurobiology at the School of Bas
       {% assign article = site.publications | where: "order", 1 | first %}
       <h4>{{ article.title | escape }}</h4>
       <p><em>ACS Omega</em> (June 2025) · DOI: <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
+    {% include academic/journal-metrics.html doi=article.doi %}
       <p>{{ article.contribution[0] }}</p>
       <p><a href="https://doi.org/{{ article.doi }}" target="_blank">Access paper</a></p>
     </div>

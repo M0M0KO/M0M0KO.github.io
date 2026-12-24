@@ -134,6 +134,7 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
   <div class="paper">
     <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
     <p><strong>Journal:</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    {% include academic/journal-metrics.html doi=article.doi %}
     <p><strong>Authors:</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
     <p><strong>DOI:</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
     <p class="contribution">{{ article.contribution[0] }}</p>
@@ -144,6 +145,7 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
   <div class="paper">
     <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
     <p><strong>Journal:</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    {% include academic/journal-metrics.html doi=article.doi %}
     <p><strong>Authors:</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
     <p><strong>DOI:</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
     <p class="contribution">{{ article.contribution[0] }}</p>
@@ -153,6 +155,7 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
   <div class="paper">
     <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
     <p><strong>Journal:</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    {% include academic/journal-metrics.html doi=article.doi %}
     <p><strong>Authors:</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
     <p><strong>DOI:</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
     <p class="contribution">{{ article.contribution[0] }}</p>
@@ -181,6 +184,7 @@ PhD student in Biology (Neurobiology) | Hangzhou Normal University
   <div class="paper">
     <h3><i class="fas fa-file-alt" style="font-size: 1.2em; margin-right: 0.5em; color: var(--global-text-color);"></i>{{ article.title | escape }}</h3>
     <p><strong>Journal:</strong> <em>{{ article.venue }}</em> ({{ article.year }}), {{ article.volume }}</p>
+    {% include academic/journal-metrics.html doi=article.doi %}
     <p><strong>Authors:</strong> {{ article.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
     <p><strong>DOI:</strong> <a href="https://doi.org/{{ article.doi }}" target="_blank">{{ article.doi }}</a></p>
     <p class="contribution">{{ article.contribution[0] }}</p>
