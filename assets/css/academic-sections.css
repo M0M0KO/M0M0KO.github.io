@@ -100,3 +100,10 @@ html[data-theme="dark"] #main :is(.topic-grid, .repo, .service-list, .archive__i
 .repo-links { display: flex; flex-wrap: wrap; gap: .5em 1em; }
 
 .patent hr, .patent-item hr { border: 0; border-top: 1px solid var(--global-border-color); margin: 1.4em 0; }
+
+.journal-metrics {
+  margin: .35rem 0 .55rem;
+  font-size: .83em;
+  line-height: 1.45;
+}
+.journal-metrics__row + .journal-metrics__row { margin-top: .16em; }

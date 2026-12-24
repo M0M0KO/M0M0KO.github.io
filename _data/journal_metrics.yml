@@ -1,0 +1,58 @@
+# Years are JCR release years. The corresponding JIF data year is one year earlier.
+# Keep publication-year values fixed. For each annual refresh, update only latest.
+# Historical sources: library verification reports and the archived CAS/JCR tables.
+# https://github.com/hitfyd/ShowJCR
+
+"10.3389/fcell.2022.1020415":
+  cas: ["Biology", "生物学", 2]
+  publication:
+    release: 2022
+    jif: "6.081"
+    categories:
+      - ["Developmental Biology", "发育生物学", "Q1", "6/39"]
+      - ["Cell Biology", "细胞生物学", "Q2", "68/195"]
+  latest:
+    release: 2026
+    jif: "5.3"
+    categories:
+      - ["Developmental Biology", "发育生物学", "Q1", "6/39"]
+      - ["Cell Biology", "细胞生物学", "Q2", "75/207"]
+
+"10.1016/j.omtn.2024.102413":
+  cas: ["Medicine", "医学", 2]
+  publication:
+    release: 2025
+    jif: "6.1"
+    categories:
+      - ["Medicine, Research & Experimental", "医学：研究与实验", "Q1", "34/195"]
+  latest:
+    release: 2026
+    jif: "6.5"
+    categories:
+      - ["Medicine, Research & Experimental", "医学：研究与实验", "Q1", "37/191"]
+
+"10.1021/acsomega.5c01337":
+  cas: ["Chemistry", "化学", 3]
+  publication:
+    release: 2025
+    jif: "4.3"
+    categories:
+      - ["Chemistry, Multidisciplinary", "化学：综合", "Q2", "81/239"]
+  latest:
+    release: 2026
+    jif: "5.2"
+    categories:
+      - ["Chemistry, Multidisciplinary", "化学：综合", "Q2", "83/250"]
+
+"10.3389/fonc.2025.1644250":
+  cas: ["Medicine", "医学", 3]
+  publication:
+    release: 2025
+    jif: "3.3"
+    categories:
+      - ["Oncology", "肿瘤学", "Q2", "123/326"]
+  latest:
+    release: 2026
+    jif: "3.4"
+    categories:
+      - ["Oncology", "肿瘤学", "Q2", "148/333"]

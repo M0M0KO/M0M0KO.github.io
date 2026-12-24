@@ -15,9 +15,10 @@
 <h3 lang="en"><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3>
 <p class="authors">{{ paper.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
 <p class="meta">{{ paper.venue }} · {{ paper.year }} · {{ paper.volume }} · <a href="https://doi.org/{{ paper.doi }}">{{ paper.doi }}</a></p>
+{% include academic/journal-metrics.html doi=paper.doi %}
 <p class="note">{{ paper.contribution[i] }}</p></article>{% endfor %}
 <h2 class="label">{% if zh %}技术支持 · 未署名{% else %}Technical contributions · Non-author role{% endif %}</h2>
-{% for paper in support %}<article class="reference"><h3 lang="en"><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3><p class="meta">{{ paper.venue }} · {{ paper.year }} · {{ paper.doi }}</p><p class="note">{{ paper.contribution[i] }}</p></article>{% endfor %}
+{% for paper in support %}<article class="reference"><h3 lang="en"><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3><p class="meta">{{ paper.venue }} · {{ paper.year }} · {{ paper.doi }}</p>{% include academic/journal-metrics.html doi=paper.doi %}<p class="note">{{ paper.contribution[i] }}</p></article>{% endfor %}
 {% include academic/service.html %}
 <p class="screen-detail"><a href="{{ base }}service/#kaggle">{% if zh %}查看全部竞赛排名{% else %}All competition results{% endif %} →</a></p>
 <h2 class="label">{% if zh %}方法与工具{% else %}Methods and tools{% endif %}</h2>

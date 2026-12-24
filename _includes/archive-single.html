@@ -57,6 +57,7 @@
                 <span class="topic-tag" style="display: inline-block; color: #30343b; background-color: #eef5fd; border: 1px solid #dae8f7; padding: 1px 8px; border-radius: 3px; font-size: 0.8em; margin-left: 8px;">{{ post.topic }}</span>
               {% endif %}
             </p>
+            {% include academic/journal-metrics.html doi=post.doi %}
           {% endif %}
         </div>
 

@@ -22,7 +22,7 @@
 <section class="row"><h2>{% if zh %}研究方向{% else %}Research{% endif %}</h2>
 <div class="areas">{% for item in profile.research %}<a href="{{ base }}projects/#area-{{ forloop.index }}"><span class="num">0{{ forloop.index }}</span>{{ item.title[i] }} <span>↗</span></a>{% endfor %}</div></section>
 <section class="row"><h2>{% if zh %}论文{% else %}Publications{% endif %}</h2>
-<div>{% for paper in papers %}<div class="short"><p class="meta">{{ paper.venue }} · {{ paper.year }}</p><h3><a href="{% if zh %}/cn/publications/#paper-{{ paper.order }}{% else %}{{ paper.url }}{% endif %}" lang="en">{{ paper.title | escape }}</a></h3><p class="note">{{ paper.contribution[i] }}</p></div>{% endfor %}
+<div>{% for paper in papers %}<div class="short"><p class="meta">{{ paper.venue }} · {{ paper.year }}</p>{% include academic/journal-metrics.html doi=paper.doi %}<h3><a href="{% if zh %}/cn/publications/#paper-{{ paper.order }}{% else %}{{ paper.url }}{% endif %}" lang="en">{{ paper.title | escape }}</a></h3><p class="note">{{ paper.contribution[i] }}</p></div>{% endfor %}
 <a href="{{ base }}publications/">{% if zh %}查看署名与个人贡献{% else %}Authors and contributions{% endif %} →</a></div></section>
 
 <section class="row"><h2>{% if zh %}项目经历{% else %}Selected projects{% endif %}</h2>

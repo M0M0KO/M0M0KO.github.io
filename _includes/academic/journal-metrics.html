@@ -1,0 +1,25 @@
+{%- assign journal_metrics = site.data.journal_metrics[include.doi] -%}
+{%- if journal_metrics -%}
+<div class="journal-metrics" data-journal-doi="{{ include.doi | escape }}">
+  {%- assign metric_periods = "latest,publication" | split: "," -%}
+  {%- for metric_period in metric_periods -%}
+    {%- assign metric = journal_metrics[metric_period] -%}
+    <div class="journal-metrics__row" data-jcr-release="{{ metric.release }}">
+      {%- if page.lang == 'zh-CN' -%}
+        <strong>{% if metric_period == "latest" %}最新{% else %}发表年{% endif %}（{{ metric.release }} 年发布）</strong>
+        {%- if metric_period == "publication" %} · 中科院{{ journal_metrics.cas[1] }} {{ journal_metrics.cas[2] }} 区{% endif -%}
+      {%- else -%}
+        <strong>{% if metric_period == "latest" %}Latest{% else %}Publication year{% endif %} ({{ metric.release }} release)</strong>
+        {%- if metric_period == "publication" %} · CAS {{ journal_metrics.cas[0] }} {{ journal_metrics.cas[2] }}{% endif -%}
+      {%- endif %} · JCR
+      {% for category in metric.categories -%}
+        {%- if include.detail or metric.categories.size > 1 -%}
+          {% if page.lang == 'zh-CN' %}{{ category[1] }}{% else %}{{ category[0] }}{% endif %}
+        {% endif -%}
+        {{ category[2] }}{% if include.detail %} ({{ category[3] }}){% endif %}
+        {%- unless forloop.last %}, {% endunless -%}
+      {% endfor %} · JIF {{ metric.jif }}
+    </div>
+  {%- endfor -%}
+</div>
+{%- endif -%}

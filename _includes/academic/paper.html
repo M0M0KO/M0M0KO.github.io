@@ -1,5 +1,6 @@
 <article class="paper" id="paper-{{ paper.order }}">
 <div class="meta">{{ paper.venue }} · {{ paper.year }} · {{ paper.volume }}</div>
+{% include academic/journal-metrics.html doi=paper.doi detail=true %}
 {% if page.section == 'article' %}<h1>{{ paper.title | escape }}</h1>{% else %}<h3><a lang="en" href="{% if zh %}https://doi.org/{{ paper.doi }}{% else %}{{ paper.url }}{% endif %}">{{ paper.title | escape }}</a></h3>{% endif %}
 <p class="authors" lang="en">{{ paper.authors | replace: 'Jiatao Yan', '<strong>Jiatao Yan</strong>' }}</p>
 <p>{{ paper.contribution[i] }}</p>
